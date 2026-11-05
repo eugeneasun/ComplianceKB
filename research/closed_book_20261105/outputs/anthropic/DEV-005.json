@@ -1,0 +1,48 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.32(a)",
+        "requirement_text": "Covered employers must create an annual summary of recordable injuries/illnesses (Form 300A), certify it, and post it in a visible location from February 1 to April 30 of the year following the covered calendar year.",
+        "matched_scenario_fact": "preparing its injury and illness annual summary and the following year's posting"
+      },
+      {
+        "source_clause": "29 CFR 1904.32(b)(4)",
+        "requirement_text": "The annual summary must be certified by a company executive attesting to its accuracy.",
+        "matched_scenario_fact": "preparing its injury and illness annual summary"
+      },
+      {
+        "source_clause": "29 CFR 1904.41(a)(1)",
+        "requirement_text": "Establishments with 250 or more employees that are required to keep Part 1904 records must electronically submit information from Form 300A annually to OSHA.",
+        "matched_scenario_fact": "establishment with 300 employees... electronic submission"
+      },
+      {
+        "source_clause": "29 CFR 1904.41(a)(2)",
+        "requirement_text": "Establishments with 20-249 employees in certain designated high-hazard NAICS industries must electronically submit Form 300A (and in some cases 300/301) data annually, even if below 250 employees.",
+        "matched_scenario_fact": "following year's posting and electronic submission"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "annual_review",
+      "periodic_review",
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "inspection_record",
+      "certification",
+      "manifest_or_form"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The establishment's size (300 employees) triggers the 250+ employee electronic submission threshold under 1904.41(a)(1), but confirming whether additional 300/301 submission duties apply under 1904.41(a)(2) requires knowing its NAICS industry classification, which is not provided.",
+    "missing_information_or_escalation_reason": "The scenario does not state the establishment's NAICS industry code, which determines whether additional electronic submission obligations under 1904.41(a)(2) apply beyond the standard 300A submission for 250+ employee establishments."
+  },
+  "prompt_sha256": "fbc664a89974a2ecdee79a44a4f09cfedea9ac27ab9046ac2b6c499189e9a9da",
+  "input_tokens": 1731,
+  "output_tokens": 1087,
+  "estimated_cost_usd": 0.014332000000000001,
+  "stop_reason": "end_turn"
+}

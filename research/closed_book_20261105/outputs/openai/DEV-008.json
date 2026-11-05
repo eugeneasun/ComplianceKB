@@ -1,0 +1,70 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.119(h)(1)",
+        "requirement_text": "PSM contractor provisions cover contractors performing specialty work on or adjacent to a covered process; they exclude only incidental services that do not influence process safety. Audit check: confirm the contracted scope is specialty work rather than an excluded incidental service. Scenario match: “specialty contractor” and “inside a covered PSM process area.”",
+        "matched_scenario_fact": "“specialty contractor”"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(2)(i)",
+        "requirement_text": "The host employer must provide the contract employer information on known potential fire, explosion, or toxic-release hazards associated with the contractor’s work and the process. Audit check: verify a job/process hazard briefing or equivalent information transfer before entry. Scenario match: “face fire, explosion, and toxic-release hazards.”",
+        "matched_scenario_fact": "“face fire, explosion, and toxic-release hazards”"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(2)(ii)",
+        "requirement_text": "The host employer must explain the applicable emergency action plan to the contract employer. Audit check: verify an emergency-plan briefing addresses alarm, evacuation, accountability, and relevant process-area response expectations before personnel enter. Scenario match: “contractor employees will enter the process area.”",
+        "matched_scenario_fact": "“contractor employees will enter the process area”"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(2)(iii)",
+        "requirement_text": "The host employer must develop and implement safe work practices controlling contract-employer and contract-employee entrance, presence, and exit in covered process areas. Audit check: review the applicable access, orientation, permit/interface, and exit-control procedure and its implementation for this contractor. Scenario match: “inside a covered PSM process area.”",
+        "matched_scenario_fact": "“inside a covered PSM process area”"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(2)(iv)",
+        "requirement_text": "The host employer must periodically evaluate the contract employer’s performance of its PSM contractor obligations. Audit check: confirm an evaluation method and interval exist; a first-time contractor may have no prior site-performance history, but the rule does not itself prescribe a pre-award approval criterion. Scenario match: “being selected ... for the first time.”",
+        "matched_scenario_fact": "“for the first time”"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(3)(i)",
+        "requirement_text": "The contract employer must ensure each contract employee is trained in the work practices needed to perform that employee’s job safely. Audit check: obtain or verify role-specific training evidence for personnel assigned to the work. Scenario match: “contractor employees will enter the process area.”",
+        "matched_scenario_fact": "“contractor employees will enter the process area”"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(3)(ii)",
+        "requirement_text": "The contract employer must ensure each contract employee receives instruction on known job- and process-related fire, explosion, and toxic-release hazards and applicable emergency-action-plan provisions. Audit check: verify contractor personnel received the host-provided hazard and emergency information in a form they can apply. Scenario match: “face fire, explosion, and toxic-release hazards.”",
+        "matched_scenario_fact": "“face fire, explosion, and toxic-release hazards”"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(3)(iii)",
+        "requirement_text": "The contract employer must document the required employee training, including the identity of the employee, training date, and method used to verify understanding. Audit check: sample the assigned workers’ training records for those elements. Scenario match: “contractor employees will enter the process area.”",
+        "matched_scenario_fact": "“contractor employees will enter the process area”"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(3)(iv)",
+        "requirement_text": "The contract employer must ensure its employees follow the facility safety rules, including the host employer’s safe work practices for covered process areas. Audit check: confirm the contractor has communicated and incorporated the facility rules applicable to the assigned work. Scenario match: “inside a covered PSM process area.”",
+        "matched_scenario_fact": "“inside a covered PSM process area”"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "process_assignment"
+    ],
+    "predicted_evidence_labels": [
+      "procedure",
+      "training_record",
+      "performance_evaluation"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The stated specialty work inside a covered PSM process area squarely invokes the PSM contractor provisions, subject to the incidental-service exclusion. The requirements identify host and contract-employer interface duties for initial process-area entry. They are an audit proposal only and do not establish execution, compliance, or authorization to begin work.",
+    "missing_information_or_escalation_reason": "No material applicability fact is missing for this focused explanation. The precise work scope should nevertheless be checked against the incidental-service exclusion in 29 CFR 1910.119(h)(1)."
+  },
+  "prompt_sha256": "4d9d0612f991847e6ebe4f07e782cd10911338d78359545d01456e6d6eabee29",
+  "input_tokens": 714,
+  "output_tokens": 2786,
+  "estimated_cost_usd": 0.034859999999999995,
+  "stop_reason": "completed"
+}

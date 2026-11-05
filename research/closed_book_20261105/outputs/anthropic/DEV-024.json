@@ -1,0 +1,40 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.41(a)(1)",
+        "requirement_text": "Establishments with 20-249 employees that are classified in an industry listed in Appendix A to Subpart E of Part 1904 (designated high-hazard industries) must electronically submit information from OSHA Form 300A annually.",
+        "matched_scenario_fact": "75 employees"
+      },
+      {
+        "source_clause": "29 CFR 1904.41(a)(2)",
+        "requirement_text": "Establishments with 250 or more employees that are required to keep OSHA injury and illness records must electronically submit Form 300A data annually, regardless of industry classification (subject to current rulemaking status).",
+        "matched_scenario_fact": "keeps Part 1904 records"
+      },
+      {
+        "source_clause": "29 CFR 1904.2",
+        "requirement_text": "Certain low-hazard industries listed in Appendix A to Subpart B are partially exempt from routine injury/illness recordkeeping, which also affects electronic submission obligations.",
+        "matched_scenario_fact": "industry classification is not provided"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "annual_review",
+      "regulatory_update"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "retention_record"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "Electronic submission duty under 1904.41 depends on the establishment's NAICS industry classification (high-hazard list under Appendix A) and employee count tier. With 75 employees, the duty applies only if the establishment falls within a designated high-hazard industry; otherwise no electronic submission is required.",
+    "missing_information_or_escalation_reason": "The establishment's NAICS/industry classification is not provided, which determines whether it is covered under Appendix A to Subpart E (20-249 employee threshold) and thus whether the 1904.41 electronic submission mandate applies."
+  },
+  "prompt_sha256": "8cfa37b5868225773ef36f379e4c4dd2bba2b3dfa74caa590e868ba171ea84c8",
+  "input_tokens": 1705,
+  "output_tokens": 734,
+  "estimated_cost_usd": 0.01075,
+  "stop_reason": "end_turn"
+}

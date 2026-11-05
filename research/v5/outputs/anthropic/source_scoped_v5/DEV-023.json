@@ -1,0 +1,166 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-023",
+  "candidate_ids": [
+    "OSHA-LOTO-001",
+    "OSHA-LOTO-011",
+    "OSHA-LOTO-009",
+    "OSHA-LOTO-010",
+    "OSHA-LOTO-002",
+    "OSHA-LOTO-005",
+    "OSHA-LOTO-007",
+    "OSHA-LOTO-006",
+    "OSHA-LOTO-008",
+    "OSHA-LOTO-003",
+    "OSHA-LOTO-004"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_LOTO"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "An outside vendor will perform routine maintenance on production equipment, and the site manager asks whether lockout/tagout coordination is required.\nFederal OSHA applies, but the facts do not state whether unexpected energization, startup, or stored-energy release could cause injury during the work.\ncontract employer safety performance programs known hazards coordination\nservicing maintenance hazardous energy isolation stored energy control procedure",
+    "candidate_pool_size": 11,
+    "results": [
+      {
+        "id": "OSHA-LOTO-001",
+        "score": 34.62416607558725,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-LOTO-011",
+        "score": 16.399011260674097,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-LOTO-009",
+        "score": 12.089232042190915,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-LOTO-010",
+        "score": 9.563108401504419,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-LOTO-002",
+        "score": 9.075214555586856,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-LOTO-005",
+        "score": 6.569477345723928,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-LOTO-007",
+        "score": 5.970811375969422,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-LOTO-006",
+        "score": 5.449286853328035,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-LOTO-008",
+        "score": 4.2647576695151965,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-LOTO-003",
+        "score": 3.850878462677629,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-LOTO-004",
+        "score": 3.40504895173389,
+        "rank": 11
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "process_assignment"
+    ],
+    "predicted_evidence_labels": [
+      "procedure",
+      "written_program"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The governing coordination duty (§1910.147(f)(2)(i)) applies only if the maintenance activity is covered by §1910.147(c)(1)—i.e., if unexpected energization, startup, or stored energy release could cause injury. The scenario explicitly states this fact is unknown, preventing determination of whether LOTO coordination is legally required.",
+    "missing_information_or_escalation_reason": "Facts do not state whether the maintenance could expose employees to unexpected energization, startup, or stored energy release causing injury, which determines whether §1910.147 applies and thus whether outside-employer coordination is required.",
+    "predicted_requirement_ids": [
+      "OSHA-LOTO-001",
+      "OSHA-LOTO-011"
+    ],
+    "predicted_citations": [
+      "§1910.147(c)(1)",
+      "§1910.147(f)(2)(i)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-LOTO-001",
+        "supporting_quote": "before any employee performs any servicing or maintenance on a machine or equipment where the unexpected energizing, startup or release of stored energy could occur and cause injury, the machine or equipment shall be isolated from the energy source",
+        "matched_scenario_fact": "An outside vendor will perform routine maintenance on production equipment"
+      },
+      {
+        "id": "OSHA-LOTO-011",
+        "supporting_quote": "Whenever outside servicing personnel are to be engaged in activities covered by the scope and application of this standard, the on-site employer and the outside employer shall inform each other of their respective lockout or tagout procedures.",
+        "matched_scenario_fact": "An outside vendor will perform routine maintenance on production equipment, and the site manager asks whether lockout/tagout coordination is required"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "process_assignment"
+    ],
+    "predicted_evidence_labels": [
+      "procedure",
+      "written_program"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The governing coordination duty (§1910.147(f)(2)(i)) applies only if the maintenance activity is covered by §1910.147(c)(1)—i.e., if unexpected energization, startup, or stored energy release could cause injury. The scenario explicitly states this fact is unknown, preventing determination of whether LOTO coordination is legally required.",
+    "missing_information_or_escalation_reason": "Facts do not state whether the maintenance could expose employees to unexpected energization, startup, or stored energy release causing injury, which determines whether §1910.147 applies and thus whether outside-employer coordination is required."
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-LOTO-001",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-LOTO-011",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "written_program"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The governing coordination duty (§1910.147(f)(2)(i)) applies only if the maintenance activity is covered by §1910.147(c)(1)—i.e., if unexpected energization, startup, or stored energy release could cause injury. The scenario explicitly states this fact is unknown, preventing determination of whether LOTO coordination is legally required.",
+    "missing_information_or_escalation_reason": "Facts do not state whether the maintenance could expose employees to unexpected energization, startup, or stored energy release causing injury, which determines whether §1910.147 applies and thus whether outside-employer coordination is required.",
+    "predicted_requirement_ids": [
+      "OSHA-LOTO-001",
+      "OSHA-LOTO-011"
+    ],
+    "predicted_citations": [
+      "§1910.147(c)(1)",
+      "§1910.147(f)(2)(i)"
+    ]
+  },
+  "prompt_sha256": "a5484024f293b5c2d7cc13bfa56e649961c325aca7747511949125a1e8a95377",
+  "input_tokens": 3487,
+  "output_tokens": 552,
+  "estimated_cost_usd": 0.012494,
+  "stop_reason": "end_turn"
+}

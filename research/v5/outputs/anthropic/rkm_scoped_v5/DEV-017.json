@@ -1,0 +1,180 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "rkm_scoped_v5",
+  "scenario_id": "DEV-017",
+  "candidate_ids": [
+    "OSHA-HAZCOM-013",
+    "OSHA-HAZCOM-004",
+    "OSHA-HAZCOM-010",
+    "OSHA-HAZCOM-014",
+    "OSHA-HAZCOM-001",
+    "OSHA-HAZCOM-016",
+    "OSHA-HAZCOM-003",
+    "OSHA-HAZCOM-007",
+    "OSHA-HAZCOM-005",
+    "OSHA-HAZCOM-006",
+    "OSHA-HAZCOM-012",
+    "OSHA-HAZCOM-002",
+    "OSHA-HAZCOM-015",
+    "OSHA-HAZCOM-009",
+    "OSHA-HAZCOM-008",
+    "OSHA-HAZCOM-011"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_HAZCOM"
+    ],
+    "scope_reason": "inferred_focused_subject",
+    "expanded_query": "An employee transfers a hazardous chemical from a labeled drum into a portable container and will use all of it immediately during the same task.\nThe container remains under the control of the employee who made the transfer and is not stored for later use.\n",
+    "candidate_pool_size": 16,
+    "results": [
+      {
+        "id": "OSHA-HAZCOM-013",
+        "score": 30.56577404758149,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-HAZCOM-004",
+        "score": 21.327509781294857,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-HAZCOM-010",
+        "score": 13.828361591901993,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-HAZCOM-014",
+        "score": 13.516434475391387,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-HAZCOM-001",
+        "score": 12.653016666644765,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-HAZCOM-016",
+        "score": 12.476959196488242,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-HAZCOM-003",
+        "score": 11.390491246580359,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-HAZCOM-007",
+        "score": 11.313333423029157,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-HAZCOM-005",
+        "score": 10.049813746990703,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-HAZCOM-006",
+        "score": 8.586042887810203,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-HAZCOM-012",
+        "score": 7.082433542982087,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-HAZCOM-002",
+        "score": 6.981360306355258,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-HAZCOM-015",
+        "score": 4.360833088795267,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-HAZCOM-009",
+        "score": 3.376475151119373,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-HAZCOM-008",
+        "score": 3.0487716291973244,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-HAZCOM-011",
+        "score": 1.5227934770412968,
+        "rank": 16
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario squarely matches the portable-container-for-immediate-use exception: the employee who performed the transfer retains control and uses the chemical immediately, exempting the container from labeling requirements under §1910.1200(f)(8).",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-HAZCOM-013"
+    ],
+    "predicted_citations": [
+      "§1910.1200(f)(8)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-HAZCOM-013",
+        "supporting_quote": "The employer is not required to label portable containers into which hazardous chemicals are transferred from labeled containers, and which are intended only for the immediate use of the employee who performs the transfer.",
+        "matched_scenario_fact": "employee transfers a hazardous chemical from a labeled drum into a portable container and will use all of it immediately during the same task"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario squarely matches the portable-container-for-immediate-use exception: the employee who performed the transfer retains control and uses the chemical immediately, exempting the container from labeling requirements under §1910.1200(f)(8).",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-HAZCOM-013",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario squarely matches the portable-container-for-immediate-use exception: the employee who performed the transfer retains control and uses the chemical immediately, exempting the container from labeling requirements under §1910.1200(f)(8).",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-HAZCOM-013"
+    ],
+    "predicted_citations": [
+      "§1910.1200(f)(8)"
+    ]
+  },
+  "prompt_sha256": "03ecdcf192a0d1135f07e2be9c2a0093846187628279f55f8be8ce669762ae06",
+  "input_tokens": 7433,
+  "output_tokens": 295,
+  "estimated_cost_usd": 0.017816000000000002,
+  "stop_reason": "end_turn"
+}

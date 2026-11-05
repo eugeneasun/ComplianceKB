@@ -1,0 +1,82 @@
+[
+  {
+    "provider": "openai",
+    "metric": "requirements_f1",
+    "n": 24,
+    "difference": 0.01862026862026862,
+    "lower": -0.022793872793872797,
+    "upper": 0.0569851676101676
+  },
+  {
+    "provider": "openai",
+    "metric": "triggers_f1",
+    "n": 24,
+    "difference": 0.3166666666666667,
+    "lower": 0.16666666666666666,
+    "upper": 0.47920138888888847
+  },
+  {
+    "provider": "openai",
+    "metric": "evidence_f1",
+    "n": 24,
+    "difference": 0.3812499999999999,
+    "lower": 0.23154513888888886,
+    "upper": 0.5359151785714286
+  },
+  {
+    "provider": "openai",
+    "metric": "citations_f1",
+    "n": 24,
+    "difference": 0.01862026862026862,
+    "lower": -0.022793872793872797,
+    "upper": 0.0569851676101676
+  },
+  {
+    "provider": "openai",
+    "metric": "decision_accuracy",
+    "n": 24,
+    "difference": 0.0,
+    "lower": 0.0,
+    "upper": 0.0
+  },
+  {
+    "provider": "anthropic",
+    "metric": "requirements_f1",
+    "n": 24,
+    "difference": -0.017103729603729603,
+    "lower": -0.06623931623931624,
+    "upper": 0.02466977466977467
+  },
+  {
+    "provider": "anthropic",
+    "metric": "triggers_f1",
+    "n": 24,
+    "difference": 0.45138888888888884,
+    "lower": 0.29861111111111116,
+    "upper": 0.6069444444444444
+  },
+  {
+    "provider": "anthropic",
+    "metric": "evidence_f1",
+    "n": 24,
+    "difference": 0.2567460317460317,
+    "lower": 0.1634920634920635,
+    "upper": 0.3591319444444444
+  },
+  {
+    "provider": "anthropic",
+    "metric": "citations_f1",
+    "n": 24,
+    "difference": -0.017103729603729603,
+    "lower": -0.06623931623931624,
+    "upper": 0.02466977466977467
+  },
+  {
+    "provider": "anthropic",
+    "metric": "decision_accuracy",
+    "n": 24,
+    "difference": 0.041666666666666664,
+    "lower": 0.0,
+    "upper": 0.125
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.1200(b)(1)",
+        "requirement_text": "Hazard Communication applies to chemical hazards known to be present in the workplace in a manner employees may be exposed under normal conditions of use or foreseeable emergency.",
+        "matched_scenario_fact": "\"a new cleaning product\""
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(b)(6)(vii)",
+        "requirement_text": "A consumer-product exclusion can apply when the product is used in the workplace for the same purpose, and with a duration and frequency of exposure no greater than, ordinary consumer use.",
+        "matched_scenario_fact": "\"new cleaning product\""
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(h)(1)",
+        "requirement_text": "For covered hazardous chemicals, provide effective information and training at initial assignment and whenever a new chemical hazard for which employees have not previously received training is introduced into their work area. Audit check: compare the product SDS and intended use with prior training topics before use.",
+        "matched_scenario_fact": "\"whether employees must receive new hazard training before using it\""
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(g)(1)",
+        "requirement_text": "For each hazardous chemical used in the workplace, the employer must have a safety data sheet. Audit check: obtain the product SDS and confirm that it identifies hazards relevant to the intended workplace use.",
+        "matched_scenario_fact": "\"A purchasing team orders a new cleaning product\""
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(e)(1)(i)",
+        "requirement_text": "The written hazard communication program must include a list of hazardous chemicals known to be present, identified by a product identifier matching the SDS. Audit check: if the product is covered and present for use, verify the list is updated.",
+        "matched_scenario_fact": "\"A purchasing team orders a new cleaning product\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "chemical_procurement",
+      "training_refresh"
+    ],
+    "predicted_evidence_labels": [
+      "safety_data_sheet",
+      "written_program",
+      "training_record"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "A new product alone does not establish that Hazard Communication training is required. Training is triggered only if it is a covered hazardous chemical and introduces hazards on which affected employees have not previously been trained. The SDS and intended use also determine whether the consumer-product exclusion may apply. This is an audit-oriented conditional explanation, not a compliance finding or authorization to use the product.",
+    "missing_information_or_escalation_reason": "Need the product SDS or hazard classification, intended workplace use and exposure pattern, and the hazards already covered by affected employees’ training. These determine coverage under 1910.1200(b)(1), the 1910.1200(b)(6)(vii) exclusion, and the 1910.1200(h)(1) new-hazard training trigger."
+  },
+  "prompt_sha256": "7bbd6363d928cec78575b42da7e5631a1343310e64d7cc5f2943146556107cb1",
+  "input_tokens": 724,
+  "output_tokens": 1546,
+  "estimated_cost_usd": 0.02,
+  "stop_reason": "completed"
+}

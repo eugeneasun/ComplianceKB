@@ -1,0 +1,44 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.39(a)(1)",
+        "requirement_text": "Employer must orally report any work-related fatality to OSHA within 8 hours of knowing about it.",
+        "matched_scenario_fact": "An employee dies following a work-related incident"
+      },
+      {
+        "source_clause": "29 CFR 1904.39(b)(6)",
+        "requirement_text": "Fatality reports must be made by telephone or in person to the nearest OSHA Area Office, or by calling the OSHA toll-free number.",
+        "matched_scenario_fact": "work-related incident"
+      },
+      {
+        "source_clause": "29 CFR 1904.7(a)",
+        "requirement_text": "Employer must determine whether an injury or illness is a recordable work-related event and enter it on the OSHA 300 Log.",
+        "matched_scenario_fact": "recordkeeping-covered establishment"
+      },
+      {
+        "source_clause": "29 CFR 1904.29(b)(3)",
+        "requirement_text": "Employer must complete an OSHA Form 301 Incident Report within 7 calendar days of learning of the recordable case.",
+        "matched_scenario_fact": "a new, work-related case"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "manifest_or_form"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "A work-related fatality at a covered establishment triggers mandatory 8-hour OSHA reporting under 1904.39 and standard recordkeeping entries (OSHA 300 Log and 301 Incident Report) under 1904.7 and 1904.29. These duties apply regardless of whether proof of performance exists.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "e27014ec9bf53acc4bd45233f227c78310475979a6ea66d4829d6fdb90403d09",
+  "input_tokens": 1699,
+  "output_tokens": 720,
+  "estimated_cost_usd": 0.010598,
+  "stop_reason": "end_turn"
+}

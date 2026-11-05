@@ -1,0 +1,220 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "returned_model": "gpt-5.6-terra",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-020",
+  "candidate_ids": [
+    "OSHA-PSM-021",
+    "OSHA-PSM-022",
+    "OSHA-PSM-030",
+    "OSHA-PSM-043",
+    "OSHA-PSM-029",
+    "OSHA-PSM-008",
+    "OSHA-PSM-009",
+    "OSHA-PSM-042",
+    "OSHA-PSM-004",
+    "OSHA-PSM-041",
+    "OSHA-PSM-010",
+    "OSHA-PSM-028",
+    "OSHA-PSM-027",
+    "OSHA-PSM-006",
+    "OSHA-PSM-016",
+    "OSHA-PSM-013",
+    "OSHA-PSM-025",
+    "OSHA-PSM-002",
+    "OSHA-PSM-019",
+    "OSHA-PSM-005"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_PSM"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "Engineering proposes swapping a reactor component and calls it a replacement in kind, but maintenance records show a different material specification and operating limit.\nThe reactor is part of a federal OSHA PSM-covered process; engineering and operations disagree about whether the change is technically equivalent.\nmanagement change replacement in kind process safety information pre startup review\nservicing maintenance hazardous energy isolation stored energy control procedure",
+    "candidate_pool_size": 55,
+    "results": [
+      {
+        "id": "OSHA-PSM-021",
+        "score": 40.47005842219246,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-PSM-022",
+        "score": 39.4791518726249,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-PSM-030",
+        "score": 32.611008345335335,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-PSM-043",
+        "score": 27.484944852865524,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-PSM-029",
+        "score": 23.232040758517016,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-PSM-008",
+        "score": 21.429972212404046,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-PSM-009",
+        "score": 21.42033540846047,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-PSM-042",
+        "score": 18.075750114425748,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-PSM-004",
+        "score": 17.815883692600845,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-PSM-041",
+        "score": 17.387706285317986,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-PSM-010",
+        "score": 16.826018988676275,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-PSM-028",
+        "score": 16.753883980566968,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-PSM-027",
+        "score": 15.711645625406565,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-PSM-006",
+        "score": 15.506370814860462,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-PSM-016",
+        "score": 15.456097339308002,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-PSM-013",
+        "score": 14.043352667882605,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-PSM-025",
+        "score": 13.618159813673161,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-PSM-002",
+        "score": 13.4102134272714,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-PSM-019",
+        "score": 13.125710530809593,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-PSM-005",
+        "score": 12.973443116910156,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "equipment_change"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure"
+    ],
+    "predicted_decision": "human_escalation",
+    "rationale": "The proposed component has different material specifications and operating limits, so the replacement-in-kind exception is disputed. If it is not a replacement in kind, the employer’s written management-of-change procedure governs and must address the technical basis and safety-and-health impact before the change.",
+    "missing_information_or_escalation_reason": "Engineering and operations provide contradictory technical classifications of the component. Qualified process-safety/engineering judgment is needed to determine whether it is a replacement in kind or a change subject to management of change.",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-029",
+      "OSHA-PSM-042"
+    ],
+    "predicted_citations": [
+      "§1910.119(l)(1)",
+      "§1910.119(l)(2)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-PSM-029",
+        "supporting_quote": "The employer shall establish and implement written procedures to manage changes (except for \"replacements in kind\") to process chemicals, technology, equipment, and procedures",
+        "matched_scenario_fact": "Engineering proposes swapping a reactor component and calls it a replacement in kind, but maintenance records show a different material specification and operating limit."
+      },
+      {
+        "id": "OSHA-PSM-042",
+        "supporting_quote": "The procedures shall assure that the following considerations are addressed prior to any change: The technical basis for the proposed change; Impact of change on safety and health",
+        "matched_scenario_fact": "engineering and operations disagree about whether the change is technically equivalent."
+      }
+    ],
+    "predicted_trigger_labels": [
+      "equipment_change"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure"
+    ],
+    "predicted_decision": "human_escalation",
+    "rationale": "The proposed component has different material specifications and operating limits, so the replacement-in-kind exception is disputed. If it is not a replacement in kind, the employer’s written management-of-change procedure governs and must address the technical basis and safety-and-health impact before the change.",
+    "missing_information_or_escalation_reason": "Engineering and operations provide contradictory technical classifications of the component. Qualified process-safety/engineering judgment is needed to determine whether it is a replacement in kind or a change subject to management of change."
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-PSM-029",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-042",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "facility_change"
+    ],
+    "predicted_evidence_labels": [
+      "procedure"
+    ],
+    "predicted_decision": "human_escalation",
+    "rationale": "The proposed component has different material specifications and operating limits, so the replacement-in-kind exception is disputed. If it is not a replacement in kind, the employer’s written management-of-change procedure governs and must address the technical basis and safety-and-health impact before the change.",
+    "missing_information_or_escalation_reason": "Engineering and operations provide contradictory technical classifications of the component. Qualified process-safety/engineering judgment is needed to determine whether it is a replacement in kind or a change subject to management of change.",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-029",
+      "OSHA-PSM-042"
+    ],
+    "predicted_citations": [
+      "§1910.119(l)(1)",
+      "§1910.119(l)(2)"
+    ]
+  },
+  "prompt_sha256": "7d00a06f972a0d87cf1b0a851d2b6b1804519ea765a4e74bdbf922526979e772",
+  "input_tokens": 2778,
+  "output_tokens": 512,
+  "estimated_cost_usd": 0.0117,
+  "stop_reason": "completed"
+}

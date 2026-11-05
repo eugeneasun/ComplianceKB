@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.1200(e)(2)",
+        "requirement_text": "Employers must ensure their written hazard communication program addresses multi-employer workplaces, including methods for providing other employers' employees access to SDSs, informing them of hazardous chemicals, and precautionary measures when exposure may occur during normal operations or foreseeable emergencies.",
+        "matched_scenario_fact": "Two employers share a worksite where one employer's hazardous chemicals may expose the other employer's workers"
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(g)(8)",
+        "requirement_text": "The employer must ensure safety data sheets are readily accessible to employees, including employees of other employers who may be exposed during normal working conditions.",
+        "matched_scenario_fact": "one employer's hazardous chemicals may expose the other employer's workers"
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(h)(1)",
+        "requirement_text": "Employers must provide information and training to employees on hazardous chemicals in their work area, which extends to informing host/contractor employees of hazards from chemicals brought on-site by other employers.",
+        "matched_scenario_fact": "both employers have employees on site"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "always_on",
+      "facility_change",
+      "chemical_procurement"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "training_record",
+      "safety_data_sheet"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario squarely matches OSHA's multi-employer HazCom provisions under 1910.1200(e)(2), requiring coordination for SDS access and hazard information exchange, plus related training and SDS accessibility duties. No disputed facts or missing applicability triggers prevent explaining these governing rules.",
+    "missing_information_or_escalation_reason": "None; applicability is clear from the stated facts, though records demonstrating actual program content or training delivery were not provided and would be needed for an audit verification."
+  },
+  "prompt_sha256": "3a650855e09ff91c9a8f43fddd22766bac56e04febedc1f4f0c18dbd3ba88ba1",
+  "input_tokens": 1704,
+  "output_tokens": 750,
+  "estimated_cost_usd": 0.010908,
+  "stop_reason": "end_turn"
+}

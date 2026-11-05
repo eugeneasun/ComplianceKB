@@ -1,0 +1,41 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.147(c)(6)(i)",
+        "requirement_text": "Conduct a periodic inspection of each energy-control procedure at least annually to ensure the procedure’s requirements are being followed. Audit check: verify the machine-specific procedure is identified and its annual inspection is scheduled or completed by the anniversary date.",
+        "matched_scenario_fact": "“The anniversary of the last review of a machine-specific energy-control procedure is approaching.”"
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(6)(i)(C)",
+        "requirement_text": "Certify each periodic inspection by identifying the machine or equipment, the inspection date, the employees included in the inspection, and the person performing the inspection. Audit check: examine the annual-inspection certification for all four elements.",
+        "matched_scenario_fact": "“The anniversary of the last review”"
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(6)(i)(D)",
+        "requirement_text": "Include a review between the inspector and each authorized employee of that employee’s responsibilities under the energy-control procedure being inspected. Audit check: confirm the inspection record or supporting documentation identifies participating authorized employees and documents the responsibility review.",
+        "matched_scenario_fact": "“Employees service equipment where unexpected energization or stored energy could cause injury”"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "annual_review",
+      "scheduled_inspection"
+    ],
+    "predicted_evidence_labels": [
+      "procedure",
+      "inspection_record",
+      "certification"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The stated servicing hazards fall within the general subject of OSHA energy-control requirements, and the approaching anniversary directly triggers the annual periodic-inspection requirement for the machine-specific procedure. The cited provisions specify the inspection, certification, and authorized-employee review. This is an audit-check proposal only, not a compliance finding or authorization to perform work.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "6a02dd5fa80832a4074629522580268a138e3403c5e9f6c436af4d51616976e7",
+  "input_tokens": 704,
+  "output_tokens": 905,
+  "estimated_cost_usd": 0.012268,
+  "stop_reason": "completed"
+}

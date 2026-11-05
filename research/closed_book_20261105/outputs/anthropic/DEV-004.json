@@ -1,0 +1,59 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "1910.119(m)(1)",
+        "requirement_text": "Employer shall investigate each incident which resulted in, or could reasonably have resulted in a catastrophic release of a highly hazardous chemical in the workplace.",
+        "matched_scenario_fact": "could reasonably have produced a catastrophic toxic release"
+      },
+      {
+        "source_clause": "1910.119(m)(2)",
+        "requirement_text": "An incident investigation shall be initiated as promptly as possible, but not later than 48 hours following the incident.",
+        "matched_scenario_fact": "the event occurred 12 hours ago"
+      },
+      {
+        "source_clause": "1910.119(m)(3)",
+        "requirement_text": "An investigation team shall be established consisting of at least one person knowledgeable in the process involved, including a contract employee if the incident involved work of a contractor.",
+        "matched_scenario_fact": "affected employees and contractors work in the area"
+      },
+      {
+        "source_clause": "1910.119(m)(4)",
+        "requirement_text": "A report shall be prepared at the conclusion of the investigation addressing date, description, contributing factors, and recommendations.",
+        "matched_scenario_fact": "near miss at a covered process"
+      },
+      {
+        "source_clause": "1910.119(m)(5)",
+        "requirement_text": "The employer shall establish a system to promptly address and resolve the incident report findings and recommendations.",
+        "matched_scenario_fact": "near miss at a covered process"
+      },
+      {
+        "source_clause": "1910.119(m)(6)",
+        "requirement_text": "The report shall be reviewed with all affected personnel whose job tasks are relevant to the incident findings, including contract employees where applicable.",
+        "matched_scenario_fact": "affected employees and contractors work in the area"
+      },
+      {
+        "source_clause": "1910.119(m)(7)",
+        "requirement_text": "Incident investigation reports shall be retained for five years.",
+        "matched_scenario_fact": "near miss at a covered process"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "retention_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "A near miss that could reasonably have caused a catastrophic toxic release at a PSM-covered process triggers mandatory incident investigation under 1910.119(m), including 48-hour initiation, a qualified team with contractor representation, a written report, corrective action tracking, review with affected/contract personnel, and five-year retention.",
+    "missing_information_or_escalation_reason": "No material applicability fact is missing; the 48-hour window remains open (12 hours elapsed), so the duty to investigate clearly applies regardless of whether execution has yet occurred."
+  },
+  "prompt_sha256": "57250910c0cc8a101a97be0debc8d0bcbdc5aeca74cb3fbe00c0752f48eb137f",
+  "input_tokens": 1720,
+  "output_tokens": 1064,
+  "estimated_cost_usd": 0.01408,
+  "stop_reason": "end_turn"
+}

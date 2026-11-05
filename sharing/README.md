@@ -1,11 +1,11 @@
 # Share ComplianceKB
 
-**Project homepage:** https://github.com/eugeneasun/ComplianceKB
+Stable project homepage: **https://github.com/eugeneasun/ComplianceKB**
 
-Use the PNG for a slide or a quick printed card; use the vector SVG when resizing for print. Both QR codes encode the project homepage directly, with no tracking service or expiring redirect.
+The existing PNG/SVG QR codes encode this exact homepage URL. The repository has not been renamed or moved, so the codes remain valid. No tracking service or expiring redirect is involved.
 
-Suggested caption: **Paper, poster, dataset & reproducibility materials**
+The homepage now features the AIAS+ v5 poster, a single-call BM25 workflow, its96 saved answers, the 108-record experimental corpus and a separately labeled133-record extension. The original manuscript/ESS poster and historical240-call experiment remain available.
 
-Visitors can read the full manuscript PDF, view the ESS poster, inspect an example requirement, browse the datasets and code, or use **Code → Download ZIP** for the complete repository. The homepage is the preferred shared link because individual file paths may change.
+Dataset browser: **https://huggingface.co/datasets/eugeneasun/ComplianceKB**. The old GitHub QR code continues to reach this through the homepage link; no reprint is required.
 
-These are static QR codes: if the repository is renamed or made private, access can change. Test with a phone before printing.
+Suggested caption: **Poster, dataset, code & reproducibility materials**.

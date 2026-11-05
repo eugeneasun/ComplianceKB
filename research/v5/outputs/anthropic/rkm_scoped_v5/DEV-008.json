@@ -1,0 +1,235 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "rkm_scoped_v5",
+  "scenario_id": "DEV-008",
+  "candidate_ids": [
+    "OSHA-PSM-048",
+    "OSHA-PSM-052",
+    "OSHA-PSM-019",
+    "OSHA-PSM-051",
+    "OSHA-PSM-002",
+    "OSHA-PSM-030",
+    "OSHA-PSM-021",
+    "OSHA-PSM-050",
+    "OSHA-PSM-055",
+    "OSHA-PSM-027",
+    "OSHA-PSM-008",
+    "OSHA-PSM-041",
+    "OSHA-PSM-028",
+    "OSHA-PSM-029",
+    "OSHA-PSM-004",
+    "OSHA-PSM-014",
+    "OSHA-PSM-039",
+    "OSHA-PSM-012",
+    "OSHA-PSM-042",
+    "OSHA-PSM-022"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_PSM"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "A specialty contractor is being selected to work inside a covered PSM process area for the first time.\nFederal OSHA PSM applies; contractor employees will enter the process area and face fire, explosion, and toxic-release hazards.\ncontract employer safety performance programs known hazards coordination",
+    "candidate_pool_size": 55,
+    "results": [
+      {
+        "id": "OSHA-PSM-048",
+        "score": 46.282325940158294,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-PSM-052",
+        "score": 33.00058294261088,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-PSM-019",
+        "score": 28.88151773543104,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-PSM-051",
+        "score": 20.717637242743518,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-PSM-002",
+        "score": 19.39786577126782,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-PSM-030",
+        "score": 15.959035844283436,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-PSM-021",
+        "score": 14.47385589173772,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-PSM-050",
+        "score": 14.019757854903,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-PSM-055",
+        "score": 13.963837387390136,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-PSM-027",
+        "score": 13.908552866618667,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-PSM-008",
+        "score": 13.81282453348251,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-PSM-041",
+        "score": 13.269673510008689,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-PSM-028",
+        "score": 13.199376074003794,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-PSM-029",
+        "score": 11.725771708598547,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-PSM-004",
+        "score": 11.629288485957654,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-PSM-014",
+        "score": 11.487551278730429,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-PSM-039",
+        "score": 11.374377876909442,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-PSM-012",
+        "score": 11.142926004485359,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-PSM-042",
+        "score": 11.03845926349563,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-PSM-022",
+        "score": 10.940405032623593,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The event described is the host employer's selection of a contractor for first-time entry into a covered PSM process area. This directly triggers the §1910.119(h)(2) contractor selection, hazard-information, and safe-work-practice duties, which are all stated host-employer obligations activated at contractor selection, not downstream training or logging steps.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-019",
+      "OSHA-PSM-048",
+      "OSHA-PSM-050"
+    ],
+    "predicted_citations": [
+      "§1910.119(h)(2)(i)",
+      "§1910.119(h)(2)(ii)",
+      "§1910.119(h)(2)(iv)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-PSM-019",
+        "supporting_quote": "The employer, when selecting a contractor, shall obtain and evaluate information regarding the contract employer's safety performance and programs.",
+        "matched_scenario_fact": "A specialty contractor is being selected to work inside a covered PSM process area for the first time."
+      },
+      {
+        "id": "OSHA-PSM-048",
+        "supporting_quote": "The employer shall inform contract employers of the known potential fire, explosion, or toxic release hazards related to the contractor's work and the process.",
+        "matched_scenario_fact": "contractor employees will enter the process area and face fire, explosion, and toxic-release hazards"
+      },
+      {
+        "id": "OSHA-PSM-050",
+        "supporting_quote": "The employer shall develop and implement safe work practices... to control the entrance, presence and exit of contract employers and contract employees in covered process areas.",
+        "matched_scenario_fact": "contractor employees will enter the process area"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The event described is the host employer's selection of a contractor for first-time entry into a covered PSM process area. This directly triggers the §1910.119(h)(2) contractor selection, hazard-information, and safe-work-practice duties, which are all stated host-employer obligations activated at contractor selection, not downstream training or logging steps.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-PSM-019",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-048",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-050",
+      "source_quote_exact": false,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "procedure",
+      "written_program"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The event described is the host employer's selection of a contractor for first-time entry into a covered PSM process area. This directly triggers the §1910.119(h)(2) contractor selection, hazard-information, and safe-work-practice duties, which are all stated host-employer obligations activated at contractor selection, not downstream training or logging steps.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-019",
+      "OSHA-PSM-048",
+      "OSHA-PSM-050"
+    ],
+    "predicted_citations": [
+      "§1910.119(h)(2)(i)",
+      "§1910.119(h)(2)(ii)",
+      "§1910.119(h)(2)(iv)"
+    ]
+  },
+  "prompt_sha256": "b7b450ffaff160965bbeba99a5ed7674cb6c8b2a1e0a617a36f5de64426d5208",
+  "input_tokens": 8241,
+  "output_tokens": 942,
+  "estimated_cost_usd": 0.025902,
+  "stop_reason": "end_turn"
+}

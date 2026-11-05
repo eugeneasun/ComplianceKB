@@ -1,0 +1,202 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-021",
+  "candidate_ids": [
+    "OSHA-REC-007",
+    "OSHA-REC-006",
+    "OSHA-REC-024",
+    "OSHA-REC-003",
+    "OSHA-REC-011",
+    "OSHA-REC-015",
+    "OSHA-REC-023",
+    "OSHA-REC-026",
+    "OSHA-REC-013",
+    "OSHA-REC-016",
+    "OSHA-REC-014",
+    "OSHA-REC-002",
+    "OSHA-REC-010",
+    "OSHA-REC-012",
+    "OSHA-REC-009",
+    "OSHA-REC-001",
+    "OSHA-REC-017",
+    "OSHA-PSM-032",
+    "OSHA-REC-005",
+    "OSHA-REC-021"
+  ],
+  "retrieval": {
+    "frameworks": [],
+    "scope_reason": "unrestricted_fallback",
+    "expanded_query": "An employee was admitted to a hospital after becoming ill during the weekend, and a supervisor asks whether OSHA must be notified within 24 hours.\nThe establishment is under federal OSHA, but the facts do not say whether the illness was work-related or whether the admission was for in-patient treatment.\ninpatient hospitalization amputation report recordable case",
+    "candidate_pool_size": 108,
+    "results": [
+      {
+        "id": "OSHA-REC-007",
+        "score": 61.67763797564792,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-REC-006",
+        "score": 37.804199968696814,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-REC-024",
+        "score": 32.35391192859511,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-REC-003",
+        "score": 29.108047341458864,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-REC-011",
+        "score": 28.121660050557384,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-REC-015",
+        "score": 28.087844241277107,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-REC-023",
+        "score": 27.983108260861403,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-REC-026",
+        "score": 27.508851847513647,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-REC-013",
+        "score": 26.263367664172655,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-REC-016",
+        "score": 25.295029182037318,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-REC-014",
+        "score": 24.981004690113807,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-REC-002",
+        "score": 23.86841750541725,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-REC-010",
+        "score": 23.671903778449963,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-REC-012",
+        "score": 22.973518289994058,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-REC-009",
+        "score": 22.355579497842236,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-REC-001",
+        "score": 21.785720518957373,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-REC-017",
+        "score": 21.59754514799559,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-PSM-032",
+        "score": 21.110021646091514,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-REC-005",
+        "score": 17.58637238340042,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-REC-021",
+        "score": 17.247132146228214,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The 24-hour OSHA reporting duty under §1904.39(a)(2) applies only to in-patient hospitalization resulting from a work-related incident. The scenario does not establish that the illness was work-related or that the hospitalization was for in-patient treatment, so the governing trigger cannot be confirmed.",
+    "missing_information_or_escalation_reason": "Need to know whether the illness was work-related and whether the hospital admission was for in-patient treatment; both facts are required to determine if the 24-hour reporting duty under §1904.39(a)(2) is triggered.",
+    "predicted_requirement_ids": [
+      "OSHA-REC-007"
+    ],
+    "predicted_citations": [
+      "§1904.39(a)(2)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-REC-007",
+        "supporting_quote": "Within twenty-four (24) hours after the in-patient hospitalization of one or more employees or an employee's amputation or an employee's loss of an eye, as a result of a work-related incident, you must report the event to OSHA.",
+        "matched_scenario_fact": "a supervisor asks whether OSHA must be notified within 24 hours"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The 24-hour OSHA reporting duty under §1904.39(a)(2) applies only to in-patient hospitalization resulting from a work-related incident. The scenario does not establish that the illness was work-related or that the hospitalization was for in-patient treatment, so the governing trigger cannot be confirmed.",
+    "missing_information_or_escalation_reason": "Need to know whether the illness was work-related and whether the hospital admission was for in-patient treatment; both facts are required to determine if the 24-hour reporting duty under §1904.39(a)(2) is triggered."
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-REC-007",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "manifest_or_form"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The 24-hour OSHA reporting duty under §1904.39(a)(2) applies only to in-patient hospitalization resulting from a work-related incident. The scenario does not establish that the illness was work-related or that the hospitalization was for in-patient treatment, so the governing trigger cannot be confirmed.",
+    "missing_information_or_escalation_reason": "Need to know whether the illness was work-related and whether the hospital admission was for in-patient treatment; both facts are required to determine if the 24-hour reporting duty under §1904.39(a)(2) is triggered.",
+    "predicted_requirement_ids": [
+      "OSHA-REC-007"
+    ],
+    "predicted_citations": [
+      "§1904.39(a)(2)"
+    ]
+  },
+  "prompt_sha256": "7b6f9f8fa80b2d15284c51071c90165d1cb1bdf00b72c6885e2b6e454d74d331",
+  "input_tokens": 4993,
+  "output_tokens": 392,
+  "estimated_cost_usd": 0.013906,
+  "stop_reason": "end_turn"
+}

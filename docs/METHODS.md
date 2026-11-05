@@ -1,3 +1,11 @@
+# Current presentation: v5 (November 5, 2026)
+
+The current poster uses focused BM25 retrieval and one model call per question. See [v5 methods, complete results and limits](V5_RESULTS.md). Run `python tools/run_v5.py "annual energy-control inspection" --output generated/v5_preview.json` for a zero-API preview, and `python tools/reproduce_v5.py` to rescore saved answers. No NumPy or embedding package is required for the runtime. NumPy is optional for exact bootstrap rechecking.
+
+## Historical September study (preserved below)
+
+The following original documentation concerns the 240-call experiment. It is not the current v5 setup.
+
 # Methods and interpretation
 
 ## Knowledge representation and agent

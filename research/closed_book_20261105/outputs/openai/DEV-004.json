@@ -1,0 +1,54 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.119(m)(1)",
+        "requirement_text": "Investigate each incident that resulted in, or could reasonably have resulted in, a catastrophic release of a highly hazardous chemical. Audit check: confirm the near miss was entered into the PSM incident-investigation process despite no injury.",
+        "matched_scenario_fact": "\"could reasonably have produced a catastrophic toxic release\""
+      },
+      {
+        "source_clause": "29 CFR 1910.119(m)(2)",
+        "requirement_text": "Initiate the investigation promptly, and no later than 48 hours after the incident. Audit check: verify the investigation start date/time against the event time 12 hours ago.",
+        "matched_scenario_fact": "\"the event occurred 12 hours ago\""
+      },
+      {
+        "source_clause": "29 CFR 1910.119(m)(3)",
+        "requirement_text": "Prepare an incident-investigation report containing the incident date, investigation start date, incident description, contributing factors, and recommendations. Audit check: review the completed report for each required element.",
+        "matched_scenario_fact": "\"A near miss at a covered process\""
+      },
+      {
+        "source_clause": "29 CFR 1910.119(m)(4)",
+        "requirement_text": "Use an investigation team with at least one person knowledgeable in the process involved. Audit check: retain team membership/role information showing relevant process knowledge.",
+        "matched_scenario_fact": "\"at a covered process\""
+      },
+      {
+        "source_clause": "29 CFR 1910.119(m)(5)",
+        "requirement_text": "Review the investigation report with affected personnel whose job tasks are relevant to the incident findings, including contract employees where applicable. Audit check: retain evidence of review or communication to affected employees and relevant contractors.",
+        "matched_scenario_fact": "\"affected employees and contractors work in the area\""
+      },
+      {
+        "source_clause": "29 CFR 1910.119(m)(6)",
+        "requirement_text": "Address and resolve the report findings and recommendations promptly, document resolutions and corrective actions, and retain that documentation. Audit check: trace each recommendation to a documented resolution or corrective-action status.",
+        "matched_scenario_fact": "\"A near miss at a covered process\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "retention_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The stated near miss at a covered PSM process could reasonably have caused a catastrophic toxic release, directly triggering OSHA PSM incident-investigation requirements. Lack of an injury does not remove that trigger. The event remains within the 48-hour investigation-initiation deadline. This explains the applicable requirements and proposed audit checks; it does not establish compliance or authorize operations.",
+    "missing_information_or_escalation_reason": "No material applicability fact is missing because the scenario states Federal OSHA PSM applies and identifies a covered process. Execution records may be needed to assess performance, but are not needed to identify these duties."
+  },
+  "prompt_sha256": "57250910c0cc8a101a97be0debc8d0bcbdc5aeca74cb3fbe00c0752f48eb137f",
+  "input_tokens": 715,
+  "output_tokens": 883,
+  "estimated_cost_usd": 0.012026,
+  "stop_reason": "completed"
+}

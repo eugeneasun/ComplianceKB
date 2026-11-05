@@ -1,0 +1,19 @@
+{
+  "modules": [
+    "audit_development_errors",
+    "bm25_baseline",
+    "evaluate_benchmark",
+    "resolve_record_outputs",
+    "review_agent_v4",
+    "run_focused_benchmark",
+    "run_improvement_benchmark",
+    "run_llm_benchmark",
+    "scoped_agent_v5",
+    "scoped_retriever"
+  ],
+  "third_party_dependencies": [],
+  "one_model_call_per_query": true,
+  "default_release": "v1.2.0",
+  "default_top_k": 20,
+  "model_weights_trained": false
+}

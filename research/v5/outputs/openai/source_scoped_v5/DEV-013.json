@@ -1,0 +1,239 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "returned_model": "gpt-5.6-terra",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-013",
+  "candidate_ids": [
+    "OSHA-REC-013",
+    "OSHA-REC-014",
+    "OSHA-REC-022",
+    "OSHA-REC-006",
+    "OSHA-REC-023",
+    "OSHA-REC-007",
+    "OSHA-REC-001",
+    "OSHA-REC-024",
+    "OSHA-REC-003",
+    "OSHA-REC-009",
+    "OSHA-REC-026",
+    "OSHA-REC-011",
+    "OSHA-REC-015",
+    "OSHA-REC-021",
+    "OSHA-REC-002",
+    "OSHA-REC-012",
+    "OSHA-REC-018",
+    "OSHA-REC-019",
+    "OSHA-REC-020",
+    "OSHA-REC-017"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_RECORDKEEPING"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "A new employee receives orientation on how to report injuries. A supervisor later threatens discipline after the employee reports a work-related injury.\nFederal OSHA recordkeeping rules apply.\nemployee training process assignment received understood document\ninjury illness reporting procedure employee discrimination",
+    "candidate_pool_size": 26,
+    "results": [
+      {
+        "id": "OSHA-REC-013",
+        "score": 24.111191793717552,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-REC-014",
+        "score": 20.742438532888865,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-REC-022",
+        "score": 19.632445642288502,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-REC-006",
+        "score": 18.792386395278083,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-REC-023",
+        "score": 17.552049015651278,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-REC-007",
+        "score": 17.4681352217029,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-REC-001",
+        "score": 15.21927079522636,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-REC-024",
+        "score": 13.876770783065417,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-REC-003",
+        "score": 13.241866434669662,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-REC-009",
+        "score": 11.519699947417136,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-REC-026",
+        "score": 10.484882604656505,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-REC-011",
+        "score": 10.362252580934243,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-REC-015",
+        "score": 10.144989930819175,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-REC-021",
+        "score": 9.740062154747687,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-REC-002",
+        "score": 9.309111787692538,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-REC-012",
+        "score": 7.19531510337605,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-REC-018",
+        "score": 5.447207834505313,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-REC-019",
+        "score": 5.067108290460286,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-REC-020",
+        "score": 5.067108290460286,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-REC-017",
+        "score": 4.971492106607069,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "onboarding_new_employee",
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "procedure",
+      "training_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The orientation directly implicates informing the new employee of the injury-reporting procedure. The later threat directly implicates the requirement for a reasonable, non-deterrent reporting procedure and the prohibition on discrimination for reporting. The facts support explaining these duties, but do not establish whether the threat legally constitutes discrimination or whether the employer’s procedure was reasonable in operation.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-REC-022",
+      "OSHA-REC-013",
+      "OSHA-REC-014"
+    ],
+    "predicted_citations": [
+      "§1904.35(b)(1)(i)",
+      "§1904.35(b)(1)(ii)",
+      "§1904.35(b)(1)(iv)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-REC-022",
+        "supporting_quote": "You must inform each employee of your procedure for reporting work-related injuries and illnesses;",
+        "matched_scenario_fact": "\"A new employee receives orientation on how to report injuries.\""
+      },
+      {
+        "id": "OSHA-REC-013",
+        "supporting_quote": "A procedure is not reasonable if it would deter or discourage a reasonable employee from accurately reporting a workplace injury or illness;",
+        "matched_scenario_fact": "\"A supervisor later threatens discipline after the employee reports a work-related injury.\""
+      },
+      {
+        "id": "OSHA-REC-014",
+        "supporting_quote": "You must not discharge or in any manner discriminate against any employee for reporting a work-related injury or illness.",
+        "matched_scenario_fact": "\"A supervisor later threatens discipline after the employee reports a work-related injury.\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "onboarding_new_employee",
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "procedure",
+      "training_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The orientation directly implicates informing the new employee of the injury-reporting procedure. The later threat directly implicates the requirement for a reasonable, non-deterrent reporting procedure and the prohibition on discrimination for reporting. The facts support explaining these duties, but do not establish whether the threat legally constitutes discrimination or whether the employer’s procedure was reasonable in operation.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-REC-022",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-REC-013",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-REC-014",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on",
+      "onboarding_new_employee"
+    ],
+    "predicted_evidence_labels": [
+      "complaint_record",
+      "procedure",
+      "training_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The orientation directly implicates informing the new employee of the injury-reporting procedure. The later threat directly implicates the requirement for a reasonable, non-deterrent reporting procedure and the prohibition on discrimination for reporting. The facts support explaining these duties, but do not establish whether the threat legally constitutes discrimination or whether the employer’s procedure was reasonable in operation.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-REC-022",
+      "OSHA-REC-013",
+      "OSHA-REC-014"
+    ],
+    "predicted_citations": [
+      "§1904.35(b)(1)(i)",
+      "§1904.35(b)(1)(ii)",
+      "§1904.35(b)(1)(iv)"
+    ]
+  },
+  "prompt_sha256": "d8e6f315968a921b91b834e0ea4d64642a99c95140d7f0ac9f949269e2e3da60",
+  "input_tokens": 2716,
+  "output_tokens": 1062,
+  "estimated_cost_usd": 0.018176,
+  "stop_reason": "completed"
+}

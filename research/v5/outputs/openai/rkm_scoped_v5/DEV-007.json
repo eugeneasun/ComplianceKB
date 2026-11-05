@@ -1,0 +1,229 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "returned_model": "gpt-5.6-terra",
+  "system": "rkm_scoped_v5",
+  "scenario_id": "DEV-007",
+  "candidate_ids": [
+    "OSHA-LOTO-001",
+    "OSHA-LOTO-002",
+    "OSHA-LOTO-005",
+    "OSHA-LOTO-008",
+    "OSHA-LOTO-009",
+    "OSHA-LOTO-007",
+    "OSHA-LOTO-011",
+    "OSHA-LOTO-003",
+    "OSHA-LOTO-006",
+    "OSHA-LOTO-010",
+    "OSHA-LOTO-004"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_LOTO"
+    ],
+    "scope_reason": "inferred_focused_subject",
+    "expanded_query": "Maintenance employees will enter a machine to clear a jam, and unexpected startup or release of stored pneumatic energy could injure them.\nThe activity is covered servicing under federal OSHA's hazardous-energy-control standard.\nservicing maintenance hazardous energy isolation stored energy control procedure",
+    "candidate_pool_size": 11,
+    "results": [
+      {
+        "id": "OSHA-LOTO-001",
+        "score": 30.514554072091702,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-LOTO-002",
+        "score": 18.103220150223372,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-LOTO-005",
+        "score": 12.982875903071854,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-LOTO-008",
+        "score": 11.731756737071134,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-LOTO-009",
+        "score": 11.583420924698453,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-LOTO-007",
+        "score": 11.025468192611331,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-LOTO-011",
+        "score": 9.206038551119738,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-LOTO-003",
+        "score": 7.902244329548895,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-LOTO-006",
+        "score": 5.907177123514886,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-LOTO-010",
+        "score": 5.209161115881997,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-LOTO-004",
+        "score": 1.8962037990092906,
+        "rank": 11
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "always_on",
+      "equipment_change"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure",
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The described covered servicing exposes employees entering the machine to unexpected startup and stored pneumatic energy. The employer’s energy-control program and documented, specific procedure govern the work; required isolation hardware and operation of energy-isolating devices apply, and pneumatic stored energy must be rendered safe after lockout/tagout devices are applied. No contractor, device-removal, retraining, or periodic-inspection event is stated.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-LOTO-001",
+      "OSHA-LOTO-002",
+      "OSHA-LOTO-003",
+      "OSHA-LOTO-004",
+      "OSHA-LOTO-008",
+      "OSHA-LOTO-009"
+    ],
+    "predicted_citations": [
+      "§1910.147(c)(1)",
+      "§1910.147(c)(4)(i)",
+      "§1910.147(c)(4)(ii)",
+      "§1910.147(c)(5)(i)",
+      "§1910.147(d)(3)",
+      "§1910.147(d)(5)(i)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-LOTO-001",
+        "supporting_quote": "the machine or equipment shall be isolated from the energy source and rendered inoperative.",
+        "matched_scenario_fact": "“unexpected startup or release of stored pneumatic energy could injure them.”"
+      },
+      {
+        "id": "OSHA-LOTO-002",
+        "supporting_quote": "Procedures shall be developed, documented and utilized for the control of potentially hazardous energy",
+        "matched_scenario_fact": "“Maintenance employees will enter a machine to clear a jam”"
+      },
+      {
+        "id": "OSHA-LOTO-003",
+        "supporting_quote": "The procedures shall clearly and specifically outline the scope, purpose, authorization, rules, and techniques",
+        "matched_scenario_fact": "“Maintenance employees will enter a machine to clear a jam”"
+      },
+      {
+        "id": "OSHA-LOTO-004",
+        "supporting_quote": "other hardware shall be provided by the employer for isolating, securing or blocking of machines or equipment from energy sources.",
+        "matched_scenario_fact": "“unexpected startup or release of stored pneumatic energy could injure them.”"
+      },
+      {
+        "id": "OSHA-LOTO-008",
+        "supporting_quote": "All energy isolating devices that are needed to control the energy to the machine or equipment shall be physically located and operated",
+        "matched_scenario_fact": "“Maintenance employees will enter a machine to clear a jam”"
+      },
+      {
+        "id": "OSHA-LOTO-009",
+        "supporting_quote": "all potentially hazardous stored or residual energy shall be relieved, disconnected, restrained, and otherwise rendered safe.",
+        "matched_scenario_fact": "“release of stored pneumatic energy could injure them.”"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "always_on",
+      "equipment_change"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure",
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The described covered servicing exposes employees entering the machine to unexpected startup and stored pneumatic energy. The employer’s energy-control program and documented, specific procedure govern the work; required isolation hardware and operation of energy-isolating devices apply, and pneumatic stored energy must be rendered safe after lockout/tagout devices are applied. No contractor, device-removal, retraining, or periodic-inspection event is stated.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-LOTO-001",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-LOTO-002",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-LOTO-003",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-LOTO-004",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-LOTO-008",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-LOTO-009",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on",
+      "equipment_change"
+    ],
+    "predicted_evidence_labels": [
+      "physical_condition",
+      "procedure",
+      "written_program"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The described covered servicing exposes employees entering the machine to unexpected startup and stored pneumatic energy. The employer’s energy-control program and documented, specific procedure govern the work; required isolation hardware and operation of energy-isolating devices apply, and pneumatic stored energy must be rendered safe after lockout/tagout devices are applied. No contractor, device-removal, retraining, or periodic-inspection event is stated.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-LOTO-001",
+      "OSHA-LOTO-002",
+      "OSHA-LOTO-003",
+      "OSHA-LOTO-004",
+      "OSHA-LOTO-008",
+      "OSHA-LOTO-009"
+    ],
+    "predicted_citations": [
+      "§1910.147(c)(1)",
+      "§1910.147(c)(4)(i)",
+      "§1910.147(c)(4)(ii)",
+      "§1910.147(c)(5)(i)",
+      "§1910.147(d)(3)",
+      "§1910.147(d)(5)(i)"
+    ]
+  },
+  "prompt_sha256": "7d130197d75a069069765ec29648ac2a8c3ca51ac9ff7dbcff6485ced28d47f0",
+  "input_tokens": 3087,
+  "output_tokens": 1522,
+  "estimated_cost_usd": 0.024437999999999998,
+  "stop_reason": "completed"
+}

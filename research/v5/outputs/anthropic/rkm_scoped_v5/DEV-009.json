@@ -1,0 +1,204 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "rkm_scoped_v5",
+  "scenario_id": "DEV-009",
+  "candidate_ids": [
+    "OSHA-REC-023",
+    "OSHA-REC-013",
+    "OSHA-REC-003",
+    "OSHA-REC-024",
+    "OSHA-REC-015",
+    "OSHA-REC-014",
+    "OSHA-REC-022",
+    "OSHA-REC-006",
+    "OSHA-REC-008",
+    "OSHA-REC-007",
+    "OSHA-REC-001",
+    "OSHA-REC-005",
+    "OSHA-REC-026",
+    "OSHA-REC-009",
+    "OSHA-REC-002",
+    "OSHA-REC-011",
+    "OSHA-REC-019",
+    "OSHA-REC-020",
+    "OSHA-REC-010",
+    "OSHA-REC-025"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_RECORDKEEPING"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "A former employee asks for the OSHA 301 Incident Report describing their own injury.\nThe employer maintains the requested report and is covered by federal OSHA recordkeeping rules.\ninjury illness reporting procedure employee discrimination",
+    "candidate_pool_size": 26,
+    "results": [
+      {
+        "id": "OSHA-REC-023",
+        "score": 31.570881853880554,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-REC-013",
+        "score": 19.752229180678984,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-REC-003",
+        "score": 17.578344425118534,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-REC-024",
+        "score": 15.522729220253783,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-REC-015",
+        "score": 14.05004468408061,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-REC-014",
+        "score": 13.634955456606054,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-REC-022",
+        "score": 12.241216710286093,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-REC-006",
+        "score": 12.008212082272332,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-REC-008",
+        "score": 11.224296539069137,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-REC-007",
+        "score": 10.499334065468464,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-REC-001",
+        "score": 10.065289238870818,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-REC-005",
+        "score": 8.784349469725585,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-REC-026",
+        "score": 8.131093815221295,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-REC-009",
+        "score": 7.925300551115415,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-REC-002",
+        "score": 7.170021829268578,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-REC-011",
+        "score": 7.048154411678585,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-REC-019",
+        "score": 5.884417894996456,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-REC-020",
+        "score": 5.758984950895418,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-REC-010",
+        "score": 5.58927810032209,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-REC-025",
+        "score": 5.107875580370736,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes a former employee requesting their own OSHA 301 Incident Report, which is directly governed by §1904.35(b)(2)(v)(A) requiring the employer to provide the report by the end of the next business day. No other record addresses this specific request type.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-REC-023"
+    ],
+    "predicted_citations": [
+      "§1904.35(b)(2)(v)(A)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-REC-023",
+        "supporting_quote": "When an employee, former employee, or personal representative asks for a copy of the OSHA 301 Incident Report describing an injury or illness to that employee or former employee, you must give the requester a copy of the OSHA 301 Incident Report containing that information by the end of the next business day.",
+        "matched_scenario_fact": "A former employee asks for the OSHA 301 Incident Report describing their own injury."
+      }
+    ],
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes a former employee requesting their own OSHA 301 Incident Report, which is directly governed by §1904.35(b)(2)(v)(A) requiring the employer to provide the report by the end of the next business day. No other record addresses this specific request type.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-REC-023",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes a former employee requesting their own OSHA 301 Incident Report, which is directly governed by §1904.35(b)(2)(v)(A) requiring the employer to provide the report by the end of the next business day. No other record addresses this specific request type.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-REC-023"
+    ],
+    "predicted_citations": [
+      "§1904.35(b)(2)(v)(A)"
+    ]
+  },
+  "prompt_sha256": "05b70da82cab1ed58cb2b247cdd4a82256a0e87d1a63fcafa053e26e72c74416",
+  "input_tokens": 8165,
+  "output_tokens": 318,
+  "estimated_cost_usd": 0.01951,
+  "stop_reason": "end_turn"
+}

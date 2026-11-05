@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.35(b)(1)(ii)",
+        "requirement_text": "The employer must establish a reasonable procedure for employees to report work-related injuries and illnesses promptly and accurately; the procedure must not deter or discourage reporting. Audit check: review the reporting procedure and whether its administration, including supervisory responses, could deter reports.",
+        "matched_scenario_fact": "\"how to report injuries\""
+      },
+      {
+        "source_clause": "29 CFR 1904.35(b)(1)(iii)",
+        "requirement_text": "The employer must inform each employee of the procedure for reporting work-related injuries and illnesses. Audit check: examine orientation content and delivery records or other reliable evidence that the new employee was informed of the reporting procedure.",
+        "matched_scenario_fact": "\"A new employee receives orientation\""
+      },
+      {
+        "source_clause": "29 CFR 1904.35(b)(1)(iv)",
+        "requirement_text": "The employer must not discharge or otherwise discriminate against an employee for reporting a work-related injury or illness. Audit check: preserve and review the supervisor's statement, the injury-report timeline, applicable discipline policy, and any subsequent employment action; assess whether the threatened discipline was connected to the report.",
+        "matched_scenario_fact": "\"threatens discipline after the employee reports a work-related injury\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "onboarding_new_employee",
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "procedure",
+      "training_record",
+      "incident_record",
+      "performance_evaluation"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Federal OSHA recordkeeping applicability is supplied. The scenario directly implicates employee reporting procedures, employee notice of that procedure, and the recordkeeping anti-retaliation provision. The facts support explaining these duties and proposing targeted audit checks, but do not establish whether the threat legally constituted discrimination or whether the employer complied.",
+    "missing_information_or_escalation_reason": "No additional applicability fact is needed to explain these requirements. Evidence such as the reporting procedure, orientation materials, supervisor statement, and discipline records would be needed to evaluate implementation, not to identify the governing rule."
+  },
+  "prompt_sha256": "dd22a81e122d678038c08e5be3d23e8999906623c892ff72e2cd3fea528c4abb",
+  "input_tokens": 702,
+  "output_tokens": 944,
+  "estimated_cost_usd": 0.012732,
+  "stop_reason": "completed"
+}

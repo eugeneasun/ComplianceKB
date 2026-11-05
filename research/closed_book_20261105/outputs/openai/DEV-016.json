@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.1200(g)(8)",
+        "requirement_text": "Maintain workplace copies of required safety data sheets and ensure they are readily accessible during each work shift to employees in their work areas. Electronic or alternative access cannot create barriers to immediate employee access.",
+        "matched_scenario_fact": "\"During the night shift, an employee handling a hazardous chemical cannot immediately access its safety data sheet.\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "safety_data_sheet",
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Because Hazard Communication applies and the employer uses the hazardous chemical in the employee’s work area, the SDS accessibility requirement directly applies. The reported inability to immediately access the SDS on the night shift is relevant to whether the required access arrangement is functioning. This is an audit-check proposal, not a compliance determination.",
+    "missing_information_or_escalation_reason": "Audit check: confirm the current SDS exists for the chemical and test whether night-shift employees can obtain it immediately in the work area, including during any electronic-system or access-control outage."
+  },
+  "prompt_sha256": "174523f34b359a14da3c1be8e9df879cb465accb436293d638b8a25c9eebc6c6",
+  "input_tokens": 707,
+  "output_tokens": 758,
+  "estimated_cost_usd": 0.01051,
+  "stop_reason": "completed"
+}

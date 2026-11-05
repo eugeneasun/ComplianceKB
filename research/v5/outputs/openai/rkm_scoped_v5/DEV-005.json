@@ -1,0 +1,297 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "returned_model": "gpt-5.6-terra",
+  "system": "rkm_scoped_v5",
+  "scenario_id": "DEV-005",
+  "candidate_ids": [
+    "OSHA-REC-005",
+    "OSHA-REC-017",
+    "OSHA-REC-025",
+    "OSHA-REC-026",
+    "OSHA-REC-001",
+    "OSHA-REC-020",
+    "OSHA-REC-008",
+    "OSHA-REC-019",
+    "OSHA-REC-010",
+    "OSHA-REC-011",
+    "OSHA-REC-018",
+    "OSHA-REC-004",
+    "OSHA-REC-015",
+    "OSHA-REC-013",
+    "OSHA-REC-016",
+    "OSHA-REC-009",
+    "OSHA-REC-003",
+    "OSHA-REC-024",
+    "OSHA-REC-023",
+    "OSHA-REC-012"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_RECORDKEEPING"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "At year end, a recordkeeping-covered establishment with 300 employees is preparing its injury and illness annual summary and the following year's posting and electronic submission.\nFederal OSHA jurisdiction; the establishment is required to keep Part 1904 records.\nannual periodic inspection review certification",
+    "candidate_pool_size": 26,
+    "results": [
+      {
+        "id": "OSHA-REC-005",
+        "score": 27.499305474211518,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-REC-017",
+        "score": 26.53569922296457,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-REC-025",
+        "score": 22.80499713097013,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-REC-026",
+        "score": 21.05642035622265,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-REC-001",
+        "score": 19.57474553412405,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-REC-020",
+        "score": 18.59240890675212,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-REC-008",
+        "score": 18.121762256653163,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-REC-019",
+        "score": 17.870929200653457,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-REC-010",
+        "score": 17.350032691099056,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-REC-011",
+        "score": 16.852661633842455,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-REC-018",
+        "score": 16.490270433046543,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-REC-004",
+        "score": 15.135704271347592,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-REC-015",
+        "score": 10.091734541973377,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-REC-013",
+        "score": 10.079293525391382,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-REC-016",
+        "score": 9.545396871334418,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-REC-009",
+        "score": 8.948729137220894,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-REC-003",
+        "score": 8.631539129701917,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-REC-024",
+        "score": 8.234352702117363,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-REC-023",
+        "score": 7.9387161707817855,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-REC-012",
+        "score": 7.898191418545507,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "annual_review"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "manifest_or_form",
+      "certification",
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "For the covered establishment’s year-end process, review and correct the OSHA 300 Log, create and certify the annual summary, and post it conspicuously by February 1 through April 30. Because the establishment has 300 employees and is Part 1904 recordkeeping-covered, it must electronically submit OSHA Form 300A information under the stated 250-or-more criterion.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-REC-004",
+      "OSHA-REC-018",
+      "OSHA-REC-019",
+      "OSHA-REC-020",
+      "OSHA-REC-005",
+      "OSHA-REC-025",
+      "OSHA-REC-017"
+    ],
+    "predicted_citations": [
+      "§1904.32(a)(1)",
+      "§1904.32(a)(2)",
+      "§1904.32(a)(3)",
+      "§1904.32(a)(4)",
+      "§1904.32(b)(5)",
+      "§1904.32(b)(6)",
+      "§1904.41(a)(1)(ii)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-REC-004",
+        "supporting_quote": "“Review the OSHA 300 Log to verify that the entries are complete and accurate, and correct any deficiencies identified;”",
+        "matched_scenario_fact": "“At year end”"
+      },
+      {
+        "id": "OSHA-REC-018",
+        "supporting_quote": "“Create an annual summary of injuries and illnesses recorded on the OSHA 300 Log;”",
+        "matched_scenario_fact": "“preparing its injury and illness annual summary”"
+      },
+      {
+        "id": "OSHA-REC-019",
+        "supporting_quote": "“Certify the summary; and”",
+        "matched_scenario_fact": "“preparing its injury and illness annual summary”"
+      },
+      {
+        "id": "OSHA-REC-020",
+        "supporting_quote": "“Post the annual summary.”",
+        "matched_scenario_fact": "“the following year's posting”"
+      },
+      {
+        "id": "OSHA-REC-005",
+        "supporting_quote": "“You must post a copy of the annual summary in each establishment in a conspicuous place or places where notices to employees are customarily posted.”",
+        "matched_scenario_fact": "“the following year's posting”"
+      },
+      {
+        "id": "OSHA-REC-025",
+        "supporting_quote": "“You must post the summary no later than February 1 of the year following the year covered by the records and keep the posting in place until April 30.”",
+        "matched_scenario_fact": "“the following year's posting”"
+      },
+      {
+        "id": "OSHA-REC-017",
+        "supporting_quote": "“If your establishment had 250 or more employees at any time during the previous calendar year, and this part requires your establishment to keep records, then you must electronically submit information from OSHA Form 300A Summary of Work-Related Injuries and Illnesses to OSHA or OSHA's designee.”",
+        "matched_scenario_fact": "“a recordkeeping-covered establishment with 300 employees”"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "annual_review"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "manifest_or_form",
+      "certification",
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "For the covered establishment’s year-end process, review and correct the OSHA 300 Log, create and certify the annual summary, and post it conspicuously by February 1 through April 30. Because the establishment has 300 employees and is Part 1904 recordkeeping-covered, it must electronically submit OSHA Form 300A information under the stated 250-or-more criterion.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-REC-004",
+      "source_quote_exact": false,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-REC-018",
+      "source_quote_exact": false,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-REC-019",
+      "source_quote_exact": false,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-REC-020",
+      "source_quote_exact": false,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-REC-005",
+      "source_quote_exact": false,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-REC-025",
+      "source_quote_exact": false,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-REC-017",
+      "source_quote_exact": false,
+      "scenario_fact_exact": false
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "annual_review"
+    ],
+    "predicted_evidence_labels": [
+      "certification",
+      "incident_record",
+      "manifest_or_form",
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "For the covered establishment’s year-end process, review and correct the OSHA 300 Log, create and certify the annual summary, and post it conspicuously by February 1 through April 30. Because the establishment has 300 employees and is Part 1904 recordkeeping-covered, it must electronically submit OSHA Form 300A information under the stated 250-or-more criterion.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-REC-004",
+      "OSHA-REC-018",
+      "OSHA-REC-019",
+      "OSHA-REC-020",
+      "OSHA-REC-005",
+      "OSHA-REC-025",
+      "OSHA-REC-017"
+    ],
+    "predicted_citations": [
+      "§1904.32(a)(1)",
+      "§1904.32(a)(2)",
+      "§1904.32(a)(3)",
+      "§1904.32(a)(4)",
+      "§1904.32(b)(5)",
+      "§1904.32(b)(6)",
+      "§1904.41(a)(1)(ii)"
+    ]
+  },
+  "prompt_sha256": "80117983a3948e8d3e7fe1755ab604edadb2cddac0f12ba68bfd03cb837ae17d",
+  "input_tokens": 4967,
+  "output_tokens": 820,
+  "estimated_cost_usd": 0.019774,
+  "stop_reason": "completed"
+}

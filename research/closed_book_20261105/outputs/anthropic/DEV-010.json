@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.35(b)(2)(iv)",
+        "requirement_text": "An employer must provide an authorized employee representative access to the OSHA Form 301 Incident Report, but must redact the employee's name, address, and other personally identifying information unless the employee has given written consent.",
+        "matched_scenario_fact": "authorized employee representative asks for OSHA 301 reports covering represented employees"
+      },
+      {
+        "source_clause": "29 CFR 1904.35(b)(2)(v)",
+        "requirement_text": "The employer must provide the requested records to the employee, former employee, personal representative, or authorized employee representative within 1 business day of the request.",
+        "matched_scenario_fact": "requests for OSHA 301 reports"
+      },
+      {
+        "source_clause": "29 CFR 1904.35(a)",
+        "requirement_text": "Employers must set up a way for employees and their representatives to report injuries and must inform them of this process, and must not discourage reporting; access provisions tie to this participation right.",
+        "matched_scenario_fact": "the request is valid and concerns represented employees"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "retention_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Under 29 CFR 1904.35(b)(2), an authorized employee representative is entitled to a redacted version of OSHA 301 reports (removing personally identifying data) within one business day, unless the affected employee has given written authorization for full disclosure. This governs the stated request directly.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "625eaca9a71ed54e4ec0f8c0d77c3b78bcfa4dc35c3472a3b7ca33c6f5d71bd5",
+  "input_tokens": 1713,
+  "output_tokens": 756,
+  "estimated_cost_usd": 0.010986000000000001,
+  "stop_reason": "end_turn"
+}

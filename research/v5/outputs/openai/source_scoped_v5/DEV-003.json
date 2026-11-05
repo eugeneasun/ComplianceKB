@@ -1,0 +1,317 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "returned_model": "gpt-5.6-terra",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-003",
+  "candidate_ids": [
+    "OSHA-PSM-021",
+    "OSHA-PSM-022",
+    "OSHA-PSM-029",
+    "OSHA-PSM-004",
+    "OSHA-PSM-043",
+    "OSHA-PSM-047",
+    "OSHA-PSM-031",
+    "OSHA-PSM-013",
+    "OSHA-PSM-002",
+    "OSHA-PSM-026",
+    "OSHA-PSM-019",
+    "OSHA-PSM-042",
+    "OSHA-PSM-030",
+    "OSHA-PSM-006",
+    "OSHA-PSM-009",
+    "OSHA-PSM-018",
+    "OSHA-PSM-008",
+    "OSHA-PSM-041",
+    "OSHA-PSM-003",
+    "OSHA-PSM-016"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_PSM"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "A covered chemical process has undergone a significant equipment and technology modification. Management wants to introduce highly hazardous chemicals and restart production.\nThe modification changes process safety information and is not a replacement in kind; federal OSHA PSM applies.\nmanagement change replacement in kind process safety information pre startup review",
+    "candidate_pool_size": 55,
+    "results": [
+      {
+        "id": "OSHA-PSM-021",
+        "score": 55.243474770748755,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-PSM-022",
+        "score": 44.69699892713223,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-PSM-029",
+        "score": 39.483509596778966,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-PSM-004",
+        "score": 29.447136262424554,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-PSM-043",
+        "score": 27.796224697521467,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-PSM-047",
+        "score": 24.76063279405771,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-PSM-031",
+        "score": 20.18676083304477,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-PSM-013",
+        "score": 17.985657192857865,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-PSM-002",
+        "score": 17.77566748568353,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-PSM-026",
+        "score": 17.34528723716451,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-PSM-019",
+        "score": 17.338327226374837,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-PSM-042",
+        "score": 16.223910910320207,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-PSM-030",
+        "score": 15.838480482501135,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-PSM-006",
+        "score": 13.376748636432977,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-PSM-009",
+        "score": 13.110480749201903,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-PSM-018",
+        "score": 12.98714893409296,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-PSM-008",
+        "score": 12.483587493115346,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-PSM-041",
+        "score": 11.805051103470719,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-PSM-003",
+        "score": 11.781087016663031,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-PSM-016",
+        "score": 11.421221279273361,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "equipment_change",
+      "procedure_change",
+      "new_process_startup"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure",
+      "training_record",
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Because the non-replacement-in-kind modification changes process safety information, written management-of-change controls, updated safety information, and review of affected operating procedures apply. The modification also triggers a pre-startup safety review. Before highly hazardous chemicals are introduced, that review must confirm conforming equipment, adequate procedures, completed modified-facility MOC, and completed operator training. Affected operations, maintenance, and contract employees require change training before startup, with operator-training verification records.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-029",
+      "OSHA-PSM-042",
+      "OSHA-PSM-043",
+      "OSHA-PSM-047",
+      "OSHA-PSM-021",
+      "OSHA-PSM-022",
+      "OSHA-PSM-030",
+      "OSHA-PSM-018"
+    ],
+    "predicted_citations": [
+      "§1910.119(f)(3)",
+      "§1910.119(g)(3)",
+      "§1910.119(i)(1)",
+      "§1910.119(i)(2)",
+      "§1910.119(l)(1)",
+      "§1910.119(l)(2)",
+      "§1910.119(l)(3)",
+      "§1910.119(l)(4)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-PSM-029",
+        "supporting_quote": "The employer shall establish and implement written procedures to manage changes (except for \"replacements in kind\") to process chemicals, technology, equipment, and procedures",
+        "matched_scenario_fact": "“significant equipment and technology modification”"
+      },
+      {
+        "id": "OSHA-PSM-042",
+        "supporting_quote": "The procedures shall assure that the following considerations are addressed prior to any change: The technical basis for the proposed change; Impact of change on safety and health; Modifications to operating procedures",
+        "matched_scenario_fact": "“significant equipment and technology modification”"
+      },
+      {
+        "id": "OSHA-PSM-043",
+        "supporting_quote": "If a change covered by this paragraph results in a change in the process safety information required by paragraph (d) of this section, such information shall be updated accordingly.",
+        "matched_scenario_fact": "“The modification changes process safety information”"
+      },
+      {
+        "id": "OSHA-PSM-047",
+        "supporting_quote": "The operating procedures shall be reviewed as often as necessary to assure that they reflect current operating practice, including changes that result from changes in process chemicals, technology, and equipment",
+        "matched_scenario_fact": "“significant equipment and technology modification”"
+      },
+      {
+        "id": "OSHA-PSM-021",
+        "supporting_quote": "The employer shall perform a pre-startup safety review for new facilities and for modified facilities when the modification is significant enough to require a change in the process safety information.",
+        "matched_scenario_fact": "“The modification changes process safety information”"
+      },
+      {
+        "id": "OSHA-PSM-022",
+        "supporting_quote": "The pre-startup safety review shall confirm that prior to the introduction of highly hazardous chemicals to a process:",
+        "matched_scenario_fact": "“Management wants to introduce highly hazardous chemicals and restart production.”"
+      },
+      {
+        "id": "OSHA-PSM-030",
+        "supporting_quote": "Employees involved in operating a process and maintenance and contract employees whose job tasks will be affected by a change in the process shall be informed of, and trained in, the change prior to start-up",
+        "matched_scenario_fact": "“restart production”"
+      },
+      {
+        "id": "OSHA-PSM-018",
+        "supporting_quote": "The employer shall prepare a record which contains the identity of the employee, the date of training, and the means used to verify that the employee understood the training.",
+        "matched_scenario_fact": "“restart production”"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "equipment_change",
+      "procedure_change",
+      "new_process_startup"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure",
+      "training_record",
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Because the non-replacement-in-kind modification changes process safety information, written management-of-change controls, updated safety information, and review of affected operating procedures apply. The modification also triggers a pre-startup safety review. Before highly hazardous chemicals are introduced, that review must confirm conforming equipment, adequate procedures, completed modified-facility MOC, and completed operator training. Affected operations, maintenance, and contract employees require change training before startup, with operator-training verification records.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-PSM-029",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-PSM-042",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-PSM-043",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-PSM-047",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-PSM-021",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-PSM-022",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-PSM-030",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-PSM-018",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "facility_change",
+      "new_process_startup",
+      "onboarding_new_employee"
+    ],
+    "predicted_evidence_labels": [
+      "inspection_record",
+      "procedure",
+      "training_record",
+      "written_program"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Because the non-replacement-in-kind modification changes process safety information, written management-of-change controls, updated safety information, and review of affected operating procedures apply. The modification also triggers a pre-startup safety review. Before highly hazardous chemicals are introduced, that review must confirm conforming equipment, adequate procedures, completed modified-facility MOC, and completed operator training. Affected operations, maintenance, and contract employees require change training before startup, with operator-training verification records.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-029",
+      "OSHA-PSM-042",
+      "OSHA-PSM-043",
+      "OSHA-PSM-047",
+      "OSHA-PSM-021",
+      "OSHA-PSM-022",
+      "OSHA-PSM-030",
+      "OSHA-PSM-018"
+    ],
+    "predicted_citations": [
+      "§1910.119(f)(3)",
+      "§1910.119(g)(3)",
+      "§1910.119(i)(1)",
+      "§1910.119(i)(2)",
+      "§1910.119(l)(1)",
+      "§1910.119(l)(2)",
+      "§1910.119(l)(3)",
+      "§1910.119(l)(4)"
+    ]
+  },
+  "prompt_sha256": "acab6b89fbae4cebd8a8e699eb9d8f9d128a6d48cc39aa78721b5199bd942b57",
+  "input_tokens": 2709,
+  "output_tokens": 1164,
+  "estimated_cost_usd": 0.019386,
+  "stop_reason": "completed"
+}

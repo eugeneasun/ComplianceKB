@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.35(b)(1)(i)",
+        "requirement_text": "Employer must establish a reasonable procedure for employees to report work-related injuries and illnesses promptly and accurately.",
+        "matched_scenario_fact": "receives orientation on how to report injuries"
+      },
+      {
+        "source_clause": "29 CFR 1904.35(b)(1)(iv)",
+        "requirement_text": "A reporting procedure is not reasonable if it would deter or discourage a reasonable employee from accurately reporting a workplace injury or illness, including through threats of discipline for reporting.",
+        "matched_scenario_fact": "supervisor later threatens discipline after the employee reports a work-related injury"
+      },
+      {
+        "source_clause": "29 CFR 1904.36",
+        "requirement_text": "Section 11(c) of the OSH Act prohibits employers from discriminating against an employee for reporting a work-related injury or illness; employees may file a complaint with OSHA if they believe they have been discriminated against for such reporting.",
+        "matched_scenario_fact": "supervisor later threatens discipline after the employee reports a work-related injury"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "onboarding_new_employee",
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "training_record",
+      "complaint_record",
+      "incident_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The facts clearly implicate OSHA's injury-reporting procedure rule (1904.35) and anti-retaliation protections (1904.36). The supervisor's threat after a report is a recognized deterrent scenario the rule directly addresses, so the governing standards can be explained without further applicability facts.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "dd22a81e122d678038c08e5be3d23e8999906623c892ff72e2cd3fea528c4abb",
+  "input_tokens": 1705,
+  "output_tokens": 801,
+  "estimated_cost_usd": 0.01142,
+  "stop_reason": "end_turn"
+}

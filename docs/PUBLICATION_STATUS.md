@@ -1,11 +1,11 @@
 # Presentation and publication status
 
-**Last updated: October 14, 2026.**
+**Last updated: November 5, 2026.**
 
-## Upcoming presentations
+## Presentation materials
 
-- **Berkeley Engineering Undergraduate Research Poster Session:** prepared for October 15, 2026.
-- **AIAS+ 2026 — Chen Institute Symposium for AI Advancing Science and Society:** accepted for poster presentation, based on the author's acceptance correspondence; preparing to present at the symposium. The [official AIAS+ website](https://www.aiasplus.org/) confirms the symposium name and Chen Institute association. It does not independently establish the acceptance of this particular project.
+- **Berkeley Engineering Undergraduate Research Poster Session:** historical poster prepared for October 15, 2026.
+- **AIAS+ 2026 — Chen Institute Symposium for AI Advancing Science and Society:** accepted for poster presentation, based on the author's acceptance correspondence; v5 A0 poster prepared for November 6, 2026. The [official AIAS+ website](https://www.aiasplus.org/) confirms the symposium name and Chen Institute association. It does not independently establish the acceptance of this particular project.
 
 AIAS+ and the Chen Institute symposium are the same event. This project does not claim a separate invited Chen Institute lecture, an oral-talk slot, or two independent conference acceptances.
 
@@ -19,6 +19,10 @@ No final ACM publication-eligibility decision or proceedings publication is asse
 
 ## Author-shared materials
 
-The repository contains the October 1 submission manuscript, the final ESS poster and selected research artifacts. The manuscript retains its original anonymous submission title page; the README and poster identify Eugene Sun and Dupeng Liu. It is an author-shared submission copy, not a publisher version of record.
+The repository contains the October 1 submission manuscript, the current v5 AIAS+ poster, historical ESS poster and selected research artifacts. The manuscript retains its original anonymous submission title page; the README and poster identify Eugene Sun and Dupeng Liu. It is an author-shared submission copy, not a publisher version of record.
 
 The repository owner explicitly authorized public disclosure of these materials. Reviewer correspondence, the response-to-reviewers file, emails, supervisor summaries and original personal verification workbooks remain excluded. Source-review fields and paired labels are published only as selected, identity-free projections. See `NOTICE.md` for license and third-party attribution scope.
+
+## v5 update
+
+The November 5 update adds the single-call focused BM25 development experiment (96 answers) and matching A0 poster. It does not rewrite the original submission manuscript or assert a new publication outcome. Later joint multi-model explorations are not this presentation method.

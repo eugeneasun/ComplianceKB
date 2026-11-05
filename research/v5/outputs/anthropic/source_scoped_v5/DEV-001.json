@@ -1,0 +1,232 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-001",
+  "candidate_ids": [
+    "OSHA-HAZCOM-007",
+    "OSHA-HAZCOM-016",
+    "OSHA-HAZCOM-002",
+    "OSHA-HAZCOM-005",
+    "OSHA-HAZCOM-013",
+    "OSHA-HAZCOM-010",
+    "OSHA-HAZCOM-014",
+    "OSHA-HAZCOM-001",
+    "OSHA-HAZCOM-015",
+    "OSHA-HAZCOM-004",
+    "OSHA-HAZCOM-006",
+    "OSHA-HAZCOM-012",
+    "OSHA-HAZCOM-011",
+    "OSHA-HAZCOM-003",
+    "OSHA-HAZCOM-008",
+    "OSHA-HAZCOM-009"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_HAZCOM"
+    ],
+    "scope_reason": "inferred_focused_subject",
+    "expanded_query": "A plant begins using a new solvent in a maintenance area. Employees will decant it into workplace containers and have not previously been trained on its hazards.\nUS workplace covered by federal OSHA; the solvent is hazardous; the employer uses but does not manufacture the chemical.\nservicing maintenance hazardous energy isolation stored energy control procedure",
+    "candidate_pool_size": 16,
+    "results": [
+      {
+        "id": "OSHA-HAZCOM-007",
+        "score": 35.05495499692237,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-HAZCOM-016",
+        "score": 15.828669065338056,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-HAZCOM-002",
+        "score": 12.875112014400324,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-HAZCOM-005",
+        "score": 12.76831156955575,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-HAZCOM-013",
+        "score": 12.101799649395705,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-HAZCOM-010",
+        "score": 11.132322330167408,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-HAZCOM-014",
+        "score": 10.828439951375584,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-HAZCOM-001",
+        "score": 10.145500596893699,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-HAZCOM-015",
+        "score": 9.932247718608139,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-HAZCOM-004",
+        "score": 9.500228079315077,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-HAZCOM-006",
+        "score": 8.376066573964373,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-HAZCOM-012",
+        "score": 7.8177415471995895,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-HAZCOM-011",
+        "score": 6.031122087558797,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-HAZCOM-003",
+        "score": 5.7606941350106515,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-HAZCOM-008",
+        "score": 5.720690211717237,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-HAZCOM-009",
+        "score": 4.489419790109589,
+        "rank": 16
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "chemical_procurement",
+      "new_process_startup"
+    ],
+    "predicted_evidence_labels": [
+      "training_record",
+      "safety_data_sheet",
+      "procedure"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes introduction of a new hazardous chemical not previously trained on, directly triggering the HazCom training requirement (h)(1)/(h)(3). SDS availability is required for used chemicals, and the portable container labeling exception governs decanting into workplace containers for immediate use.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-HAZCOM-007",
+      "OSHA-HAZCOM-016",
+      "OSHA-HAZCOM-005",
+      "OSHA-HAZCOM-013"
+    ],
+    "predicted_citations": [
+      "§1910.1200(f)(8)",
+      "§1910.1200(g)(1)",
+      "§1910.1200(h)(1)",
+      "§1910.1200(h)(3)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-HAZCOM-007",
+        "supporting_quote": "Employers shall provide employees with effective information and training on hazardous chemicals in their work area at the time of their initial assignment, and whenever a new chemical hazard the employees have not previously been trained about is introduced into their work area.",
+        "matched_scenario_fact": "a new solvent in a maintenance area...have not previously been trained on its hazards"
+      },
+      {
+        "id": "OSHA-HAZCOM-016",
+        "supporting_quote": "Employee training shall include at least: ... The physical, health, simple asphyxiation... hazards... of the chemicals in the work area",
+        "matched_scenario_fact": "have not previously been trained on its hazards"
+      },
+      {
+        "id": "OSHA-HAZCOM-005",
+        "supporting_quote": "Employers shall have a safety data sheet in the workplace for each hazardous chemical which they use.",
+        "matched_scenario_fact": "the solvent is hazardous; the employer uses but does not manufacture the chemical"
+      },
+      {
+        "id": "OSHA-HAZCOM-013",
+        "supporting_quote": "The employer is not required to label portable containers into which hazardous chemicals are transferred from labeled containers, and which are intended only for the immediate use of the employee who performs the transfer.",
+        "matched_scenario_fact": "Employees will decant it into workplace containers"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "chemical_procurement",
+      "new_process_startup"
+    ],
+    "predicted_evidence_labels": [
+      "training_record",
+      "safety_data_sheet",
+      "procedure"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes introduction of a new hazardous chemical not previously trained on, directly triggering the HazCom training requirement (h)(1)/(h)(3). SDS availability is required for used chemicals, and the portable container labeling exception governs decanting into workplace containers for immediate use.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-HAZCOM-007",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-HAZCOM-016",
+      "source_quote_exact": false,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-HAZCOM-005",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-HAZCOM-013",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on",
+      "chemical_procurement",
+      "onboarding_new_employee"
+    ],
+    "predicted_evidence_labels": [
+      "physical_condition",
+      "safety_data_sheet",
+      "training_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes introduction of a new hazardous chemical not previously trained on, directly triggering the HazCom training requirement (h)(1)/(h)(3). SDS availability is required for used chemicals, and the portable container labeling exception governs decanting into workplace containers for immediate use.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-HAZCOM-007",
+      "OSHA-HAZCOM-016",
+      "OSHA-HAZCOM-005",
+      "OSHA-HAZCOM-013"
+    ],
+    "predicted_citations": [
+      "§1910.1200(f)(8)",
+      "§1910.1200(g)(1)",
+      "§1910.1200(h)(1)",
+      "§1910.1200(h)(3)"
+    ]
+  },
+  "prompt_sha256": "c0b3c23a2512de05e3d5f3768cf8dc65f1893e3cc9fdfba91f1701aefa48264a",
+  "input_tokens": 4608,
+  "output_tokens": 641,
+  "estimated_cost_usd": 0.015626,
+  "stop_reason": "end_turn"
+}

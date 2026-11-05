@@ -1,0 +1,38 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.39(a)(2)",
+        "requirement_text": "Employers must report any work-related in-patient hospitalization within 24 hours of knowing about the event and that it was work-related and met the reporting criteria.",
+        "matched_scenario_fact": "admitted to a hospital after becoming ill during the weekend"
+      },
+      {
+        "source_clause": "29 CFR 1904.39(b)(6)",
+        "requirement_text": "An in-patient hospitalization must be reported only if it involves formal admission for medical treatment, not merely observation or diagnostic testing.",
+        "matched_scenario_fact": "admitted to a hospital"
+      },
+      {
+        "source_clause": "29 CFR 1904.5(a)",
+        "requirement_text": "An injury or illness is considered work-related if an event or exposure in the work environment caused or contributed to the condition.",
+        "matched_scenario_fact": "the facts do not say whether the illness was work-related"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "Whether 24-hour reporting under 1904.39 applies depends on two unresolved facts: whether the illness was work-related (1904.5) and whether the hospitalization was a formal in-patient admission for treatment (1904.39(b)(6)). Without these, the governing duty cannot be confirmed.",
+    "missing_information_or_escalation_reason": "Need confirmation that (1) the illness arose from a work-related exposure/event, and (2) the hospital admission was formal in-patient treatment rather than observation/testing, to determine if 1904.39 reporting applies."
+  },
+  "prompt_sha256": "addf3b0b13382bbe944e972ccf31a956b2aec0e308c51c04594652083c3ac398",
+  "input_tokens": 1731,
+  "output_tokens": 628,
+  "estimated_cost_usd": 0.009742,
+  "stop_reason": "end_turn"
+}

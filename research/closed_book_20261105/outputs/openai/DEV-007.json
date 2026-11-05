@@ -1,0 +1,100 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.147(c)(1)",
+        "requirement_text": "Maintain an energy-control program consisting of energy-control procedures, employee training, and periodic inspections. Audit the written program for covered servicing involving this machine.",
+        "matched_scenario_fact": "\"covered servicing\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(2)(ii)",
+        "requirement_text": "Use lockout where the energy-isolating device can be locked out, unless the employer can demonstrate that tagout provides full employee protection; use tagout where the device cannot be locked out. Audit the isolating device's lockability and any documented full-protection basis for tagout.",
+        "matched_scenario_fact": "\"unexpected startup or release of stored pneumatic energy\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(4)(ii)",
+        "requirement_text": "Develop, document, and use machine-specific energy-control procedures stating their scope, purpose, authorization, rules, and techniques. The documentation exception is unavailable if stored or residual energy may exist or reaccumulate; pneumatic stored energy is stated here.",
+        "matched_scenario_fact": "\"release of stored pneumatic energy\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(5)(i)",
+        "requirement_text": "Provide the locks, tags, chains, wedges, key blocks, adapter pins, self-locking fasteners, or other hardware needed to isolate energy sources effectively. Audit that suitable devices are available for the machine's energy-isolating points.",
+        "matched_scenario_fact": "\"unexpected startup\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(7)(i)(A)",
+        "requirement_text": "Train each authorized employee in recognizing applicable hazardous-energy sources, the type and magnitude of available energy, and the methods and means necessary for energy isolation and control. Audit training for the maintenance employees who will perform the servicing.",
+        "matched_scenario_fact": "\"Maintenance employees\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(7)(iv)",
+        "requirement_text": "Certify employee training, including each employee's name and training dates. Audit the training certification for maintenance personnel assigned to clear the jam.",
+        "matched_scenario_fact": "\"Maintenance employees will enter a machine\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(d)(1)",
+        "requirement_text": "Before shutdown, the authorized employee must know the machine's energy type and magnitude, associated hazards, and the method for controlling the energy. Audit the job procedure's pneumatic-energy identification and isolation steps.",
+        "matched_scenario_fact": "\"stored pneumatic energy\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(d)(3)",
+        "requirement_text": "Shut down the machine using the established orderly procedure before energy isolation and servicing. Audit that the documented procedure identifies the required shutdown sequence.",
+        "matched_scenario_fact": "\"enter a machine to clear a jam\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(d)(4)",
+        "requirement_text": "Physically locate and operate each energy-isolating device so the machine is isolated from its energy source. Audit identification and operation of the pneumatic energy-isolating device.",
+        "matched_scenario_fact": "\"release of stored pneumatic energy\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(d)(5)",
+        "requirement_text": "Apply lockout or tagout devices to each energy-isolating device by authorized employees. Audit device application at every identified isolation point before entry.",
+        "matched_scenario_fact": "\"unexpected startup\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(d)(6)",
+        "requirement_text": "Dissipate, disconnect, restrain, or otherwise render safe stored or residual energy; continue to verify isolation if energy could reaccumulate. Audit bleeding, blocking, restraining, and any continued verification necessary for pneumatic energy.",
+        "matched_scenario_fact": "\"release of stored pneumatic energy\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(d)(7)(i)",
+        "requirement_text": "Before servicing begins, verify that isolation and deenergization have been accomplished, after ensuring personnel are not exposed. Audit the documented or observed verification step before employees enter the machine.",
+        "matched_scenario_fact": "\"Maintenance employees will enter a machine\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(6)(i)",
+        "requirement_text": "Conduct a periodic inspection of each energy-control procedure at least annually to correct deviations or inadequacies. Audit the current periodic-inspection record for this machine's procedure.",
+        "matched_scenario_fact": "\"covered servicing\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(6)(i)(C)",
+        "requirement_text": "Certify periodic inspections by identifying the machine or equipment, inspection date, employees included, and inspector. Audit the inspection certification for the machine involved in jam clearing.",
+        "matched_scenario_fact": "\"machine to clear a jam\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "process_assignment",
+      "annual_review",
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure",
+      "training_record",
+      "certification",
+      "inspection_record",
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The supplied context expressly identifies this as covered servicing under OSHA's hazardous-energy-control standard. The stated risks—unexpected startup and stored pneumatic energy—directly require energy isolation, lockout/tagout selection, stored-energy control, and verification before entry. This is a regulatory explanation and audit-check proposal only, not permission to perform the work or a compliance determination.",
+    "missing_information_or_escalation_reason": "Lockability of the machine's energy-isolating device is not supplied; it determines lockout versus the conditional tagout path under 29 CFR 1910.147(c)(2)(ii), but does not prevent explaining the governing rule."
+  },
+  "prompt_sha256": "577d4661009918b39410b1233329c1980d33335b2d47f197937af73130ff1537",
+  "input_tokens": 713,
+  "output_tokens": 3252,
+  "estimated_cost_usd": 0.04045,
+  "stop_reason": "completed"
+}

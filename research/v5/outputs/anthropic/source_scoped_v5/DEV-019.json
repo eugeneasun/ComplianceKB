@@ -1,0 +1,198 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-019",
+  "candidate_ids": [
+    "OSHA-HAZCOM-010",
+    "OSHA-HAZCOM-007",
+    "OSHA-HAZCOM-005",
+    "OSHA-HAZCOM-016",
+    "OSHA-HAZCOM-001",
+    "OSHA-HAZCOM-008",
+    "OSHA-HAZCOM-011",
+    "OSHA-HAZCOM-002",
+    "OSHA-HAZCOM-006",
+    "OSHA-HAZCOM-012",
+    "OSHA-HAZCOM-014",
+    "OSHA-HAZCOM-004",
+    "OSHA-HAZCOM-009",
+    "OSHA-HAZCOM-013",
+    "OSHA-HAZCOM-015",
+    "OSHA-HAZCOM-003"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_HAZCOM"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "Two employers share a worksite where one employer's hazardous chemicals may expose the other employer's workers.\nFederal OSHA Hazard Communication applies and both employers have employees on site.\n",
+    "candidate_pool_size": 16,
+    "results": [
+      {
+        "id": "OSHA-HAZCOM-010",
+        "score": 22.283584650321494,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-HAZCOM-007",
+        "score": 12.378838905045654,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-HAZCOM-005",
+        "score": 9.553517979584091,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-HAZCOM-016",
+        "score": 9.055437522980904,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-HAZCOM-001",
+        "score": 8.939689411374772,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-HAZCOM-008",
+        "score": 8.385649318288081,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-HAZCOM-011",
+        "score": 8.098301472678083,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-HAZCOM-002",
+        "score": 7.107789416103924,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-HAZCOM-006",
+        "score": 7.004009267349751,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-HAZCOM-012",
+        "score": 5.0009645364666895,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-HAZCOM-014",
+        "score": 4.040911640577432,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-HAZCOM-004",
+        "score": 3.7976568007636886,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-HAZCOM-009",
+        "score": 3.6742505045455727,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-HAZCOM-013",
+        "score": 2.50544605010007,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-HAZCOM-015",
+        "score": 2.044782000832157,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-HAZCOM-003",
+        "score": 1.9894585375527312,
+        "rank": 16
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "facility_change",
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "safety_data_sheet"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes a multi-employer worksite with potential cross-exposure to hazardous chemicals, directly triggering the multi-employer provision requiring SDS access methods within the written HazCom program. This is the specific governing rule; no conflicting or missing applicability facts prevent explaining it.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-HAZCOM-010",
+      "OSHA-HAZCOM-001"
+    ],
+    "predicted_citations": [
+      "§1910.1200(e)(1)",
+      "§1910.1200(e)(2)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-HAZCOM-010",
+        "supporting_quote": "Employers who produce, use, or store hazardous chemicals at a workplace in such a way that the employees of other employer(s) may be exposed shall additionally ensure that the hazard communication programs developed and implemented under this paragraph (e) include the methods the employer will use to provide the other employer(s) on-site access to safety data sheets for each hazardous chemical.",
+        "matched_scenario_fact": "Two employers share a worksite where one employer's hazardous chemicals may expose the other employer's workers."
+      },
+      {
+        "id": "OSHA-HAZCOM-001",
+        "supporting_quote": "Employers shall develop, implement, and maintain at each workplace, a written hazard communication program which at least describes how the criteria specified in paragraphs (f), (g), and (h) of this section for labels and other forms of warning, safety data sheets, and employee information and training will be met.",
+        "matched_scenario_fact": "Federal OSHA Hazard Communication applies and both employers have employees on site."
+      }
+    ],
+    "predicted_trigger_labels": [
+      "facility_change",
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "safety_data_sheet"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes a multi-employer worksite with potential cross-exposure to hazardous chemicals, directly triggering the multi-employer provision requiring SDS access methods within the written HazCom program. This is the specific governing rule; no conflicting or missing applicability facts prevent explaining it.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-HAZCOM-010",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-HAZCOM-001",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "written_program"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes a multi-employer worksite with potential cross-exposure to hazardous chemicals, directly triggering the multi-employer provision requiring SDS access methods within the written HazCom program. This is the specific governing rule; no conflicting or missing applicability facts prevent explaining it.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-HAZCOM-010",
+      "OSHA-HAZCOM-001"
+    ],
+    "predicted_citations": [
+      "§1910.1200(e)(1)",
+      "§1910.1200(e)(2)"
+    ]
+  },
+  "prompt_sha256": "3d090538bb49d3bdc4867e7421cb0e0dded6db6a656d6f7dc82b607fdea818f4",
+  "input_tokens": 4576,
+  "output_tokens": 536,
+  "estimated_cost_usd": 0.014512,
+  "stop_reason": "end_turn"
+}

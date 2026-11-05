@@ -1,0 +1,45 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.1200(e)(1)",
+        "requirement_text": "Develop, implement, and maintain a written hazard communication program for the workplace. Audit check: obtain the current written program and confirm it addresses the shared-worksite arrangement.",
+        "matched_scenario_fact": "Federal OSHA Hazard Communication applies"
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(e)(2)(i)",
+        "requirement_text": "The written program must state how the employer will inform other employers of hazardous chemicals known to be present. Audit check: verify the program’s chemical-notification method and records or communications used for the other employer.",
+        "matched_scenario_fact": "Two employers share a worksite"
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(e)(2)(ii)",
+        "requirement_text": "The written program must state how the employer will inform other employers of precautions needed to protect workers during normal operating conditions and foreseeable emergencies. Audit check: review communicated handling, exposure-control, PPE, and emergency precautions applicable to the chemicals.",
+        "matched_scenario_fact": "hazardous chemicals may expose the other employer's workers"
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(e)(2)(iii)",
+        "requirement_text": "The written program must state how the employer will provide other employers access to safety data sheets. Audit check: verify the specified SDS-access system is available to the other employer for chemicals at the shared worksite.",
+        "matched_scenario_fact": "Two employers share a worksite"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure",
+      "safety_data_sheet"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Because OSHA Hazard Communication applicability and a shared workplace with two employers are stated, the multi-employer written-program provisions directly govern. The audit should test the documented communication methods and SDS-access arrangement; absence of supplied records does not prevent explaining these duties.",
+    "missing_information_or_escalation_reason": "No material applicability fact is missing for the multi-employer communication requirements. Actual implementation and adequacy of the controls, communications, and SDS access would require records and site-specific review."
+  },
+  "prompt_sha256": "3a650855e09ff91c9a8f43fddd22766bac56e04febedc1f4f0c18dbd3ba88ba1",
+  "input_tokens": 703,
+  "output_tokens": 1387,
+  "estimated_cost_usd": 0.01805,
+  "stop_reason": "completed"
+}

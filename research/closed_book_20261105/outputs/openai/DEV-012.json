@@ -1,0 +1,45 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.39(b)(1)",
+        "requirement_text": "The OSHA reporting requirement for an in-patient hospitalization or amputation applies only when the hospitalization or amputation occurs within 24 hours of the work-related incident. Confirm the incident-to-event timing; the stated amputation and hospitalization may each independently satisfy the reportable-event category if that condition is met.",
+        "matched_scenario_fact": "\"work-related amputation\""
+      },
+      {
+        "source_clause": "29 CFR 1904.39(a)(2)",
+        "requirement_text": "Report a work-related in-patient hospitalization, amputation, or loss of an eye to OSHA within 24 hours after the reportable event occurs. One OSHA report may describe both the amputation and the in-patient hospitalization arising from this event.",
+        "matched_scenario_fact": "\"admitted for in-patient treatment\""
+      },
+      {
+        "source_clause": "29 CFR 1904.39(b)(3)",
+        "requirement_text": "If the employer did not learn of the reportable incident at the time it occurred, make the OSHA report within the applicable reporting period after learning of the incident. Audit the employer's documented discovery time and OSHA-report submission or call record.",
+        "matched_scenario_fact": "\"the employer learned of it today\""
+      },
+      {
+        "source_clause": "29 CFR 1904.29(b)(3)",
+        "requirement_text": "Enter each recordable injury or illness on the OSHA 300 Log and OSHA 301 Incident Report, or equivalent forms, within seven calendar days of receiving information that a recordable injury or illness occurred. Retain completed log and incident-report evidence for audit review.",
+        "matched_scenario_fact": "\"the case is recordable\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "manifest_or_form",
+      "retention_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "A work-related amputation and in-patient hospitalization are OSHA severe-injury reporting categories, subject to the event-within-24-hours condition. The employer's later knowledge changes the reporting clock under the specified provision. The stated recordability independently supports the OSHA 300/301 entry requirement. This explains duties and audit checks only; it does not establish timely reporting or compliance.",
+    "missing_information_or_escalation_reason": "Exact incident, hospitalization/admission, amputation, employer-discovery, and OSHA-report timestamps are needed to calculate the reporting deadline and audit timeliness. They are missing proof details, not a barrier to explaining the governing requirements."
+  },
+  "prompt_sha256": "41a392892e29677b6aeb73e639f9e4ad603caed179f069dc36107354d7f7fd4b",
+  "input_tokens": 704,
+  "output_tokens": 2594,
+  "estimated_cost_usd": 0.032536,
+  "stop_reason": "completed"
+}

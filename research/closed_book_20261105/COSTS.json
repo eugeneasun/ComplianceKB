@@ -1,0 +1,8 @@
+{
+  "estimated_usd": {
+    "openai": 0.518424,
+    "anthropic": 0.26862
+  },
+  "total_estimated_usd": 0.7870440000000001,
+  "note": "Recorded-rate token estimates, not invoices. Exactly48 successful calls; no score-based retry."
+}

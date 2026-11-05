@@ -1,0 +1,152 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "rkm_scoped_v5",
+  "scenario_id": "DEV-018",
+  "candidate_ids": [
+    "OSHA-LOTO-010",
+    "OSHA-LOTO-001",
+    "OSHA-LOTO-007",
+    "OSHA-LOTO-008",
+    "OSHA-LOTO-011",
+    "OSHA-LOTO-005",
+    "OSHA-LOTO-003",
+    "OSHA-LOTO-009",
+    "OSHA-LOTO-006",
+    "OSHA-LOTO-002",
+    "OSHA-LOTO-004"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_LOTO"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "A shift ends with a lock still attached, but the employee who applied it has left the site and cannot be reached.\nFederal OSHA LOTO applies; management wants another employee to remove the device.\n",
+    "candidate_pool_size": 11,
+    "results": [
+      {
+        "id": "OSHA-LOTO-010",
+        "score": 18.496145090573908,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-LOTO-001",
+        "score": 8.326508455321484,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-LOTO-007",
+        "score": 4.58800191133761,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-LOTO-008",
+        "score": 4.433601455834408,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-LOTO-011",
+        "score": 4.157321555882102,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-LOTO-005",
+        "score": 4.098406308366099,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-LOTO-003",
+        "score": 1.760667047093143,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-LOTO-009",
+        "score": 1.453431047245116,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-LOTO-006",
+        "score": 1.1706059827979105,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-LOTO-002",
+        "score": 0.8014015157233563,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-LOTO-004",
+        "score": 0.43590839805225134,
+        "rank": 11
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "physical_condition",
+      "procedure"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario directly implicates the removal-by-applying-employee rule. The standard requires removal by the applying employee, but permits removal by another employee only under employer-directed specific procedures ensuring equivalent safety when that employee is unavailable, matching the stated facts precisely.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-LOTO-010"
+    ],
+    "predicted_citations": [
+      "§1910.147(e)(3)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-LOTO-010",
+        "supporting_quote": "Each lockout or tagout device shall be removed from each energy isolating device by the employee who applied the device.",
+        "matched_scenario_fact": "the employee who applied it has left the site and cannot be reached"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "physical_condition",
+      "procedure"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario directly implicates the removal-by-applying-employee rule. The standard requires removal by the applying employee, but permits removal by another employee only under employer-directed specific procedures ensuring equivalent safety when that employee is unavailable, matching the stated facts precisely.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-LOTO-010",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario directly implicates the removal-by-applying-employee rule. The standard requires removal by the applying employee, but permits removal by another employee only under employer-directed specific procedures ensuring equivalent safety when that employee is unavailable, matching the stated facts precisely.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-LOTO-010"
+    ],
+    "predicted_citations": [
+      "§1910.147(e)(3)"
+    ]
+  },
+  "prompt_sha256": "52ba955b1a91dd38feaf56fd45855bf06873ad80a7590865a43076bfd3cf6a69",
+  "input_tokens": 5468,
+  "output_tokens": 268,
+  "estimated_cost_usd": 0.013616,
+  "stop_reason": "end_turn"
+}

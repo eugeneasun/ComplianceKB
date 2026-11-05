@@ -1,0 +1,28 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.1200(f)(11)",
+        "requirement_text": "Employers are not required to label portable containers into which hazardous chemicals are transferred from labeled containers, if intended only for immediate use by the employee who performs the transfer.",
+        "matched_scenario_fact": "transfers a hazardous chemical from a labeled drum into a portable container and will use all of it immediately during the same task"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "process_assignment"
+    ],
+    "predicted_evidence_labels": [
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario matches the HazCom immediate-use exemption: the employee transferring the chemical retains control and uses it entirely within the same work shift/task, so no secondary container label is required under 1910.1200(f)(11).",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "721893dab1323a34bccc3ea704824935f35a6476aa66575a82deedd534450547",
+  "input_tokens": 1703,
+  "output_tokens": 335,
+  "estimated_cost_usd": 0.006756,
+  "stop_reason": "end_turn"
+}

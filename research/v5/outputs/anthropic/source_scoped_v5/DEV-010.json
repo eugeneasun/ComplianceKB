@@ -1,0 +1,204 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-010",
+  "candidate_ids": [
+    "OSHA-REC-024",
+    "OSHA-REC-015",
+    "OSHA-REC-026",
+    "OSHA-REC-023",
+    "OSHA-REC-005",
+    "OSHA-REC-011",
+    "OSHA-REC-010",
+    "OSHA-REC-016",
+    "OSHA-REC-007",
+    "OSHA-REC-017",
+    "OSHA-REC-001",
+    "OSHA-REC-013",
+    "OSHA-REC-008",
+    "OSHA-REC-009",
+    "OSHA-REC-018",
+    "OSHA-REC-021",
+    "OSHA-REC-025",
+    "OSHA-REC-004",
+    "OSHA-REC-003",
+    "OSHA-REC-022"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_RECORDKEEPING"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "An authorized employee representative asks for OSHA 301 reports covering represented employees at one establishment.\nThe employer is covered by federal OSHA recordkeeping rules; the request is valid and concerns represented employees.\n",
+    "candidate_pool_size": 26,
+    "results": [
+      {
+        "id": "OSHA-REC-024",
+        "score": 27.23206975161004,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-REC-015",
+        "score": 17.574657528159342,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-REC-026",
+        "score": 14.881488405490202,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-REC-023",
+        "score": 14.368892872266173,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-REC-005",
+        "score": 13.850488770514563,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-REC-011",
+        "score": 12.148948755286952,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-REC-010",
+        "score": 12.076669123910198,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-REC-016",
+        "score": 11.882064998711604,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-REC-007",
+        "score": 9.763291223282774,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-REC-017",
+        "score": 9.380279058455356,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-REC-001",
+        "score": 9.348147660868769,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-REC-013",
+        "score": 8.786950187172556,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-REC-008",
+        "score": 7.324406188768746,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-REC-009",
+        "score": 6.869342688838726,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-REC-018",
+        "score": 6.100643809460525,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-REC-021",
+        "score": 5.885610753410086,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-REC-025",
+        "score": 5.067275787232046,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-REC-004",
+        "score": 4.854122144283826,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-REC-003",
+        "score": 4.695674997142203,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-REC-022",
+        "score": 3.3436922339215758,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario precisely matches §1904.35(b)(2)(v)(B): an authorized employee representative requesting OSHA 301 reports for represented employees at one establishment. The employer must provide the 'Tell us about the case' section within 7 calendar days, redacting other information.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-REC-024"
+    ],
+    "predicted_citations": [
+      "§1904.35(b)(2)(v)(B)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-REC-024",
+        "supporting_quote": "When an authorized employee representative asks for copies of the OSHA 301 Incident Reports for an establishment where the agent represents employees under a collective bargaining agreement, you must give copies of those forms to the authorized employee representative within 7 calendar days.",
+        "matched_scenario_fact": "An authorized employee representative asks for OSHA 301 reports covering represented employees at one establishment."
+      }
+    ],
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario precisely matches §1904.35(b)(2)(v)(B): an authorized employee representative requesting OSHA 301 reports for represented employees at one establishment. The employer must provide the 'Tell us about the case' section within 7 calendar days, redacting other information.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-REC-024",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario precisely matches §1904.35(b)(2)(v)(B): an authorized employee representative requesting OSHA 301 reports for represented employees at one establishment. The employer must provide the 'Tell us about the case' section within 7 calendar days, redacting other information.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-REC-024"
+    ],
+    "predicted_citations": [
+      "§1904.35(b)(2)(v)(B)"
+    ]
+  },
+  "prompt_sha256": "fa7e813e3c189883593eaadf7455fe649a51175fe8c560e0a17eeb315b0fa593",
+  "input_tokens": 4913,
+  "output_tokens": 323,
+  "estimated_cost_usd": 0.013056,
+  "stop_reason": "end_turn"
+}

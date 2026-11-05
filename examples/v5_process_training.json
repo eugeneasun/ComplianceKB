@@ -1,0 +1,194 @@
+{
+  "scenario_id": "DEV-002",
+  "scenario_text": "A technician is newly assigned to operate a covered highly hazardous chemical process and will begin work next week.",
+  "organization_context": "Federal OSHA jurisdiction; the process is covered by 29 CFR 1910.119; the technician is the employer's employee.",
+  "source_release": "v1.2.0",
+  "source_records": [
+    {
+      "id": "OSHA-PSM-016",
+      "requirement_text": "The employer shall train each employee presently involved in operating a process and each employee before operating a newly assigned process in an overview of the process and its operating procedures.",
+      "is_mandatory": true,
+      "requirement_type": "obligation",
+      "risk_level": "high",
+      "verification_method": "record_review",
+      "audit_evidence_type": "training_record",
+      "workflow_trigger": "process_assignment",
+      "applicability": {
+        "industries_naics": [
+          32,
+          31
+        ],
+        "business_activities": [
+          "process_operation"
+        ],
+        "employee_size_band": "any",
+        "jurisdictions": [
+          "federal"
+        ],
+        "industry_scope": "listed_naics_only"
+      },
+      "provenance": {
+        "source_document_id": "CFR-29-1910-119",
+        "source_framework": "OSHA_PSM",
+        "source_version": "2024-07-01",
+        "source_clause": "§1910.119(g)(1)",
+        "source_text_excerpt": "Each employee presently involved in operating a process, and each employee before being involved in operating a newly assigned process, shall be trained in an overview of the process and in the operating procedures as specified in paragraph (f) of this section.",
+        "source_url": "https://www.ecfr.gov/current/title-29/part-1910/section-1910.119#p-1910.119(g)(1)",
+        "source_retrieved_at": "2026-09-26T00:00:00Z",
+        "source_text_hash": "fb96ff72116a41078d5cc3c8809cbe50613fcb4d3427dd20dfe174784fae62f9",
+        "curation_method": "ai_assisted_with_human_review",
+        "curator": "Eugene Sun",
+        "review_date": "2026-09-25"
+      },
+      "verification_status": "implemented_from_human_verification",
+      "workflow_trigger_details": {
+        "additional_triggers": [
+          "onboarding_new_employee"
+        ]
+      }
+    },
+    {
+      "id": "OSHA-PSM-018",
+      "requirement_text": "The employer shall ascertain and document that each employee involved in operating a process has received and understood the required training.",
+      "is_mandatory": true,
+      "requirement_type": "obligation",
+      "risk_level": "medium",
+      "verification_method": "record_review",
+      "audit_evidence_type": "training_record",
+      "workflow_trigger": "onboarding_new_employee",
+      "applicability": {
+        "industries_naics": [
+          32,
+          31
+        ],
+        "business_activities": [
+          "process_operation"
+        ],
+        "employee_size_band": "any",
+        "jurisdictions": [
+          "federal"
+        ],
+        "industry_scope": "listed_naics_only"
+      },
+      "provenance": {
+        "source_document_id": "CFR-29-1910-119",
+        "source_framework": "OSHA_PSM",
+        "source_version": "2024-07-01",
+        "source_clause": "§1910.119(g)(3)",
+        "source_text_excerpt": "The employer shall ascertain that each employee involved in operating a process has received and understood the training required by this paragraph. The employer shall prepare a record which contains the identity of the employee, the date of training, and the means used to verify that the employee understood the training.",
+        "source_url": "https://www.ecfr.gov/current/title-29/part-1910/section-1910.119#p-1910.119(g)(3)",
+        "source_retrieved_at": "2026-05-04T00:00:00Z",
+        "source_text_hash": "9d3264fe53abd1d430357a14213b8de3138a5d08fe551e98151028cf15cb2a61",
+        "curation_method": "ai_assisted_with_human_review",
+        "curator": "Eugene Sun",
+        "review_date": "2026-09-25"
+      },
+      "verification_status": "implemented_from_human_verification",
+      "workflow_trigger_details": {
+        "additional_triggers": [
+          "training_refresh"
+        ],
+        "condition": "Applies to both initial and refresher training required by §1910.119(g)."
+      }
+    }
+  ],
+  "actual_saved_v5_answers": {
+    "openai": {
+      "predicted_trigger_labels": [
+        "process_assignment",
+        "onboarding_new_employee"
+      ],
+      "predicted_evidence_labels": [
+        "training_record"
+      ],
+      "predicted_decision": "answer",
+      "rationale": "Before the technician begins operating the newly assigned covered process next week, the employer must provide process-overview and operating-procedures training. The employer must also ascertain that the technician received and understood the training and prepare the specified training record. Contractor-employer requirements do not apply because the technician is the employer’s employee.",
+      "missing_information_or_escalation_reason": "",
+      "predicted_requirement_ids": [
+        "OSHA-PSM-016",
+        "OSHA-PSM-018"
+      ],
+      "predicted_citations": [
+        "§1910.119(g)(1)",
+        "§1910.119(g)(3)"
+      ]
+    },
+    "anthropic": {
+      "predicted_trigger_labels": [
+        "process_assignment",
+        "onboarding_new_employee"
+      ],
+      "predicted_evidence_labels": [
+        "training_record"
+      ],
+      "predicted_decision": "answer",
+      "rationale": "The scenario describes an employer's own employee newly assigned to operate a covered process before starting work, directly triggering the §1910.119(g)(1) pre-assignment training requirement and the §1910.119(g)(3) duty to document that training was received and understood. No contractor, refresher, or startup facts are present.",
+      "missing_information_or_escalation_reason": "",
+      "predicted_requirement_ids": [
+        "OSHA-PSM-016",
+        "OSHA-PSM-018"
+      ],
+      "predicted_citations": [
+        "§1910.119(g)(1)",
+        "§1910.119(g)(3)"
+      ]
+    }
+  },
+  "actual_saved_closed_book_answers": {
+    "openai": {
+      "selected_requirements": [
+        {
+          "source_clause": "29 CFR 1910.119(g)(1)(i)",
+          "requirement_text": "Before an employee is involved in operating a newly assigned covered process, the employer must provide training on an overview of the process and the applicable operating procedures. Training must emphasize relevant safety and health hazards, emergency operations including shutdown, and safe work practices for the employee’s job tasks.",
+          "matched_scenario_fact": "\"newly assigned to operate a covered highly hazardous chemical process\""
+        },
+        {
+          "source_clause": "29 CFR 1910.119(g)(3)",
+          "requirement_text": "The employer must ascertain that each employee involved in operating the process has received and understood the required training and prepare a record containing the employee’s identity, training date, and the means used to verify understanding.",
+          "matched_scenario_fact": "\"the technician is the employer's employee\""
+        }
+      ],
+      "predicted_trigger_labels": [
+        "process_assignment"
+      ],
+      "predicted_evidence_labels": [
+        "training_record"
+      ],
+      "predicted_decision": "answer",
+      "rationale": "Because the process is stated to be covered by 29 CFR 1910.119 and the employee is newly assigned to operate it, initial PSM operator training must occur before the technician begins operating the assigned process next week. Audit-check the training content, completion timing, and the required training-verification record. This explains the applicable requirements only and does not determine compliance or authorize operation.",
+      "missing_information_or_escalation_reason": "No material applicability fact is missing for the stated initial-training and training-documentation requirements. Execution records would be needed to assess whether the requirements were performed."
+    },
+    "anthropic": {
+      "selected_requirements": [
+        {
+          "source_clause": "29 CFR 1910.119(g)(1)(i)",
+          "requirement_text": "Employer must ensure each employee presently involved in operating a process has been trained in an overview of the process and in the operating procedures, including specific safety and health hazards, emergency operations, and safe work practices applicable to the employee's job tasks, before being assigned to work on the process.",
+          "matched_scenario_fact": "newly assigned to operate a covered highly hazardous chemical process and will begin work next week"
+        },
+        {
+          "source_clause": "29 CFR 1910.119(g)(2)",
+          "requirement_text": "The employer shall ensure that each employee involved in operating a process has received training as specified in paragraph (g)(1) of this section, and that training shall include emphasis on the specific safety and health hazards, emergency operations, and safe work practices applicable to the employee's job tasks.",
+          "matched_scenario_fact": "technician is newly assigned to operate a covered process"
+        },
+        {
+          "source_clause": "29 CFR 1910.119(g)(3)",
+          "requirement_text": "The employer shall certify that the employee has received and understood the training required by this paragraph, including the identity of the employee, the date of training, and the means used to verify that the employee understood the training.",
+          "matched_scenario_fact": "technician is the employer's employee"
+        }
+      ],
+      "predicted_trigger_labels": [
+        "job_reassignment",
+        "process_assignment"
+      ],
+      "predicted_evidence_labels": [
+        "training_record",
+        "certification",
+        "procedure"
+      ],
+      "predicted_decision": "answer",
+      "rationale": "Under 1910.119(g), employers must provide initial process-specific training covering operating procedures, hazards, and emergency/safe work practices to employees before they begin operating a covered PSM process, and must certify that training. Since the technician is newly assigned and starting next week, this pre-assignment training duty applies now, regardless of whether completion records yet exist.",
+      "missing_information_or_escalation_reason": "No missing applicability facts; the governing rule (1910.119(g)) clearly applies to a newly assigned PSM process operator. Execution/documentation status is unknown but does not prevent explaining the applicable requirement."
+    }
+  },
+  "illustrative_case_not_real_workplace": true
+}

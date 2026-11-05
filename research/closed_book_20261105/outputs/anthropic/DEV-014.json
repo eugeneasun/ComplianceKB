@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.119(o)(1)",
+        "requirement_text": "Employers must certify that they have evaluated compliance with the PSM standard at least every three years.",
+        "matched_scenario_fact": "three-year compliance audit"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(o)(3)",
+        "requirement_text": "A report of the audit findings must be developed.",
+        "matched_scenario_fact": "has identified deficiencies"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(o)(4)",
+        "requirement_text": "The employer shall promptly determine and document an appropriate response to each finding of the compliance audit and document that deficiencies have been corrected.",
+        "matched_scenario_fact": "deficiencies that require corrective action"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(o)(5)",
+        "requirement_text": "Employers shall retain the two most recent compliance audit reports.",
+        "matched_scenario_fact": "three-year compliance audit"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "periodic_review",
+      "audit_preparation"
+    ],
+    "predicted_evidence_labels": [
+      "inspection_record",
+      "retention_record",
+      "written_program"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario squarely implicates 1910.119(o), the PSM compliance audit provision requiring triennial audits, documented findings, prompt documented response to deficiencies, and retention of records. No disputed facts or missing applicability facts prevent explaining these governing duties; only execution records are unaddressed, which does not block explanation.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "c6798f4483bd1fa45685f7e97c6ce1a0a42c3cdac0f22a74e6faa536afff1ec2",
+  "input_tokens": 1696,
+  "output_tokens": 755,
+  "estimated_cost_usd": 0.010942,
+  "stop_reason": "end_turn"
+}

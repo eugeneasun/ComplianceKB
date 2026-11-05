@@ -1,0 +1,221 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "rkm_scoped_v5",
+  "scenario_id": "DEV-015",
+  "candidate_ids": [
+    "OSHA-PSM-026",
+    "OSHA-PSM-025",
+    "OSHA-PSM-006",
+    "OSHA-PSM-041",
+    "OSHA-PSM-010",
+    "OSHA-PSM-029",
+    "OSHA-PSM-021",
+    "OSHA-PSM-022",
+    "OSHA-PSM-002",
+    "OSHA-PSM-027",
+    "OSHA-PSM-008",
+    "OSHA-PSM-043",
+    "OSHA-PSM-052",
+    "OSHA-PSM-004",
+    "OSHA-PSM-028",
+    "OSHA-PSM-020",
+    "OSHA-PSM-016",
+    "OSHA-PSM-018",
+    "OSHA-PSM-030",
+    "OSHA-PSM-017"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_PSM"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "A scheduled inspection finds that a pressure vessel in a covered PSM process is outside acceptable limits.\nFederal OSHA PSM applies; the vessel is process equipment and the inspection followed the facility schedule.\n",
+    "candidate_pool_size": 55,
+    "results": [
+      {
+        "id": "OSHA-PSM-026",
+        "score": 23.377429376493243,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-PSM-025",
+        "score": 15.892272011104167,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-PSM-006",
+        "score": 14.323705600983942,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-PSM-041",
+        "score": 13.93323460267447,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-PSM-010",
+        "score": 12.878867871145886,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-PSM-029",
+        "score": 12.829865983440737,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-PSM-021",
+        "score": 12.62286794289018,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-PSM-022",
+        "score": 12.124127071281631,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-PSM-002",
+        "score": 10.297835867359362,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-PSM-027",
+        "score": 9.67481583551574,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-PSM-008",
+        "score": 9.513170450250275,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-PSM-043",
+        "score": 9.484412193736127,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-PSM-052",
+        "score": 8.712787751915549,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-PSM-004",
+        "score": 8.649707366372919,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-PSM-028",
+        "score": 8.594456046597939,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-PSM-020",
+        "score": 8.18154303172323,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-PSM-016",
+        "score": 8.144091821613074,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-PSM-018",
+        "score": 8.122744027625979,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-PSM-030",
+        "score": 7.937615738077542,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-PSM-017",
+        "score": 7.385903188712757,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "scheduled_inspection",
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "inspection_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario is a scheduled mechanical-integrity inspection finding equipment outside acceptable limits. This directly triggers the inspection/testing documentation duty and the deficiency-correction duty under §1910.119(j)(4)-(5). No other PSM element (training, PHA, MOC) is expressly implicated by the stated facts.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-025",
+      "OSHA-PSM-026"
+    ],
+    "predicted_citations": [
+      "§1910.119(j)(4)",
+      "§1910.119(j)(5)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-PSM-025",
+        "supporting_quote": "Inspections and tests shall be performed on process equipment... The employer shall document each inspection and test that has been performed on process equipment.",
+        "matched_scenario_fact": "A scheduled inspection finds that a pressure vessel in a covered PSM process is outside acceptable limits."
+      },
+      {
+        "id": "OSHA-PSM-026",
+        "supporting_quote": "The employer shall correct deficiencies in equipment that are outside acceptable limits (defined by the process safety information in paragraph (d) of this section) before further use or in a safe and timely manner when necessary means are taken to assure safe operation.",
+        "matched_scenario_fact": "a pressure vessel in a covered PSM process is outside acceptable limits"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "scheduled_inspection",
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "inspection_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario is a scheduled mechanical-integrity inspection finding equipment outside acceptable limits. This directly triggers the inspection/testing documentation duty and the deficiency-correction duty under §1910.119(j)(4)-(5). No other PSM element (training, PHA, MOC) is expressly implicated by the stated facts.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-PSM-025",
+      "source_quote_exact": false,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-026",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on",
+      "scheduled_inspection"
+    ],
+    "predicted_evidence_labels": [
+      "inspection_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario is a scheduled mechanical-integrity inspection finding equipment outside acceptable limits. This directly triggers the inspection/testing documentation duty and the deficiency-correction duty under §1910.119(j)(4)-(5). No other PSM element (training, PHA, MOC) is expressly implicated by the stated facts.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-025",
+      "OSHA-PSM-026"
+    ],
+    "predicted_citations": [
+      "§1910.119(j)(4)",
+      "§1910.119(j)(5)"
+    ]
+  },
+  "prompt_sha256": "1c86eeddb0d28f26961c18bf2c64d8f70a630526262697d2b8ef17827a915744",
+  "input_tokens": 8462,
+  "output_tokens": 468,
+  "estimated_cost_usd": 0.021604,
+  "stop_reason": "end_turn"
+}

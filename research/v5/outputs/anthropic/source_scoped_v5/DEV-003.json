@@ -1,0 +1,286 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-003",
+  "candidate_ids": [
+    "OSHA-PSM-021",
+    "OSHA-PSM-022",
+    "OSHA-PSM-029",
+    "OSHA-PSM-004",
+    "OSHA-PSM-043",
+    "OSHA-PSM-047",
+    "OSHA-PSM-031",
+    "OSHA-PSM-013",
+    "OSHA-PSM-002",
+    "OSHA-PSM-026",
+    "OSHA-PSM-019",
+    "OSHA-PSM-042",
+    "OSHA-PSM-030",
+    "OSHA-PSM-006",
+    "OSHA-PSM-009",
+    "OSHA-PSM-018",
+    "OSHA-PSM-008",
+    "OSHA-PSM-041",
+    "OSHA-PSM-003",
+    "OSHA-PSM-016"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_PSM"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "A covered chemical process has undergone a significant equipment and technology modification. Management wants to introduce highly hazardous chemicals and restart production.\nThe modification changes process safety information and is not a replacement in kind; federal OSHA PSM applies.\nmanagement change replacement in kind process safety information pre startup review",
+    "candidate_pool_size": 55,
+    "results": [
+      {
+        "id": "OSHA-PSM-021",
+        "score": 55.243474770748755,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-PSM-022",
+        "score": 44.69699892713223,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-PSM-029",
+        "score": 39.483509596778966,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-PSM-004",
+        "score": 29.447136262424554,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-PSM-043",
+        "score": 27.796224697521467,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-PSM-047",
+        "score": 24.76063279405771,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-PSM-031",
+        "score": 20.18676083304477,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-PSM-013",
+        "score": 17.985657192857865,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-PSM-002",
+        "score": 17.77566748568353,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-PSM-026",
+        "score": 17.34528723716451,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-PSM-019",
+        "score": 17.338327226374837,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-PSM-042",
+        "score": 16.223910910320207,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-PSM-030",
+        "score": 15.838480482501135,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-PSM-006",
+        "score": 13.376748636432977,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-PSM-009",
+        "score": 13.110480749201903,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-PSM-018",
+        "score": 12.98714893409296,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-PSM-008",
+        "score": 12.483587493115346,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-PSM-041",
+        "score": 11.805051103470719,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-PSM-003",
+        "score": 11.781087016663031,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-PSM-016",
+        "score": 11.421221279273361,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "equipment_change",
+      "procedure_change",
+      "new_process_startup"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure",
+      "training_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes a significant equipment/technology modification requiring management of change, update of process safety information, employee training on the change, and a pre-startup safety review before introducing highly hazardous chemicals, per §1910.119(l) and (i).",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-029",
+      "OSHA-PSM-042",
+      "OSHA-PSM-043",
+      "OSHA-PSM-030",
+      "OSHA-PSM-021",
+      "OSHA-PSM-022"
+    ],
+    "predicted_citations": [
+      "§1910.119(i)(1)",
+      "§1910.119(i)(2)",
+      "§1910.119(l)(1)",
+      "§1910.119(l)(2)",
+      "§1910.119(l)(3)",
+      "§1910.119(l)(4)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-PSM-029",
+        "supporting_quote": "The employer shall establish and implement written procedures to manage changes (except for \"replacements in kind\") to process chemicals, technology, equipment, and procedures; and, changes to facilities that affect a covered process.",
+        "matched_scenario_fact": "A covered chemical process has undergone a significant equipment and technology modification...not a replacement in kind"
+      },
+      {
+        "id": "OSHA-PSM-042",
+        "supporting_quote": "The procedures shall assure that the following considerations are addressed prior to any change: The technical basis for the proposed change; Impact of change on safety and health; Modifications to operating procedures; Necessary time period for the change; and, Authorization requirements for the proposed change.",
+        "matched_scenario_fact": "significant equipment and technology modification"
+      },
+      {
+        "id": "OSHA-PSM-043",
+        "supporting_quote": "If a change covered by this paragraph results in a change in the process safety information required by paragraph (d) of this section, such information shall be updated accordingly.",
+        "matched_scenario_fact": "The modification changes process safety information"
+      },
+      {
+        "id": "OSHA-PSM-030",
+        "supporting_quote": "Employees involved in operating a process and maintenance and contract employees whose job tasks will be affected by a change in the process shall be informed of, and trained in, the change prior to start-up of the process or affected part of the process.",
+        "matched_scenario_fact": "Management wants to introduce highly hazardous chemicals and restart production"
+      },
+      {
+        "id": "OSHA-PSM-021",
+        "supporting_quote": "The employer shall perform a pre-startup safety review for new facilities and for modified facilities when the modification is significant enough to require a change in the process safety information.",
+        "matched_scenario_fact": "The modification changes process safety information...restart production"
+      },
+      {
+        "id": "OSHA-PSM-022",
+        "supporting_quote": "for modified facilities, the requirement in §1910.119(l) (management of change) has been met;",
+        "matched_scenario_fact": "Management wants to introduce highly hazardous chemicals and restart production"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "equipment_change",
+      "procedure_change",
+      "new_process_startup"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure",
+      "training_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes a significant equipment/technology modification requiring management of change, update of process safety information, employee training on the change, and a pre-startup safety review before introducing highly hazardous chemicals, per §1910.119(l) and (i).",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-PSM-029",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-PSM-042",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-043",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-030",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-021",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-PSM-022",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "facility_change",
+      "new_process_startup"
+    ],
+    "predicted_evidence_labels": [
+      "inspection_record",
+      "procedure",
+      "training_record",
+      "written_program"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes a significant equipment/technology modification requiring management of change, update of process safety information, employee training on the change, and a pre-startup safety review before introducing highly hazardous chemicals, per §1910.119(l) and (i).",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-029",
+      "OSHA-PSM-042",
+      "OSHA-PSM-043",
+      "OSHA-PSM-030",
+      "OSHA-PSM-021",
+      "OSHA-PSM-022"
+    ],
+    "predicted_citations": [
+      "§1910.119(i)(1)",
+      "§1910.119(i)(2)",
+      "§1910.119(l)(1)",
+      "§1910.119(l)(2)",
+      "§1910.119(l)(3)",
+      "§1910.119(l)(4)"
+    ]
+  },
+  "prompt_sha256": "acab6b89fbae4cebd8a8e699eb9d8f9d128a6d48cc39aa78721b5199bd942b57",
+  "input_tokens": 4784,
+  "output_tokens": 858,
+  "estimated_cost_usd": 0.018148,
+  "stop_reason": "end_turn"
+}

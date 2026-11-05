@@ -1,0 +1,284 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-008",
+  "candidate_ids": [
+    "OSHA-PSM-048",
+    "OSHA-PSM-052",
+    "OSHA-PSM-019",
+    "OSHA-PSM-051",
+    "OSHA-PSM-002",
+    "OSHA-PSM-030",
+    "OSHA-PSM-021",
+    "OSHA-PSM-050",
+    "OSHA-PSM-055",
+    "OSHA-PSM-027",
+    "OSHA-PSM-008",
+    "OSHA-PSM-041",
+    "OSHA-PSM-028",
+    "OSHA-PSM-029",
+    "OSHA-PSM-004",
+    "OSHA-PSM-014",
+    "OSHA-PSM-039",
+    "OSHA-PSM-012",
+    "OSHA-PSM-042",
+    "OSHA-PSM-022"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_PSM"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "A specialty contractor is being selected to work inside a covered PSM process area for the first time.\nFederal OSHA PSM applies; contractor employees will enter the process area and face fire, explosion, and toxic-release hazards.\ncontract employer safety performance programs known hazards coordination",
+    "candidate_pool_size": 55,
+    "results": [
+      {
+        "id": "OSHA-PSM-048",
+        "score": 46.282325940158294,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-PSM-052",
+        "score": 33.00058294261088,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-PSM-019",
+        "score": 28.88151773543104,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-PSM-051",
+        "score": 20.717637242743518,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-PSM-002",
+        "score": 19.39786577126782,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-PSM-030",
+        "score": 15.959035844283436,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-PSM-021",
+        "score": 14.47385589173772,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-PSM-050",
+        "score": 14.019757854903,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-PSM-055",
+        "score": 13.963837387390136,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-PSM-027",
+        "score": 13.908552866618667,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-PSM-008",
+        "score": 13.81282453348251,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-PSM-041",
+        "score": 13.269673510008689,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-PSM-028",
+        "score": 13.199376074003794,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-PSM-029",
+        "score": 11.725771708598547,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-PSM-004",
+        "score": 11.629288485957654,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-PSM-014",
+        "score": 11.487551278730429,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-PSM-039",
+        "score": 11.374377876909442,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-PSM-012",
+        "score": 11.142926004485359,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-PSM-042",
+        "score": 11.03845926349563,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-PSM-022",
+        "score": 10.940405032623593,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "process_assignment"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "training_record",
+      "qualification_record",
+      "performance_evaluation"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes first-time selection of a specialty contractor to work in a PSM-covered process area, squarely triggering the host employer and contract employer duties under §1910.119(h): evaluating contractor safety performance, informing of hazards, establishing safe work practices, maintaining injury logs, contractor training, and contractor disclosure of unique hazards.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-019",
+      "OSHA-PSM-048",
+      "OSHA-PSM-050",
+      "OSHA-PSM-051",
+      "OSHA-PSM-052",
+      "OSHA-PSM-055"
+    ],
+    "predicted_citations": [
+      "§1910.119(h)(2)(i)",
+      "§1910.119(h)(2)(ii)",
+      "§1910.119(h)(2)(iv)",
+      "§1910.119(h)(2)(vi)",
+      "§1910.119(h)(3)(ii)",
+      "§1910.119(h)(3)(v)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-PSM-019",
+        "supporting_quote": "The employer, when selecting a contractor, shall obtain and evaluate information regarding the contract employer's safety performance and programs.",
+        "matched_scenario_fact": "A specialty contractor is being selected to work inside a covered PSM process area for the first time."
+      },
+      {
+        "id": "OSHA-PSM-048",
+        "supporting_quote": "The employer shall inform contract employers of the known potential fire, explosion, or toxic release hazards related to the contractor's work and the process.",
+        "matched_scenario_fact": "contractor employees will enter the process area and face fire, explosion, and toxic-release hazards"
+      },
+      {
+        "id": "OSHA-PSM-050",
+        "supporting_quote": "The employer shall develop and implement safe work practices consistent with paragraph (f)(4) of this section, to control the entrance, presence and exit of contract employers and contract employees in covered process areas.",
+        "matched_scenario_fact": "contractor employees will enter the process area"
+      },
+      {
+        "id": "OSHA-PSM-051",
+        "supporting_quote": "The employer shall maintain a contract employee injury and illness log related to the contractor's work in process areas.",
+        "matched_scenario_fact": "A specialty contractor is being selected to work inside a covered PSM process area"
+      },
+      {
+        "id": "OSHA-PSM-052",
+        "supporting_quote": "The contract employer shall assure that each contract employee is instructed in the known potential fire, explosion, or toxic release hazards related to his/her job and the process, and the applicable provisions of the emergency action plan.",
+        "matched_scenario_fact": "contractor employees will enter the process area and face fire, explosion, and toxic-release hazards"
+      },
+      {
+        "id": "OSHA-PSM-055",
+        "supporting_quote": "The contract employer shall advise the employer of any unique hazards presented by the contract employer's work, or of any hazards found by the contract employer's work.",
+        "matched_scenario_fact": "specialty contractor is being selected to work inside a covered PSM process area for the first time"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "process_assignment"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "training_record",
+      "qualification_record",
+      "performance_evaluation"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes first-time selection of a specialty contractor to work in a PSM-covered process area, squarely triggering the host employer and contract employer duties under §1910.119(h): evaluating contractor safety performance, informing of hazards, establishing safe work practices, maintaining injury logs, contractor training, and contractor disclosure of unique hazards.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-PSM-019",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-048",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-050",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-051",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-052",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-055",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on",
+      "onboarding_new_employee"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "procedure",
+      "training_record",
+      "written_program"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes first-time selection of a specialty contractor to work in a PSM-covered process area, squarely triggering the host employer and contract employer duties under §1910.119(h): evaluating contractor safety performance, informing of hazards, establishing safe work practices, maintaining injury logs, contractor training, and contractor disclosure of unique hazards.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-019",
+      "OSHA-PSM-048",
+      "OSHA-PSM-050",
+      "OSHA-PSM-051",
+      "OSHA-PSM-052",
+      "OSHA-PSM-055"
+    ],
+    "predicted_citations": [
+      "§1910.119(h)(2)(i)",
+      "§1910.119(h)(2)(ii)",
+      "§1910.119(h)(2)(iv)",
+      "§1910.119(h)(2)(vi)",
+      "§1910.119(h)(3)(ii)",
+      "§1910.119(h)(3)(v)"
+    ]
+  },
+  "prompt_sha256": "c217cf8ac3b5d3ed81c847387d18efd4fb37060e0596222abbc98bd827dc1cd1",
+  "input_tokens": 4783,
+  "output_tokens": 881,
+  "estimated_cost_usd": 0.018376,
+  "stop_reason": "end_turn"
+}

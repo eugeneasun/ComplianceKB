@@ -1,0 +1,293 @@
+{
+  "status": "POST_HOC_DEVELOPMENT_CLOSED_BOOK_CONTROL",
+  "n": 24,
+  "summary": [
+    {
+      "provider": "openai",
+      "system": "closed_book",
+      "n": 24,
+      "normalized_clause_f1": 0.428968253968254,
+      "citation_family_f1": 0.5648809523809524,
+      "triggers_f1": 0.5402777777777777,
+      "evidence_f1": 0.6374338624338625,
+      "decision_accuracy": 0.875,
+      "decision_correct": 21.0,
+      "record_id_f1": null
+    },
+    {
+      "provider": "openai",
+      "system": "source_scoped_v5",
+      "n": 24,
+      "normalized_clause_f1": 0.8935425685425685,
+      "citation_family_f1": 0.8935425685425685,
+      "triggers_f1": 0.6694444444444444,
+      "evidence_f1": 0.5592261904761905,
+      "decision_accuracy": 0.9583333333333334,
+      "decision_correct": 23.0,
+      "record_id_f1": 0.8935425685425685
+    },
+    {
+      "provider": "openai",
+      "system": "rkm_scoped_v5",
+      "n": 24,
+      "normalized_clause_f1": 0.9121628371628372,
+      "citation_family_f1": 0.9121628371628372,
+      "triggers_f1": 0.9861111111111112,
+      "evidence_f1": 0.9404761904761904,
+      "decision_accuracy": 0.9583333333333334,
+      "decision_correct": 23.0,
+      "record_id_f1": 0.9121628371628372
+    },
+    {
+      "provider": "anthropic",
+      "system": "closed_book",
+      "n": 24,
+      "normalized_clause_f1": 0.44459637584637585,
+      "citation_family_f1": 0.5766400266400267,
+      "triggers_f1": 0.5097222222222222,
+      "evidence_f1": 0.5961640211640212,
+      "decision_accuracy": 0.9583333333333334,
+      "decision_correct": 23.0,
+      "record_id_f1": null
+    },
+    {
+      "provider": "anthropic",
+      "system": "source_scoped_v5",
+      "n": 24,
+      "normalized_clause_f1": 0.8759837384837384,
+      "citation_family_f1": 0.8759837384837384,
+      "triggers_f1": 0.4361111111111111,
+      "evidence_f1": 0.6331349206349206,
+      "decision_accuracy": 0.9583333333333334,
+      "decision_correct": 23.0,
+      "record_id_f1": 0.8759837384837384
+    },
+    {
+      "provider": "anthropic",
+      "system": "rkm_scoped_v5",
+      "n": 24,
+      "normalized_clause_f1": 0.8588800088800088,
+      "citation_family_f1": 0.8588800088800088,
+      "triggers_f1": 0.8875000000000001,
+      "evidence_f1": 0.8898809523809524,
+      "decision_accuracy": 1.0,
+      "decision_correct": 24.0,
+      "record_id_f1": 0.8588800088800088
+    }
+  ],
+  "paired": [
+    {
+      "provider": "openai",
+      "comparison": "rkm_scoped_v5 minus closed_book",
+      "metric": "normalized_clause_f1",
+      "difference": 0.4831945831945832,
+      "interval95": [
+        0.33480420621045626,
+        0.6320290473415473
+      ]
+    },
+    {
+      "provider": "openai",
+      "comparison": "rkm_scoped_v5 minus closed_book",
+      "metric": "citation_family_f1",
+      "difference": 0.3472818847818848,
+      "interval95": [
+        0.23408324314574316,
+        0.4607330516705517
+      ]
+    },
+    {
+      "provider": "openai",
+      "comparison": "rkm_scoped_v5 minus closed_book",
+      "metric": "triggers_f1",
+      "difference": 0.4458333333333333,
+      "interval95": [
+        0.2902777777777778,
+        0.6055555555555555
+      ]
+    },
+    {
+      "provider": "openai",
+      "comparison": "rkm_scoped_v5 minus closed_book",
+      "metric": "evidence_f1",
+      "difference": 0.30304232804232806,
+      "interval95": [
+        0.19622685185185182,
+        0.4194494047619047
+      ]
+    },
+    {
+      "provider": "openai",
+      "comparison": "rkm_scoped_v5 minus closed_book",
+      "metric": "decision_accuracy",
+      "difference": 0.08333333333333333,
+      "interval95": [
+        -0.08333333333333333,
+        0.25
+      ]
+    },
+    {
+      "provider": "openai",
+      "comparison": "rkm_scoped_v5 minus source_scoped_v5",
+      "metric": "normalized_clause_f1",
+      "difference": 0.01862026862026862,
+      "interval95": [
+        -0.023124098124098127,
+        0.05682928182928184
+      ]
+    },
+    {
+      "provider": "openai",
+      "comparison": "rkm_scoped_v5 minus source_scoped_v5",
+      "metric": "citation_family_f1",
+      "difference": 0.01862026862026862,
+      "interval95": [
+        -0.023124098124098127,
+        0.05682928182928184
+      ]
+    },
+    {
+      "provider": "openai",
+      "comparison": "rkm_scoped_v5 minus source_scoped_v5",
+      "metric": "triggers_f1",
+      "difference": 0.31666666666666665,
+      "interval95": [
+        0.1638888888888889,
+        0.4833333333333334
+      ]
+    },
+    {
+      "provider": "openai",
+      "comparison": "rkm_scoped_v5 minus source_scoped_v5",
+      "metric": "evidence_f1",
+      "difference": 0.38125000000000003,
+      "interval95": [
+        0.2339285714285714,
+        0.5395982142857141
+      ]
+    },
+    {
+      "provider": "openai",
+      "comparison": "rkm_scoped_v5 minus source_scoped_v5",
+      "metric": "decision_accuracy",
+      "difference": 0.0,
+      "interval95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "provider": "anthropic",
+      "comparison": "rkm_scoped_v5 minus closed_book",
+      "metric": "normalized_clause_f1",
+      "difference": 0.414283633033633,
+      "interval95": [
+        0.2785854596792096,
+        0.5567606525419025
+      ]
+    },
+    {
+      "provider": "anthropic",
+      "comparison": "rkm_scoped_v5 minus closed_book",
+      "metric": "citation_family_f1",
+      "difference": 0.2822399822399822,
+      "interval95": [
+        0.17523497335997332,
+        0.3975141698579198
+      ]
+    },
+    {
+      "provider": "anthropic",
+      "comparison": "rkm_scoped_v5 minus closed_book",
+      "metric": "triggers_f1",
+      "difference": 0.37777777777777777,
+      "interval95": [
+        0.25416666666666665,
+        0.5055555555555555
+      ]
+    },
+    {
+      "provider": "anthropic",
+      "comparison": "rkm_scoped_v5 minus closed_book",
+      "metric": "evidence_f1",
+      "difference": 0.2937169312169312,
+      "interval95": [
+        0.1886904761904762,
+        0.40979166666666667
+      ]
+    },
+    {
+      "provider": "anthropic",
+      "comparison": "rkm_scoped_v5 minus closed_book",
+      "metric": "decision_accuracy",
+      "difference": 0.041666666666666664,
+      "interval95": [
+        0.0,
+        0.125
+      ]
+    },
+    {
+      "provider": "anthropic",
+      "comparison": "rkm_scoped_v5 minus source_scoped_v5",
+      "metric": "normalized_clause_f1",
+      "difference": -0.017103729603729603,
+      "interval95": [
+        -0.06582167832167833,
+        0.025301087801087807
+      ]
+    },
+    {
+      "provider": "anthropic",
+      "comparison": "rkm_scoped_v5 minus source_scoped_v5",
+      "metric": "citation_family_f1",
+      "difference": -0.017103729603729616,
+      "interval95": [
+        -0.06582167832167833,
+        0.025301087801087793
+      ]
+    },
+    {
+      "provider": "anthropic",
+      "comparison": "rkm_scoped_v5 minus source_scoped_v5",
+      "metric": "triggers_f1",
+      "difference": 0.4513888888888889,
+      "interval95": [
+        0.2930208333333334,
+        0.6083333333333333
+      ]
+    },
+    {
+      "provider": "anthropic",
+      "comparison": "rkm_scoped_v5 minus source_scoped_v5",
+      "metric": "evidence_f1",
+      "difference": 0.2567460317460318,
+      "interval95": [
+        0.1623015873015873,
+        0.3619047619047619
+      ]
+    },
+    {
+      "provider": "anthropic",
+      "comparison": "rkm_scoped_v5 minus source_scoped_v5",
+      "metric": "decision_accuracy",
+      "difference": 0.041666666666666664,
+      "interval95": [
+        0.0,
+        0.125
+      ]
+    }
+  ],
+  "estimated_cost_usd": {
+    "openai": 0.518424,
+    "anthropic": 0.26862
+  },
+  "metrics_contract": "No internal IDs or legal source text are supplied to closed-book models. Compare normalized CFR clause sets, native operation labels and routing decisions across all3 inputs. Record-ID F1 is NA for closed-book, not zero.",
+  "limitations": [
+    "Global label vocabulary and focused task/decision instructions remain shared; this is not an unprompted consumer-chat comparison.",
+    "Closed-book models can know OSHA from pretraining. No web tools are provided. Source-version currency and free-text legal accuracy are not established.",
+    "Exact normalized clause matching penalizes citation granularity; syntactic ancestor/descendant citation-family score is reported separately and is not legal equivalence.",
+    "The unchanged24 cases have repeatedly informed development; this control is not an independent holdout or proof of universal superiority.",
+    "Free-text requirements are retained for human interpretation; no model-based judge maps answers to internal dataset IDs.",
+    "Token costs use recorded script rates and are estimates, not invoice totals."
+  ]
+}

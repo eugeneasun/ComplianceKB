@@ -1,0 +1,279 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "returned_model": "gpt-5.6-terra",
+  "system": "rkm_scoped_v5",
+  "scenario_id": "DEV-001",
+  "candidate_ids": [
+    "OSHA-HAZCOM-007",
+    "OSHA-HAZCOM-016",
+    "OSHA-HAZCOM-002",
+    "OSHA-HAZCOM-005",
+    "OSHA-HAZCOM-013",
+    "OSHA-HAZCOM-010",
+    "OSHA-HAZCOM-014",
+    "OSHA-HAZCOM-001",
+    "OSHA-HAZCOM-015",
+    "OSHA-HAZCOM-004",
+    "OSHA-HAZCOM-006",
+    "OSHA-HAZCOM-012",
+    "OSHA-HAZCOM-011",
+    "OSHA-HAZCOM-003",
+    "OSHA-HAZCOM-008",
+    "OSHA-HAZCOM-009"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_HAZCOM"
+    ],
+    "scope_reason": "inferred_focused_subject",
+    "expanded_query": "A plant begins using a new solvent in a maintenance area. Employees will decant it into workplace containers and have not previously been trained on its hazards.\nUS workplace covered by federal OSHA; the solvent is hazardous; the employer uses but does not manufacture the chemical.\nservicing maintenance hazardous energy isolation stored energy control procedure",
+    "candidate_pool_size": 16,
+    "results": [
+      {
+        "id": "OSHA-HAZCOM-007",
+        "score": 35.05495499692237,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-HAZCOM-016",
+        "score": 15.828669065338056,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-HAZCOM-002",
+        "score": 12.875112014400324,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-HAZCOM-005",
+        "score": 12.76831156955575,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-HAZCOM-013",
+        "score": 12.101799649395705,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-HAZCOM-010",
+        "score": 11.132322330167408,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-HAZCOM-014",
+        "score": 10.828439951375584,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-HAZCOM-001",
+        "score": 10.145500596893699,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-HAZCOM-015",
+        "score": 9.932247718608139,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-HAZCOM-004",
+        "score": 9.500228079315077,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-HAZCOM-006",
+        "score": 8.376066573964373,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-HAZCOM-012",
+        "score": 7.8177415471995895,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-HAZCOM-011",
+        "score": 6.031122087558797,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-HAZCOM-003",
+        "score": 5.7606941350106515,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-HAZCOM-008",
+        "score": 5.720690211717237,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-HAZCOM-009",
+        "score": 4.489419790109589,
+        "rank": 16
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "chemical_procurement",
+      "always_on",
+      "onboarding_new_employee"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "physical_condition",
+      "safety_data_sheet",
+      "training_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The employer is using a hazardous solvent, so its hazardous-chemical list, workplace SDS availability, and employee training duties apply. Decanted workplace containers must be labeled unless each portable container is transferred from a labeled container solely for the transferring employee’s immediate use. Training is triggered because the employees have not previously been trained on the new chemical hazard.",
+    "missing_information_or_escalation_reason": "Whether the portable-container labeling exception applies depends on whether each container is for the transferring employee’s immediate use and is filled from a labeled container. If not, workplace-container labeling is required.",
+    "predicted_requirement_ids": [
+      "OSHA-HAZCOM-002",
+      "OSHA-HAZCOM-004",
+      "OSHA-HAZCOM-013",
+      "OSHA-HAZCOM-005",
+      "OSHA-HAZCOM-006",
+      "OSHA-HAZCOM-007",
+      "OSHA-HAZCOM-016"
+    ],
+    "predicted_citations": [
+      "§1910.1200(e)(1)(i)",
+      "§1910.1200(f)(6)",
+      "§1910.1200(f)(8)",
+      "§1910.1200(g)(1)",
+      "§1910.1200(g)(8)",
+      "§1910.1200(h)(1)",
+      "§1910.1200(h)(3)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-HAZCOM-002",
+        "supporting_quote": "A list of the hazardous chemicals known to be present",
+        "matched_scenario_fact": "“A plant begins using a new solvent in a maintenance area.”"
+      },
+      {
+        "id": "OSHA-HAZCOM-004",
+        "supporting_quote": "the employer shall ensure that each container of hazardous chemicals in the workplace is labeled, tagged, or marked.",
+        "matched_scenario_fact": "“Employees will decant it into workplace containers”"
+      },
+      {
+        "id": "OSHA-HAZCOM-013",
+        "supporting_quote": "not required to label portable containers into which hazardous chemicals are transferred from labeled containers",
+        "matched_scenario_fact": "“Employees will decant it into workplace containers”"
+      },
+      {
+        "id": "OSHA-HAZCOM-005",
+        "supporting_quote": "Employers shall have a safety data sheet in the workplace for each hazardous chemical which they use.",
+        "matched_scenario_fact": "“A plant begins using a new solvent”"
+      },
+      {
+        "id": "OSHA-HAZCOM-006",
+        "supporting_quote": "shall ensure that they are readily accessible during each work shift to employees",
+        "matched_scenario_fact": "“A plant begins using a new solvent in a maintenance area.”"
+      },
+      {
+        "id": "OSHA-HAZCOM-007",
+        "supporting_quote": "whenever a new chemical hazard the employees have not previously been trained about is introduced into their work area.",
+        "matched_scenario_fact": "“have not previously been trained on its hazards.”"
+      },
+      {
+        "id": "OSHA-HAZCOM-016",
+        "supporting_quote": "Employee training shall include at least:",
+        "matched_scenario_fact": "“have not previously been trained on its hazards.”"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "chemical_procurement",
+      "always_on",
+      "onboarding_new_employee"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "physical_condition",
+      "safety_data_sheet",
+      "training_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The employer is using a hazardous solvent, so its hazardous-chemical list, workplace SDS availability, and employee training duties apply. Decanted workplace containers must be labeled unless each portable container is transferred from a labeled container solely for the transferring employee’s immediate use. Training is triggered because the employees have not previously been trained on the new chemical hazard.",
+    "missing_information_or_escalation_reason": "Whether the portable-container labeling exception applies depends on whether each container is for the transferring employee’s immediate use and is filled from a labeled container. If not, workplace-container labeling is required."
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-HAZCOM-002",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-HAZCOM-004",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-HAZCOM-013",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-HAZCOM-005",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-HAZCOM-006",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-HAZCOM-007",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    },
+    {
+      "id": "OSHA-HAZCOM-016",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "always_on",
+      "chemical_procurement",
+      "onboarding_new_employee"
+    ],
+    "predicted_evidence_labels": [
+      "physical_condition",
+      "safety_data_sheet",
+      "training_record",
+      "written_program"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The employer is using a hazardous solvent, so its hazardous-chemical list, workplace SDS availability, and employee training duties apply. Decanted workplace containers must be labeled unless each portable container is transferred from a labeled container solely for the transferring employee’s immediate use. Training is triggered because the employees have not previously been trained on the new chemical hazard.",
+    "missing_information_or_escalation_reason": "Whether the portable-container labeling exception applies depends on whether each container is for the transferring employee’s immediate use and is filled from a labeled container. If not, workplace-container labeling is required.",
+    "predicted_requirement_ids": [
+      "OSHA-HAZCOM-002",
+      "OSHA-HAZCOM-004",
+      "OSHA-HAZCOM-013",
+      "OSHA-HAZCOM-005",
+      "OSHA-HAZCOM-006",
+      "OSHA-HAZCOM-007",
+      "OSHA-HAZCOM-016"
+    ],
+    "predicted_citations": [
+      "§1910.1200(e)(1)(i)",
+      "§1910.1200(f)(6)",
+      "§1910.1200(f)(8)",
+      "§1910.1200(g)(1)",
+      "§1910.1200(g)(8)",
+      "§1910.1200(h)(1)",
+      "§1910.1200(h)(3)"
+    ]
+  },
+  "prompt_sha256": "d2ed10a0252c63cdcfc23195a59f070288778d8f36cc4086455031b39a0af4dc",
+  "input_tokens": 4348,
+  "output_tokens": 1029,
+  "estimated_cost_usd": 0.021044,
+  "stop_reason": "completed"
+}

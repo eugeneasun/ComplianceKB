@@ -1,0 +1,218 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "returned_model": "gpt-5.6-terra",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-004",
+  "candidate_ids": [
+    "OSHA-PSM-031",
+    "OSHA-PSM-045",
+    "OSHA-PSM-048",
+    "OSHA-PSM-010",
+    "OSHA-PSM-052",
+    "OSHA-PSM-019",
+    "OSHA-PSM-030",
+    "OSHA-PSM-027",
+    "OSHA-PSM-044",
+    "OSHA-PSM-008",
+    "OSHA-PSM-051",
+    "OSHA-PSM-032",
+    "OSHA-PSM-022",
+    "OSHA-PSM-050",
+    "OSHA-PSM-002",
+    "OSHA-PSM-004",
+    "OSHA-PSM-014",
+    "OSHA-PSM-009",
+    "OSHA-PSM-017",
+    "OSHA-PSM-006"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_PSM"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "A near miss at a covered process could reasonably have produced a catastrophic toxic release, although no employee was injured.\nFederal OSHA PSM applies; the event occurred 12 hours ago and affected employees and contractors work in the area.\nincident investigation initiate findings recommendations affected personnel\ncontract employer safety performance programs known hazards coordination",
+    "candidate_pool_size": 55,
+    "results": [
+      {
+        "id": "OSHA-PSM-031",
+        "score": 32.093869677475865,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-PSM-045",
+        "score": 28.819999874928598,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-PSM-048",
+        "score": 25.04774212102953,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-PSM-010",
+        "score": 22.754465642627736,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-PSM-052",
+        "score": 22.249523527620298,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-PSM-019",
+        "score": 21.381236459338673,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-PSM-030",
+        "score": 21.236514641838838,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-PSM-027",
+        "score": 18.351314596009075,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-PSM-044",
+        "score": 16.369013275423352,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-PSM-008",
+        "score": 15.655008001747223,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-PSM-051",
+        "score": 14.747799277975501,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-PSM-032",
+        "score": 14.591374039785563,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-PSM-022",
+        "score": 13.716806289505454,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-PSM-050",
+        "score": 13.318922047097297,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-PSM-002",
+        "score": 12.843651926037822,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-PSM-004",
+        "score": 12.817763187637409,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-PSM-014",
+        "score": 12.01732059049534,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-PSM-009",
+        "score": 11.894267142096714,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-PSM-017",
+        "score": 11.696666325357597,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-PSM-006",
+        "score": 10.972269828802425,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Because OSHA PSM applies and the near miss could reasonably have produced a catastrophic toxic release, the employer must investigate it. The investigation must be initiated promptly and no later than 48 hours after the event; at 12 hours, that deadline remains active. The cited requirements govern investigation and its initiation, not downstream corrective-action resolution or report review.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-031",
+      "OSHA-PSM-032"
+    ],
+    "predicted_citations": [
+      "§1910.119(m)(1)",
+      "§1910.119(m)(2)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-PSM-031",
+        "supporting_quote": "The employer shall investigate each incident which resulted in, or could reasonably have resulted in a catastrophic release of highly hazardous chemical in the workplace.",
+        "matched_scenario_fact": "could reasonably have produced a catastrophic toxic release"
+      },
+      {
+        "id": "OSHA-PSM-032",
+        "supporting_quote": "An incident investigation shall be initiated as promptly as possible, but not later than 48 hours following the incident.",
+        "matched_scenario_fact": "the event occurred 12 hours ago"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Because OSHA PSM applies and the near miss could reasonably have produced a catastrophic toxic release, the employer must investigate it. The investigation must be initiated promptly and no later than 48 hours after the event; at 12 hours, that deadline remains active. The cited requirements govern investigation and its initiation, not downstream corrective-action resolution or report review.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-PSM-031",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-032",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Because OSHA PSM applies and the near miss could reasonably have produced a catastrophic toxic release, the employer must investigate it. The investigation must be initiated promptly and no later than 48 hours after the event; at 12 hours, that deadline remains active. The cited requirements govern investigation and its initiation, not downstream corrective-action resolution or report review.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-031",
+      "OSHA-PSM-032"
+    ],
+    "predicted_citations": [
+      "§1910.119(m)(1)",
+      "§1910.119(m)(2)"
+    ]
+  },
+  "prompt_sha256": "550dcf26acff01d8918302faa2c824088e797f8d6ab4a5bc49532da41c0676fd",
+  "input_tokens": 2653,
+  "output_tokens": 569,
+  "estimated_cost_usd": 0.012133999999999999,
+  "stop_reason": "completed"
+}

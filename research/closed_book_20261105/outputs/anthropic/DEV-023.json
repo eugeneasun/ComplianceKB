@@ -1,0 +1,40 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.147(a)(1)(i)",
+        "requirement_text": "The control of hazardous energy standard applies to servicing/maintenance where unexpected energization, startup, or release of stored energy could cause injury.",
+        "matched_scenario_fact": "routine maintenance on production equipment"
+      },
+      {
+        "source_clause": "29 CFR 1910.147(f)(2)(i)",
+        "requirement_text": "When outside servicing personnel are to be engaged in activities covered by the standard, the on-site employer and outside employer must inform each other of their respective lockout/tagout procedures.",
+        "matched_scenario_fact": "outside vendor will perform routine maintenance"
+      },
+      {
+        "source_clause": "29 CFR 1910.147(f)(2)(ii)",
+        "requirement_text": "Each employer must ensure that their personnel understand and comply with the restrictions and prohibitions of the other employer's energy control program.",
+        "matched_scenario_fact": "lockout/tagout coordination is required"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "process_assignment",
+      "equipment_change"
+    ],
+    "predicted_evidence_labels": [
+      "procedure",
+      "written_program"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "LOTO coordination duties under 1910.147(f)(2) only apply if the maintenance involves hazardous energy capable of unexpected energization or stored-energy release. The scenario does not confirm this threshold fact, so the governing rule cannot be definitively applied without it.",
+    "missing_information_or_escalation_reason": "Unknown whether the equipment servicing involves potential unexpected startup, energization, or stored-energy release, which determines whether 1910.147 (and its outside-employer coordination provisions) applies at all."
+  },
+  "prompt_sha256": "652131c6ffab9ba894de4571c6db959bf8ccb850552b308c732360a1e89a1e7e",
+  "input_tokens": 1725,
+  "output_tokens": 749,
+  "estimated_cost_usd": 0.01094,
+  "stop_reason": "end_turn"
+}

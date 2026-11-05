@@ -1,85 +1,84 @@
 # ComplianceKB
 
-**Turn a regulatory passage into a traceable audit proposal—with explicit human review.**
+**Source-linked regulatory records for human-supervised compliance AI.**
 
-ComplianceKB (**Compliance Knowledge Base**) links selected OSHA requirements to their sources, scope, activating events, expected evidence and verification methods. It implements the Regulatory Knowledge Model (RKM) as reusable infrastructure for human-supervised compliance AI.
+ComplianceKB (Compliance Knowledge Base) implements the Regulatory Knowledge Model (RKM): selected OSHA requirements linked to applicability descriptions, source excerpts, workflow triggers, evidence categories and verification methods. Research by **Eugene Sun and Dupeng Liu**, conducted during a **TrusOne** internship.
 
-**[Read the paper](paper/ComplianceKB_Manuscript.pdf)** · **[View the poster](poster/ComplianceKB_ESS_2026.pdf)** · [Browse the dataset](data/releases/v1.2.0/) · [Reproduce results](docs/REPRODUCIBILITY.md) · [Project QR code](sharing/ComplianceKB_QR.png)
+**Current presentation: v5, BM25 retrieval + one model call.** No preliminary model call, dual-model voting or fine-tuning is required.
 
-**Eugene Sun and Dupeng Liu · Research conducted during a TrusOne internship.** Preparing for the accepted **AIAS+ 2026 / Chen Institute** poster presentation. The revised manuscript is under publication-eligibility review for possible **ACM ICPS proceedings** inclusion; publication is not confirmed. [Status and sources](docs/PUBLICATION_STATUS.md)
+**[AIAS+ v5 poster](poster/ComplianceKB_AIAS_2026_v5.pdf)** · [Editable A0 PowerPoint](poster/ComplianceKB_AIAS_2026_v5.pptx) · [Manuscript (original study)](paper/ComplianceKB_Manuscript.pdf) · [Hugging Face dataset](https://huggingface.co/datasets/eugeneasun/ComplianceKB) · [Experimental108-record snapshot](data/releases/v1.2.0/) · [Exact v5 methods/results](docs/V5_RESULTS.md)
 
-## How it works
+Prepared for **AIAS+ 2026 / Chen Institute Symposium for AI Advancing Science and Society, November 6, 2026**. Proceedings publication is not asserted. [Publication status](docs/PUBLICATION_STATUS.md)
 
-![Four stages: regulatory source, reviewed record, AI audit proposal, and human verification of applicability and workplace evidence.](docs/figures/how_it_works.png)
+## How the v5 system works
 
-The source passage provides the regulatory basis; reviewed fields make the interpretation reusable. The implemented agent retrieves records and makes **one constrained model call** to propose IDs, operational labels, citations and a decision. People still verify applicability, workplace evidence and final judgments. [Exact method and formulas](docs/METHODS.md) · [Editable diagram](docs/figures/how_it_works.svg)
+![Source, reviewed record, audit proposal and human verification.](docs/figures/how_it_works.png)
 
-## One concrete example: annual energy-control inspection
+1. A user supplies a scenario and workplace context.
+2. Local framework routing and query-term expansion guide BM25 retrieval of up to 20 records.
+3. One call to either GPT or Claude receives the source excerpts plus optional RKM fields and proposes requirement IDs, labels, citations and a routing decision.
+4. Linked records make the answer inspectable. People check scope, exceptions, authentic workplace evidence and final judgments.
 
-**Scenario DEV-006:** “The anniversary of the last review of a machine-specific energy-control procedure is approaching.” This is an existing synthetic development scenario, not a real factory audit.
+`answer`, `need_more_information` and `human_escalation` describe response routing, not whether a facility passed an audit. The runtime's optional stored-field projection is separate from model-generated labels.
 
-| Step | What you can inspect |
-|---|---|
-| **1 · Regulatory source** | Stored excerpt from **§1910.147(c)(6)(i)**: “The employer shall conduct a periodic inspection of the energy control procedure at least annually…” [Source link](https://www.ecfr.gov/current/title-29/part-1910/section-1910.147#p-1910.147(c)(6)(i)); stored source version: 2024-07-01. |
-| **2 · Reviewed record** | **OSHA-LOTO-005** connects `annual_review` → `inspection_record` → `record_review`, alongside the source and applicability descriptors. |
-| **3 · Actual saved AI output** | GPT-5.6-terra / RKM returned **OSHA-LOTO-005**, `annual_review`, `inspection_record`, the same citation, and decision `answer`. [Inspect the unchanged saved response](research/benchmark/runs/llm_development_20260927/openai/rkm_agent/DEV-006.json). |
-| **4 · Human verification still needed** | Confirm scope and exceptions; inspect authentic inspection evidence and dates; determine what actually happened at the site. **No workplace check or final compliance confirmation was performed in this example.** |
+## v5 results: a matched representation comparison
 
-`answer` means the model supplied a response under the benchmark policy; it does **not** mean the facility passed an audit. This case matches its reference labels; the full benchmark includes errors and mixed results. [Full walkthrough, exact JSON and a failure case](docs/WALKTHROUGH.md) · [Machine-readable example](examples/end_to_end_loto.json)
+**24 development scenarios x 2 inputs x 2 models = 96 saved answers**, using the frozen 108-record v1.2.0 corpus. Both inputs receive the same BM25 candidate IDs. One call per model/condition/case, medium effort,6,000-token cap.
 
-## What is distinctive
-
-The focus is the **combination**, not a claim that OSHA datasets or regulatory AI are new:
-
-- **Selected requirements across four frameworks:** PSM, HazCom, Recordkeeping and LOTO—not exhaustive regulatory coverage.
-- **Operational, source-linked records:** applicability, triggers, evidence and verification methods connect text to proposed checks.
-- **Inspectable human review:** documented corrections, frozen releases, historical source-review fields and independent second-person annotation-agreement analysis.
-- **A testable agent comparison:** saved outputs and scoring code compare excerpt contexts with richer RKM records using the same models and hybrid candidate IDs.
-
-Our targeted review did not identify a public dataset for which this entire combination could be confirmed. This is **not** a first/only claim. [Related resources and search limits](docs/RELATED_RESOURCES.md) · [Review/correction artifacts](research/source_review/) · [Annotation results](research/annotation/)
-
-## What the experiment shows
-
-**24 AI-assisted, author-confirmed development scenarios × 5 inputs × 2 models = 240 saved responses.**
-
-| Model | Context | Requirement F1 | Trigger F1 | Evidence F1 | Decision accuracy |
+| Model | Input | Req F1 | Trigger F1 | Evidence F1 | Decision |
 |---|---|---:|---:|---:|---:|
-| GPT-5.6-terra | Hybrid | .801 | .693 | .681 | .917 |
-| GPT-5.6-terra | RKM | .789 | .824 | .838 | .917 |
-| Claude Sonnet 5 | Hybrid | .745 | .628 | .544 | .958 |
-| Claude Sonnet 5 | RKM | .771 | .858 | .888 | .958 |
+|GPT-5.6-terra|BM25 excerpts|0.894|0.669|0.559|0.958|
+|GPT-5.6-terra|BM25 excerpts + RKM|0.912|0.986|0.940|0.958|
+|Claude Sonnet 5|BM25 excerpts|0.876|0.436|0.633|0.958|
+|Claude Sonnet 5|BM25 excerpts + RKM|0.859|0.888|0.890|1.000|
 
-RKM improves **trigger and evidence label recovery** in these paired comparisons. Requirement/citation gains are inconsistent; decision accuracy is unchanged. There is no independent holdout, the scenarios share the label taxonomy, and RKM adds information and context tokens. These scores do not establish legal correctness, calibrated safety or measured labor savings. [All results and saved responses](research/benchmark/runs/) · [Paired results figure](docs/figures/paired_results.svg)
+**RKM improves trigger and evidence recovery for both models. Requirement-selection gains vary by model.** GPT decisions tie; Claude improves by 1/24. Scores are model-generated labels; they do not silently substitute database field readback. Citations link selected IDs to stored clauses.
 
-## Run it without an API key
+![v5 RKM minus matched BM25 excerpt scores, with paired 95% bootstrap intervals.](docs/figures/paired_results_v5.png)
 
-From the repository root, with Python 3.12 or later:
+These are repeatedly inspected development cases, not an independent holdout or a legal-correctness guarantee. Reference operational labels share the curated taxonomy, and RKM adds information/tokens. Requirement/citation intervals include zero. [Full results,96 answers and caveats](research/v5/)
+
+## Additional control: no external context
+
+The same 24 cases were answered without source excerpts, RKM records, retrieval or internal dataset IDs: 48 new calls, with no score-based retry. In the common normalized-clause comparison, closed-book F1 is .429 (GPT) / .445 (Claude), versus .912 / .859 for v5 RKM. A more permissive citation-family diagnostic is also reported to expose granularity effects. Closed-book models can know OSHA from pretraining; clause matching is not a legal-correctness verdict. [Complete six-condition comparison and 48 answers](research/closed_book_20261105/) · [One real saved presentation example](examples/v5_process_training.md)
+
+## A concrete record
+
+**OSHA-PSM-018, 29 CFR1910.119(g)(3)** links a stored training-record clause to `training_record`, `record_review`, and training-related workflow triggers. A record lets readers inspect the source and interpretation; it does not establish that a workplace actually completed training or that the stored excerpt is the current legal version. [PSM training example](examples/v5_process_training.md) · [Detailed source-to-output walkthrough](docs/WALKTHROUGH.md)
+
+## Try it without an API key
 
 ```bash
-python tools/demo.py --query "annual energy control inspection"
+python tools/run_v5.py "What annual energy-control inspection records should be checked?" --output generated/v5_preview.json
+python tools/reproduce_v5.py
 python tools/check_release.py
-python tools/reproduce.py
 ```
 
-The demo runs BM25 retrieval and displays stored fields; it does not generate a new AI decision. Reproduction rescores saved answers, rankings and annotations without paid calls or model downloads. [Full setup and optional retrieval/model reruns](docs/REPRODUCIBILITY.md)
+The first command previews retrieval only. The second rescores all 96 saved v5 answers. Neither calls a model or downloads an embedding model. Add --execute to run a NEW paid v5 answer with your own selected provider key. [Setup and boundaries](docs/REPRODUCIBILITY.md)
 
-## Find the materials
+## Materials and versions
 
 | Material | Location |
 |---|---|
-| **Experimental dataset: 108 records** | [`data/releases/v1.2.0/`](data/releases/v1.2.0/) — JSON, CSV, JSON-LD and SQL |
-| **Later extension: 133 records** | [`data/releases/v1.5.0/`](data/releases/v1.5.0/) — not evaluated by the reported 240-call experiment |
-| Agent, retrieval and scoring | [`research/benchmark/`](research/benchmark/) — BM25, MiniLM, hybrid, model runner and post-hoc E5 sensitivity |
-| Source review and independent labels | [`research/source_review/`](research/source_review/) · [`research/annotation/`](research/annotation/) |
-| Full manuscript and ESS poster | [`paper/`](paper/) · [`poster/`](poster/) |
-| Schema, methods and release history | [Dataset card](docs/DATASET_CARD.md) · [Schema](data/SCHEMA.md) · [Methods](docs/METHODS.md) · [Releases](docs/RELEASES.md) |
+| Experimental database,108 records | [v1.2.0 JSON/CSV/JSON-LD/SQL](data/releases/v1.2.0/) |
+| Later extension,133 records | [v1.5.0](data/releases/v1.5.0/), outside the reported v5 evaluation |
+| Hugging Face | [Two clearly separated dataset configurations](https://huggingface.co/datasets/eugeneasun/ComplianceKB) |
+| Current single-call runtime,96 answers and scoring | [research/v5/](research/v5/) |
+| Current A0 poster | [PDF](poster/ComplianceKB_AIAS_2026_v5.pdf) · [Editable PPTX](poster/ComplianceKB_AIAS_2026_v5.pptx) |
+| Original manuscript and ESS poster | [paper/](paper/) · [poster/](poster/) |
+| Original240-call experiment, retrieval audit and scoring | [research/benchmark/](research/benchmark/), preserved for historical reproduction |
+| Review, correction and independent annotation artifacts | [Source review](research/source_review/) · [Paired labels](research/annotation/) |
 
-The 108 experimental records received author source review with AI assistance. A second annotator labeled 50 retained IDs from the original 89-record pool; unadjudicated nominal κ was **risk .234, evidence .642, trigger .443**. Agreement measures consistency, not expert correctness. [Codebook](docs/annotation_codebook.md)
+The original manuscript describes the earlier study, not the new v5 experiment. All earlier release files and 240 saved outputs remain unchanged. Later exploratory joint multi-model systems are not presented as the v5 method.
 
-## Scope, reuse and sharing
+## Scope and human review
 
-Only OSHA examples were evaluated. Applicability is descriptive, not an executable legal rule engine; excerpt hashes fingerprint stored text, not legal validity or temporal reasoning. People remain responsible for source-version checks, site facts, exceptions, evidence authenticity and final judgments.
+Selected requirements across PSM, HazCom, Recordkeeping and LOTO are represented, not complete OSHA coverage. The experimental108 records received author source review with AI assistance. Independent second-person labeling covered 50 retained IDs from the original 89-record pool: unadjudicated nominal kappa risk .234, evidence .642, trigger .443. Agreement measures consistency, not expert legal truth.
 
-**Code: [MIT](LICENSE-CODE.txt). Data/annotations: [CC BY 4.0](LICENSE-DATA.txt).** Poster and third-party assets have separate attribution considerations: [NOTICE](NOTICE.md). [Cite this project](CITATION.cff).
+Applicability is descriptive. Excerpt hashes detect stored-text changes, not legal validity or temporal reasoning. No measured labor savings, independently calibrated confidence, production safety certification or guaranteed model superiority is claimed. [Dataset card](docs/DATASET_CARD.md) · [Related resources](docs/RELATED_RESOURCES.md)
 
-Share **https://github.com/eugeneasun/ComplianceKB** or the [QR code](sharing/ComplianceKB_QR.png). Visitors can read the paper, inspect records and download everything via **Code → Download ZIP** or a [packaged release](https://github.com/eugeneasun/ComplianceKB/releases). Prepared for the Berkeley Engineering undergraduate poster session on October 15, 2026; [AIAS+ / ACM review status](docs/PUBLICATION_STATUS.md).
+## Sharing and licensing
+
+Share **https://github.com/eugeneasun/ComplianceKB** or the [existing QR code](sharing/ComplianceKB_QR.png). The repository homepage URL has not changed, so the QR code does not need replacement. [Sharing guide](sharing/README.md)
+
+Code: [MIT](LICENSE-CODE.txt). Data/annotations: [CC BY 4.0](LICENSE-DATA.txt). Presentation and third-party assets have their own attribution boundaries: [NOTICE](NOTICE.md). [Citation](CITATION.cff).

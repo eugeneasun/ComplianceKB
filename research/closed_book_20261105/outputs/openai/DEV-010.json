@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.35(b)(2)(vii)(B)",
+        "requirement_text": "Upon an authorized employee representative’s request, provide copies of the relevant OSHA 301 Incident Report forms within 7 calendar days. Provide only the section titled “Tell us about the case” and remove personally identifying information, except as the rule otherwise permits for the affected employee or former employee.",
+        "matched_scenario_fact": "“An authorized employee representative asks for OSHA 301 reports covering represented employees”"
+      },
+      {
+        "source_clause": "29 CFR 1904.33(a)",
+        "requirement_text": "Retain OSHA 301 Incident Report forms for five years following the end of the calendar year that the records cover. This retention period determines whether older requested forms are required to remain available.",
+        "matched_scenario_fact": "“OSHA 301 reports”"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "process_assignment"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "retention_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The stated valid request by an authorized employee representative directly triggers the OSHA 301 access and response rule. The employer must supply the permitted, de-identified portion within the specified seven-calendar-day period. This explains the governing recordkeeping obligation only; it does not determine whether particular reports exist, were retained, or were timely provided.",
+    "missing_information_or_escalation_reason": "For audit testing, determine the request date, the forms responsive to represented employees at the establishment, the date provided, and whether personal identifiers were removed. For older records, compare the requested year with the five-year retention period."
+  },
+  "prompt_sha256": "625eaca9a71ed54e4ec0f8c0d77c3b78bcfa4dc35c3472a3b7ca33c6f5d71bd5",
+  "input_tokens": 707,
+  "output_tokens": 1655,
+  "estimated_cost_usd": 0.021273999999999998,
+  "stop_reason": "completed"
+}

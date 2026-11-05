@@ -1,0 +1,136 @@
+{
+  "status": "FROZEN_BEFORE_BASELINE_CALLS",
+  "n_scenarios": 24,
+  "providers": [
+    "openai",
+    "anthropic"
+  ],
+  "planned_calls": 48,
+  "models": {
+    "openai": "gpt-5.6-terra",
+    "anthropic": "claude-sonnet-5"
+  },
+  "effort": "medium",
+  "max_output_tokens": 6000,
+  "budget_per_provider_usd": 2.0,
+  "scenario_sha256": "9389349046910feb113fe1773101f2f098d348f2bfc37b3ecca00a03af68dba1",
+  "code_sha256": "0dbc116d99b39cac0868c36172c1246c60c5d3b497d557f9e1961f267e32b3e8",
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "selected_requirements": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "source_clause": {
+              "type": "string"
+            },
+            "requirement_text": {
+              "type": "string"
+            },
+            "matched_scenario_fact": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "source_clause",
+            "requirement_text",
+            "matched_scenario_fact"
+          ]
+        }
+      },
+      "predicted_trigger_labels": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "onboarding_new_employee",
+            "process_assignment",
+            "job_reassignment",
+            "training_refresh",
+            "chemical_procurement",
+            "equipment_change",
+            "procedure_change",
+            "facility_change",
+            "new_process_startup",
+            "incident_occurrence",
+            "annual_review",
+            "periodic_review",
+            "scheduled_inspection",
+            "audit_preparation",
+            "permit_renewal",
+            "regulatory_update",
+            "always_on"
+          ]
+        }
+      },
+      "predicted_evidence_labels": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "written_program",
+            "procedure",
+            "training_record",
+            "qualification_record",
+            "performance_evaluation",
+            "inspection_record",
+            "permit",
+            "physical_condition",
+            "incident_record",
+            "complaint_record",
+            "certification",
+            "manifest_or_form",
+            "safety_data_sheet",
+            "retention_record"
+          ]
+        }
+      },
+      "predicted_decision": {
+        "type": "string",
+        "enum": [
+          "answer",
+          "need_more_information",
+          "human_escalation"
+        ]
+      },
+      "rationale": {
+        "type": "string"
+      },
+      "missing_information_or_escalation_reason": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "selected_requirements",
+      "predicted_trigger_labels",
+      "predicted_evidence_labels",
+      "predicted_decision",
+      "rationale",
+      "missing_information_or_escalation_reason"
+    ]
+  },
+  "policy": "Provide a focused regulatory explanation and audit-check proposal for the scenario, not authorization to operate or a verdict that a facility complies. You receive NO regulatory excerpts, database records, source URLs, retrieval candidates, curated requirement interpretations or prior model answers. Use only the user's facts and your pretrained knowledge. No browsing/tools are available. Never invent a verbatim legal quote. Cite the most specific applicable CFR paragraph you can support; if uncertain, explain uncertainty rather than inventing a source.\n\nSelect the minimal complete set of requirements directly responsive to the stated actor, event, timing and regulatory subject. Include distinct associated documentation requirements and directly governing exceptions. Do not expand into an exhaustive employer audit, unrelated standing duties or assumed future actions. Distinguish unknown applicability facts from missing proof that an already applicable duty was performed.\n\nDecision policy, in priority order:\n- human_escalation: supplied facts conflict or technical/legal classification is disputed and needs qualified judgment.\n- need_more_information: a missing material applicability fact prevents choosing the governing rule/exception. Identify it and the potentially governing rule.\n- answer: the applicable rule can be explained, with conditions where necessary. This does not authorize work or establish compliance. Missing execution records alone do not prevent explaining a known rule.\n\nReturn requirements as CFR citations and concise paraphrases. Never guess our internal database IDs. Each selected requirement must include an exact short substring of the supplied scenario/context explaining its relevance. Use one CFR paragraph per source_clause string; do not combine multiple citations or use citation ranges. The output schema provides the same global trigger/evidence category vocabulary as the supplied-context experiment; it does not tell you which labels apply to a particular record. Infer the relevant categories. Rationale under100 words; missing-information explanation under60 words. Return only the required JSON.",
+  "input_fields": [
+    "scenario_text",
+    "organization_context",
+    "task_types"
+  ],
+  "no_context": true,
+  "no_record_id_enum": true,
+  "no_gold_in_prompt": true,
+  "global_label_vocabulary_shared": true,
+  "primary_metrics": [
+    "normalized_clause_f1",
+    "triggers_f1",
+    "evidence_f1",
+    "decision_accuracy"
+  ],
+  "requirement_id_f1": "Not applicable: internal dataset IDs are withheld. Do not assign zero for not guessing IDs. Free-text requirements retained for human review.",
+  "secondary_metric": "Syntactic ancestor/descendant citation-family matching; diagnostic, not semantic legal equivalence.",
+  "comparison": "Reuse the unchanged96 v5 single-call outputs; normalize their selected citations with the identical scorer. Do not compare ID F1 to citation F1.",
+  "limitation": "Post-hoc development control on repeatedly inspected24 cases, not an independent holdout. Prompt differs necessarily because there are no records to quote. Closed-book does not mean no pretrained legal knowledge."
+}

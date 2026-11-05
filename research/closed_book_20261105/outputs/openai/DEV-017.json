@@ -1,0 +1,28 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.1200(f)(8)",
+        "requirement_text": "Workplace labeling is not required for a portable container into which a hazardous chemical is transferred from a labeled container when it is intended only for the immediate use of the employee who performed the transfer.",
+        "matched_scenario_fact": "\"will use all of it immediately during the same task\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The described transfer fits the portable-container immediate-use labeling exception, provided the employee making the transfer retains control and the material is not held for later use. This explains the labeling rule only; it does not determine overall Hazard Communication compliance or authorize the activity.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "721893dab1323a34bccc3ea704824935f35a6476aa66575a82deedd534450547",
+  "input_tokens": 715,
+  "output_tokens": 312,
+  "estimated_cost_usd": 0.005174,
+  "stop_reason": "completed"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.147(e)(3)",
+        "requirement_text": "When the authorized employee who applied a lockout/tagout device is not available to remove it, the device may be removed only under a specific procedure developed by the employer, which must include verification that the authorized employee is not at the facility, making all reasonable efforts to contact them to inform them before resuming work, and ensuring the employee has this knowledge before returning to the worksite.",
+        "matched_scenario_fact": "the employee who applied it has left the site and cannot be reached"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence",
+      "procedure_change"
+    ],
+    "predicted_evidence_labels": [
+      "procedure",
+      "written_program",
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "OSHA's LOTO standard directly addresses removal of a lock by someone other than the employee who applied it, requiring a specific employer procedure with verification and notification steps before another employee may remove the device (29 CFR 1910.147(e)(3)).",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "1bc4c63051e5279af4680aad7288409365c56558ec309107ef1123929bf14901",
+  "input_tokens": 1704,
+  "output_tokens": 408,
+  "estimated_cost_usd": 0.007488,
+  "stop_reason": "end_turn"
+}

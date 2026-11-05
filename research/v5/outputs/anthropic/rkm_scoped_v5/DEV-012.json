@@ -1,0 +1,249 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "system": "rkm_scoped_v5",
+  "scenario_id": "DEV-012",
+  "candidate_ids": [
+    "OSHA-REC-007",
+    "OSHA-REC-001",
+    "OSHA-REC-002",
+    "OSHA-REC-009",
+    "OSHA-REC-013",
+    "OSHA-REC-003",
+    "OSHA-REC-011",
+    "OSHA-REC-012",
+    "OSHA-REC-010",
+    "OSHA-REC-005",
+    "OSHA-REC-008",
+    "OSHA-REC-006",
+    "OSHA-REC-026",
+    "OSHA-REC-024",
+    "OSHA-REC-021",
+    "OSHA-REC-014",
+    "OSHA-REC-022",
+    "OSHA-REC-023",
+    "OSHA-REC-015",
+    "OSHA-REC-017"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_RECORDKEEPING"
+    ],
+    "scope_reason": "inferred_focused_subject",
+    "expanded_query": "A worker suffers a work-related amputation and is admitted for in-patient treatment.\nFederal OSHA jurisdiction; the case is recordable and the employer learned of it today.\ninpatient hospitalization amputation report recordable case",
+    "candidate_pool_size": 26,
+    "results": [
+      {
+        "id": "OSHA-REC-007",
+        "score": 25.379358583525278,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-REC-001",
+        "score": 14.906976223776827,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-REC-002",
+        "score": 13.794486816984925,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-REC-009",
+        "score": 13.20475666455625,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-REC-013",
+        "score": 12.86750736999758,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-REC-003",
+        "score": 11.847361359604824,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-REC-011",
+        "score": 11.722800552592439,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-REC-012",
+        "score": 11.273180650780029,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-REC-010",
+        "score": 9.038253120642343,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-REC-005",
+        "score": 8.96408506448622,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-REC-008",
+        "score": 8.763175190767296,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-REC-006",
+        "score": 8.467363195808685,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-REC-026",
+        "score": 8.45102686724931,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-REC-024",
+        "score": 8.005605118444187,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-REC-021",
+        "score": 7.812739758181576,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-REC-014",
+        "score": 7.713127665575527,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-REC-022",
+        "score": 6.402448927971827,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-REC-023",
+        "score": 5.322635194887479,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-REC-015",
+        "score": 4.700321579047418,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-REC-017",
+        "score": 4.236660660954756,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "manifest_or_form"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The amputation with in-patient hospitalization is a recordable work-related injury triggering both the OSHA 300/301 recording duty within 7 days and the separate 24-hour severe-injury report to OSHA. These are the directly governing duties for the described event; fatality reporting does not apply since no death occurred.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-REC-001",
+      "OSHA-REC-002",
+      "OSHA-REC-003",
+      "OSHA-REC-007"
+    ],
+    "predicted_citations": [
+      "§1904.29(b)(3)",
+      "§1904.39(a)(2)",
+      "§1904.4(a)",
+      "§1904.7(a)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-REC-001",
+        "supporting_quote": "must record each fatality, injury and illness that is work-related; is a new case; and meets one or more of the general recording criteria",
+        "matched_scenario_fact": "the case is recordable and the employer learned of it today"
+      },
+      {
+        "id": "OSHA-REC-002",
+        "supporting_quote": "if it results in any of the following: death, days away from work, restricted work or transfer to another job, medical treatment beyond first aid, or loss of consciousness",
+        "matched_scenario_fact": "admitted for in-patient treatment"
+      },
+      {
+        "id": "OSHA-REC-003",
+        "supporting_quote": "must enter each recordable injury or illness on the OSHA 300 Log and 301 Incident Report within seven (7) calendar days of receiving information",
+        "matched_scenario_fact": "the employer learned of it today"
+      },
+      {
+        "id": "OSHA-REC-007",
+        "supporting_quote": "Within twenty-four (24) hours after the in-patient hospitalization of one or more employees or an employee's amputation ... you must report the event to OSHA",
+        "matched_scenario_fact": "suffers a work-related amputation and is admitted for in-patient treatment"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "manifest_or_form"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The amputation with in-patient hospitalization is a recordable work-related injury triggering both the OSHA 300/301 recording duty within 7 days and the separate 24-hour severe-injury report to OSHA. These are the directly governing duties for the described event; fatality reporting does not apply since no death occurred.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-REC-001",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-REC-002",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-REC-003",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-REC-007",
+      "source_quote_exact": false,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "manifest_or_form"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The amputation with in-patient hospitalization is a recordable work-related injury triggering both the OSHA 300/301 recording duty within 7 days and the separate 24-hour severe-injury report to OSHA. These are the directly governing duties for the described event; fatality reporting does not apply since no death occurred.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-REC-001",
+      "OSHA-REC-002",
+      "OSHA-REC-003",
+      "OSHA-REC-007"
+    ],
+    "predicted_citations": [
+      "§1904.29(b)(3)",
+      "§1904.39(a)(2)",
+      "§1904.4(a)",
+      "§1904.7(a)"
+    ]
+  },
+  "prompt_sha256": "40f21de7a370b26e4346ebe30e31ba45660d072ea873ab7399f45277d090bf7d",
+  "input_tokens": 8430,
+  "output_tokens": 858,
+  "estimated_cost_usd": 0.02544,
+  "stop_reason": "end_turn"
+}

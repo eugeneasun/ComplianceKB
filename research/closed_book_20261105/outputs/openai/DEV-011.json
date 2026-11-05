@@ -1,0 +1,49 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.7(b)(2)(i)",
+        "requirement_text": "Record an injury or illness that results in an employee death by checking the death outcome on the OSHA 300 Log.",
+        "matched_scenario_fact": "\"An employee dies following a work-related incident\""
+      },
+      {
+        "source_clause": "29 CFR 1904.29(a)",
+        "requirement_text": "Use the OSHA 300 Log, OSHA 301 Incident Report, and OSHA 300A Summary forms (or equivalent forms as permitted) for required injury and illness records.",
+        "matched_scenario_fact": "\"at a recordkeeping-covered establishment\""
+      },
+      {
+        "source_clause": "29 CFR 1904.29(b)(3)",
+        "requirement_text": "Enter each recordable injury or illness on the OSHA 300 Log and OSHA 301 Incident Report within seven calendar days after receiving information that the recordable case occurred.",
+        "matched_scenario_fact": "\"the fatality is a new, work-related case\""
+      },
+      {
+        "source_clause": "29 CFR 1904.39(a)(1)",
+        "requirement_text": "Report a work-related employee fatality to OSHA within eight hours after the death.",
+        "matched_scenario_fact": "\"An employee dies following a work-related incident\""
+      },
+      {
+        "source_clause": "29 CFR 1904.39(b)(6)",
+        "requirement_text": "The OSHA fatality-reporting duty applies only if the fatality occurs within 30 days of the work-related incident.",
+        "matched_scenario_fact": "\"following a work-related incident\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "manifest_or_form"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The stated new work-related death supports OSHA recordkeeping and associated Log/Incident Report documentation. A separate rapid OSHA fatality-reporting duty is potentially applicable, but its 30-day applicability condition cannot be resolved from the supplied facts. This is a regulatory explanation and audit-check proposal, not a compliance finding or authorization to operate.",
+    "missing_information_or_escalation_reason": "Confirm the date of the work-related incident and the date of death. Those dates determine whether 29 CFR 1904.39(b)(6) makes the eight-hour fatality report under 29 CFR 1904.39(a)(1) applicable."
+  },
+  "prompt_sha256": "e27014ec9bf53acc4bd45233f227c78310475979a6ea66d4829d6fdb90403d09",
+  "input_tokens": 700,
+  "output_tokens": 2480,
+  "estimated_cost_usd": 0.03116,
+  "stop_reason": "completed"
+}

@@ -1,0 +1,35 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.1200(h)(1)",
+        "requirement_text": "Employers must provide employees with effective information and training on hazardous chemicals in their work area at the time of their initial assignment and whenever a new physical or health hazard is introduced into the work area.",
+        "matched_scenario_fact": "orders a new cleaning product and asks whether employees must receive new hazard training"
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(g)(8)",
+        "requirement_text": "Employers must maintain copies of required safety data sheets for each hazardous chemical and ensure they are readily accessible to employees.",
+        "matched_scenario_fact": "A purchasing team orders a new cleaning product"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "chemical_procurement",
+      "training_refresh"
+    ],
+    "predicted_evidence_labels": [
+      "safety_data_sheet",
+      "training_record"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The duty to retrain under 1910.1200(h)(1) is triggered only if the new product is hazardous and presents a hazard not already covered by existing training. Without confirmation of hazard classification or SDS content, applicability cannot be determined.",
+    "missing_information_or_escalation_reason": "Need to know whether the cleaning product is classified as hazardous under the HCS (per its SDS) and whether its hazards differ from those already covered in current employee training."
+  },
+  "prompt_sha256": "7bbd6363d928cec78575b42da7e5631a1343310e64d7cc5f2943146556107cb1",
+  "input_tokens": 1728,
+  "output_tokens": 468,
+  "estimated_cost_usd": 0.008136000000000001,
+  "stop_reason": "end_turn"
+}

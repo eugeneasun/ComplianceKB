@@ -1,0 +1,52 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.119(l)(1)",
+        "requirement_text": "Employer must establish and implement written procedures to manage changes to process chemicals, technology, equipment, and procedures, except for replacements in kind.",
+        "matched_scenario_fact": "Engineering proposes swapping a reactor component and calls it a replacement in kind"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(l)(2)(i)",
+        "requirement_text": "MOC procedures must address the technical basis for the proposed change.",
+        "matched_scenario_fact": "maintenance records show a different material specification and operating limit"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(l)(2)(ii)",
+        "requirement_text": "MOC procedures must address impact of the change on safety and health.",
+        "matched_scenario_fact": "engineering and operations disagree about whether the change is technically equivalent"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(l)(3)",
+        "requirement_text": "Process safety information must be updated if a change results in a change to process safety information.",
+        "matched_scenario_fact": "different material specification and operating limit"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(l)(5)",
+        "requirement_text": "Employees whose job tasks will be affected by a change must be informed of, and trained in, the change prior to start-up.",
+        "matched_scenario_fact": "operations disagree about whether the change is technically equivalent"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "equipment_change",
+      "process_assignment"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure",
+      "training_record",
+      "physical_condition"
+    ],
+    "predicted_decision": "human_escalation",
+    "rationale": "Whether a component swap qualifies as 'replacement in kind' under 1910.119(l) is a disputed technical determination—maintenance records conflict with engineering's characterization regarding material spec and operating limits. This classification dispute determines whether full MOC procedures apply and requires qualified engineering/PSM judgment, not a rule-application answer.",
+    "missing_information_or_escalation_reason": "The scenario presents a direct factual/technical conflict: engineering calls the change 'replacement in kind' while maintenance records show differing material specification and operating limit. Resolving whether MOC applies requires qualified engineering judgment, not additional facts alone."
+  },
+  "prompt_sha256": "de4837578c55817544b30c6b2ea1722ce37d71def6bc07ed62f310c55db1ca60",
+  "input_tokens": 1738,
+  "output_tokens": 1014,
+  "estimated_cost_usd": 0.013616,
+  "stop_reason": "end_turn"
+}

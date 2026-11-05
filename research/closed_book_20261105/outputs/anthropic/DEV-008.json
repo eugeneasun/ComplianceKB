@@ -1,0 +1,64 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.119(h)(2)(i)",
+        "requirement_text": "The host employer must inform contract employers of the known potential fire, explosion, or toxic release hazards related to the contractor's work and the process.",
+        "matched_scenario_fact": "contractor employees will enter the process area and face fire, explosion, and toxic-release hazards"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(2)(ii)",
+        "requirement_text": "The host employer must explain to the contract employer the applicable provisions of the emergency action plan.",
+        "matched_scenario_fact": "work inside a covered PSM process area"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(2)(iii)",
+        "requirement_text": "The host employer must develop and implement safe work practices to control the entrance, presence, and exit of contract employers and contract employees in covered process areas.",
+        "matched_scenario_fact": "being selected to work inside a covered PSM process area for the first time"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(3)(i)",
+        "requirement_text": "The contract employer must assure that each contract employee is trained in the work practices necessary to safely perform the job before beginning work.",
+        "matched_scenario_fact": "specialty contractor is being selected to work inside a covered PSM process area"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(3)(ii)",
+        "requirement_text": "The contract employer must assure that each contract employee is instructed in the known potential fire, explosion, or toxic release hazards related to his/her job and the process, and the applicable provisions of the emergency action plan.",
+        "matched_scenario_fact": "contractor employees will enter the process area and face fire, explosion, and toxic-release hazards"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(3)(iv)",
+        "requirement_text": "The contract employer must assure that each contract employee follows the safety rules of the facility including applicable provisions of the emergency action plan.",
+        "matched_scenario_fact": "contractor employees will enter the process area"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(h)(2)(iv)",
+        "requirement_text": "The host employer must periodically evaluate the performance of contract employers in fulfilling their obligations under this paragraph.",
+        "matched_scenario_fact": "specialty contractor is being selected to work inside a covered PSM process area for the first time"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "onboarding_new_employee",
+      "process_assignment",
+      "new_process_startup"
+    ],
+    "predicted_evidence_labels": [
+      "training_record",
+      "written_program",
+      "procedure",
+      "qualification_record",
+      "performance_evaluation"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Scenario involves a contract employer's employees first entering a covered PSM process area, which squarely triggers the host/contract employer obligations under 29 CFR 1910.119(h) covering hazard communication, emergency action plan explanation, safe work practices, training, and performance evaluation. No disputed facts or missing applicability determinations prevent explaining these governing provisions.",
+    "missing_information_or_escalation_reason": "None required to explain the applicable rule; however, verification of actual training completion, hazard briefing, and performance evaluation records would be needed to assess execution, not applicability."
+  },
+  "prompt_sha256": "4d9d0612f991847e6ebe4f07e782cd10911338d78359545d01456e6d6eabee29",
+  "input_tokens": 1716,
+  "output_tokens": 1224,
+  "estimated_cost_usd": 0.015672000000000002,
+  "stop_reason": "end_turn"
+}

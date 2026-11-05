@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.35(b)(2)(v)",
+        "requirement_text": "Upon request by an employee, former employee, or personal representative, provide a copy of the relevant OSHA 301 Incident Report describing that employee's injury or illness by the end of the next business day.",
+        "matched_scenario_fact": "\"A former employee asks for the OSHA 301 Incident Report describing their own injury.\""
+      },
+      {
+        "source_clause": "29 CFR 1904.33(a)",
+        "requirement_text": "Retain the OSHA 301 Incident Report, together with the OSHA 300 Log and 300A Summary, for five years following the end of the calendar year covered; update stored records as required during that retention period.",
+        "matched_scenario_fact": "\"The employer maintains the requested report\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "retention_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Federal OSHA recordkeeping coverage and the employer’s possession of the report are supplied. A former employee requesting the OSHA 301 describing their own injury is entitled to the relevant report copy by the end of the next business day. This identifies the governing access and retention rules only; it does not determine whether the employer has complied.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "4545cfd1a985c5afac26831f954ad3d3cae07ce2fc6d87b694c8a3ec98082160",
+  "input_tokens": 702,
+  "output_tokens": 1028,
+  "estimated_cost_usd": 0.01374,
+  "stop_reason": "completed"
+}

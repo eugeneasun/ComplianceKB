@@ -1,0 +1,45 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.119(o)(1)",
+        "requirement_text": "The employer must certify that it has evaluated PSM compliance at least every three years to verify that required procedures and practices are adequate and are being followed.",
+        "matched_scenario_fact": "\"conducting its three-year compliance audit\""
+      },
+      {
+        "source_clause": "29 CFR 1910.119(o)(2)",
+        "requirement_text": "The compliance audit must be conducted by at least one person knowledgeable in the process.",
+        "matched_scenario_fact": "\"The process is covered by federal OSHA PSM\""
+      },
+      {
+        "source_clause": "29 CFR 1910.119(o)(3)",
+        "requirement_text": "The employer must promptly determine and document an appropriate response to each audit finding, document that deficiencies have been corrected, and retain those records.",
+        "matched_scenario_fact": "\"identified deficiencies that require corrective action\""
+      },
+      {
+        "source_clause": "29 CFR 1910.119(o)(4)",
+        "requirement_text": "The employer must retain the two most recent compliance-audit reports.",
+        "matched_scenario_fact": "\"three-year compliance audit\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "periodic_review",
+      "audit_preparation"
+    ],
+    "predicted_evidence_labels": [
+      "inspection_record",
+      "retention_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Because the process is stated to be covered by federal OSHA PSM, the PSM compliance-audit provisions directly govern the stated three-year audit and its findings. The rules require a knowledgeable auditor, documented responses and corrections, and retention of the two most recent audit reports. This explains the applicable requirements only; it does not establish that the audit or corrective actions comply.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "c6798f4483bd1fa45685f7e97c6ce1a0a42c3cdac0f22a74e6faa536afff1ec2",
+  "input_tokens": 700,
+  "output_tokens": 542,
+  "estimated_cost_usd": 0.007904,
+  "stop_reason": "completed"
+}

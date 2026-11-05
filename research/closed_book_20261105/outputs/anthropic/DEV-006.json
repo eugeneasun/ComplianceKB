@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.147(c)(6)(i)",
+        "requirement_text": "The employer shall conduct a periodic inspection of the energy control procedure at least annually to ensure that the procedure and the requirements of this standard are being followed.",
+        "matched_scenario_fact": "The anniversary of the last review of a machine-specific energy-control procedure is approaching"
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(6)(ii)",
+        "requirement_text": "The periodic inspection shall be documented via a certification that identifies the machine/equipment, the date of inspection, employees included, and the person performing the inspection.",
+        "matched_scenario_fact": "machine-specific energy-control procedure"
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(6)(i)(A)",
+        "requirement_text": "The periodic inspection shall be performed by an authorized employee other than the one(s) utilizing the energy control procedure being inspected.",
+        "matched_scenario_fact": "energy-control procedure is approaching"
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(6)(i)(B)",
+        "requirement_text": "The inspection shall include a review between the inspector and each authorized employee of that employee's responsibilities under the energy control procedure, and, where lockout is used, a review of elements set forth in paragraph (f)(2)(ii).",
+        "matched_scenario_fact": "machine-specific energy-control procedure"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "periodic_review",
+      "annual_review"
+    ],
+    "predicted_evidence_labels": [
+      "procedure",
+      "inspection_record",
+      "certification"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The scenario describes an approaching annual review anniversary for a machine-specific lockout/tagout procedure, which squarely triggers the periodic inspection and certification requirements of 29 CFR 1910.147(c)(6). The governing rule is clear and does not require additional applicability facts to explain.",
+    "missing_information_or_escalation_reason": "No missing applicability fact prevents explaining the governing rule; execution records (e.g., whether the inspection was actually performed) are not required to state the applicable requirement."
+  },
+  "prompt_sha256": "6a02dd5fa80832a4074629522580268a138e3403c5e9f6c436af4d51616976e7",
+  "input_tokens": 1707,
+  "output_tokens": 887,
+  "estimated_cost_usd": 0.012284,
+  "stop_reason": "end_turn"
+}

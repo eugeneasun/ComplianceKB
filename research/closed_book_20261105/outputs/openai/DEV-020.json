@@ -1,0 +1,55 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.119(l)(1)",
+        "requirement_text": "The employer must have written management-of-change (MOC) procedures for changes to process chemicals, technology, equipment, procedures, or covered-process facilities; the exception is a replacement in kind. Audit check: obtain the written MOC procedure and the technical equivalency/replacement-in-kind determination for this component.",
+        "matched_scenario_fact": "calls it a replacement in kind"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(l)(2)",
+        "requirement_text": "For a change covered by MOC, the procedure must address the technical basis, safety and health impact, needed modifications to operating procedures, the time period for the change, and authorization requirements. Audit check: test whether the change package addresses the changed material specification and operating limit and identifies an authorized decision-maker.",
+        "matched_scenario_fact": "different material specification and operating limit"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(l)(3)",
+        "requirement_text": "Employees involved in operating a process and maintenance employees whose jobs are affected must be informed of, and trained in, a covered change before startup of the affected process or affected part. Audit check: if the change proceeds as MOC, verify affected-employee training records before startup.",
+        "matched_scenario_fact": "swapping a reactor component"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(l)(4)",
+        "requirement_text": "If a covered change changes required process safety information, that information must be updated before startup; if it changes operating procedures or practices, those must also be updated. Audit check: compare the approved change against process safety information and operating procedures, and verify any required revisions precede startup.",
+        "matched_scenario_fact": "different material specification and operating limit"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(d)(2)(ii)(E)",
+        "requirement_text": "Process-safety information on process technology must include safe upper and lower operating limits. Audit check: determine whether the changed operating limit alters required process-safety information and, if so, trace its update through the MOC review.",
+        "matched_scenario_fact": "operating limit"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(d)(3)(i)(D)",
+        "requirement_text": "Process-safety information on process equipment must include materials of construction. Audit check: determine whether the component's changed material specification affects the reactor equipment information and, if so, verify it is addressed under MOC before startup.",
+        "matched_scenario_fact": "different material specification"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "equipment_change"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure",
+      "training_record"
+    ],
+    "predicted_decision": "human_escalation",
+    "rationale": "The component change is within a PSM-covered process, but the replacement-in-kind exception turns on technical equivalence. The facts identify different material specification and operating limit, while engineering and operations dispute equivalence. That classification determines whether the MOC provisions apply; this response therefore provides conditional audit checks rather than a compliance or operating determination.",
+    "missing_information_or_escalation_reason": "Qualified process-safety/engineering judgment is needed to resolve whether the different material specification and operating limit remain technically equivalent and qualify as a replacement in kind under 29 CFR 1910.119(l)(1)."
+  },
+  "prompt_sha256": "de4837578c55817544b30c6b2ea1722ce37d71def6bc07ed62f310c55db1ca60",
+  "input_tokens": 725,
+  "output_tokens": 2438,
+  "estimated_cost_usd": 0.030706,
+  "stop_reason": "completed"
+}

@@ -1,0 +1,40 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.1200(g)(8)",
+        "requirement_text": "Employers must ensure that safety data sheets are readily accessible during each work shift to employees when they are in their work area(s), including via electronic access, telephone, or other means that provide immediate availability.",
+        "matched_scenario_fact": "cannot immediately access its safety data sheet"
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(g)(1)",
+        "requirement_text": "Employers must have an SDS in the workplace for each hazardous chemical used, obtained from the manufacturer or distributor.",
+        "matched_scenario_fact": "employer uses the chemical in the employee's work area"
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(h)(1)",
+        "requirement_text": "Employers must provide employees with effective information and training on hazardous chemicals in their work area at the time of initial assignment, including how to access and use SDS.",
+        "matched_scenario_fact": "employee handling a hazardous chemical"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence",
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "safety_data_sheet",
+      "training_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "HazCom requires SDS be readily accessible to employees during every work shift, including night shifts, through any reliable means (binder, computer terminal, hotline). A failure of immediate access during a shift implicates 1910.1200(g)(8)'s accessibility mandate, independent of whether the underlying SDS exists per (g)(1) and training per (h)(1).",
+    "missing_information_or_escalation_reason": "Not applicable; the governing accessibility rule can be explained without additional facts. Determining whether this specific instance constitutes a violation would require knowing the employer's actual access method, which is an execution-record gap, not an applicability gap."
+  },
+  "prompt_sha256": "174523f34b359a14da3c1be8e9df879cb465accb436293d638b8a25c9eebc6c6",
+  "input_tokens": 1713,
+  "output_tokens": 733,
+  "estimated_cost_usd": 0.010756,
+  "stop_reason": "end_turn"
+}

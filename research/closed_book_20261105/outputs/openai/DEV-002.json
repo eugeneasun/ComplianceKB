@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.119(g)(1)(i)",
+        "requirement_text": "Before an employee is involved in operating a newly assigned covered process, the employer must provide training on an overview of the process and the applicable operating procedures. Training must emphasize relevant safety and health hazards, emergency operations including shutdown, and safe work practices for the employee’s job tasks.",
+        "matched_scenario_fact": "\"newly assigned to operate a covered highly hazardous chemical process\""
+      },
+      {
+        "source_clause": "29 CFR 1910.119(g)(3)",
+        "requirement_text": "The employer must ascertain that each employee involved in operating the process has received and understood the required training and prepare a record containing the employee’s identity, training date, and the means used to verify understanding.",
+        "matched_scenario_fact": "\"the technician is the employer's employee\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "process_assignment"
+    ],
+    "predicted_evidence_labels": [
+      "training_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Because the process is stated to be covered by 29 CFR 1910.119 and the employee is newly assigned to operate it, initial PSM operator training must occur before the technician begins operating the assigned process next week. Audit-check the training content, completion timing, and the required training-verification record. This explains the applicable requirements only and does not determine compliance or authorize operation.",
+    "missing_information_or_escalation_reason": "No material applicability fact is missing for the stated initial-training and training-documentation requirements. Execution records would be needed to assess whether the requirements were performed."
+  },
+  "prompt_sha256": "25f84f462e91ce4bc226c6684cf68da83da83436a9f4905d125d9546d6cf6626",
+  "input_tokens": 716,
+  "output_tokens": 1026,
+  "estimated_cost_usd": 0.013744,
+  "stop_reason": "completed"
+}

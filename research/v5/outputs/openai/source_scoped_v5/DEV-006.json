@@ -1,0 +1,150 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "returned_model": "gpt-5.6-terra",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-006",
+  "candidate_ids": [
+    "OSHA-LOTO-001",
+    "OSHA-LOTO-005",
+    "OSHA-LOTO-002",
+    "OSHA-LOTO-007",
+    "OSHA-LOTO-009",
+    "OSHA-LOTO-008",
+    "OSHA-LOTO-006",
+    "OSHA-LOTO-003",
+    "OSHA-LOTO-010",
+    "OSHA-LOTO-011",
+    "OSHA-LOTO-004"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_LOTO"
+    ],
+    "scope_reason": "inferred_focused_subject",
+    "expanded_query": "The anniversary of the last review of a machine-specific energy-control procedure is approaching.\nEmployees service equipment where unexpected energization or stored energy could cause injury; federal OSHA applies.\nannual periodic inspection review certification\nservicing maintenance hazardous energy isolation stored energy control procedure",
+    "candidate_pool_size": 11,
+    "results": [
+      {
+        "id": "OSHA-LOTO-001",
+        "score": 33.96108791559125,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-LOTO-005",
+        "score": 18.341121745454025,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-LOTO-002",
+        "score": 10.953547186727342,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-LOTO-007",
+        "score": 10.241309561150528,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-LOTO-009",
+        "score": 9.401714420439784,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-LOTO-008",
+        "score": 9.083886973014028,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-LOTO-006",
+        "score": 5.6974918504256165,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-LOTO-003",
+        "score": 5.5391889553632945,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-LOTO-010",
+        "score": 5.139870717251971,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-LOTO-011",
+        "score": 3.577363752032657,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-LOTO-004",
+        "score": 3.3579044736404273,
+        "rank": 11
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "annual_review"
+    ],
+    "predicted_evidence_labels": [
+      "inspection_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Federal OSHA applies, and the described equipment presents the unexpected-energization or stored-energy hazards addressed by the energy-control standard. The approaching anniversary directly triggers the employer’s at-least-annual periodic inspection duty for the machine-specific energy-control procedure.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-LOTO-005"
+    ],
+    "predicted_citations": [
+      "§1910.147(c)(6)(i)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-LOTO-005",
+        "supporting_quote": "The employer shall conduct a periodic inspection of the energy control procedure at least annually",
+        "matched_scenario_fact": "The anniversary of the last review of a machine-specific energy-control procedure is approaching."
+      }
+    ],
+    "predicted_trigger_labels": [
+      "annual_review"
+    ],
+    "predicted_evidence_labels": [
+      "inspection_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Federal OSHA applies, and the described equipment presents the unexpected-energization or stored-energy hazards addressed by the energy-control standard. The approaching anniversary directly triggers the employer’s at-least-annual periodic inspection duty for the machine-specific energy-control procedure.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-LOTO-005",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "annual_review"
+    ],
+    "predicted_evidence_labels": [
+      "inspection_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Federal OSHA applies, and the described equipment presents the unexpected-energization or stored-energy hazards addressed by the energy-control standard. The approaching anniversary directly triggers the employer’s at-least-annual periodic inspection duty for the machine-specific energy-control procedure.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-LOTO-005"
+    ],
+    "predicted_citations": [
+      "§1910.147(c)(6)(i)"
+    ]
+  },
+  "prompt_sha256": "bd4a1c0687af9426927c34a9bf5f9fd711116ccbf76c1df63d3ac45001a4a968",
+  "input_tokens": 1823,
+  "output_tokens": 234,
+  "estimated_cost_usd": 0.006454,
+  "stop_reason": "completed"
+}

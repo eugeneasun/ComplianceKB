@@ -1,0 +1,41 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.119(j)(5)",
+        "requirement_text": "When inspection or testing reveals a deficiency in equipment outside acceptable limits defined by the process safety information, the employer shall correct the deficiency before further use, or in a safe and timely manner when necessary means are taken to assure safe operation.",
+        "matched_scenario_fact": "pressure vessel in a covered PSM process is outside acceptable limits"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(j)(4)(i)",
+        "requirement_text": "Inspections and tests shall be performed on process equipment in accordance with applicable manufacturers' recommendations and good engineering practices, and more frequently if determined necessary by prior operating experience.",
+        "matched_scenario_fact": "the inspection followed the facility schedule"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(j)(4)(iii)",
+        "requirement_text": "The employer shall document each inspection and test, recording the date, name of the inspector, serial or identification number of equipment, description of the inspection/test performed, and results.",
+        "matched_scenario_fact": "A scheduled inspection finds that a pressure vessel ... is outside acceptable limits"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "scheduled_inspection",
+      "equipment_change"
+    ],
+    "predicted_evidence_labels": [
+      "inspection_record",
+      "physical_condition",
+      "written_program"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Under PSM mechanical integrity provisions, an out-of-limits finding on covered process equipment triggers a correction duty before further use, governed by 1910.119(j)(5), supported by inspection/testing and documentation requirements in (j)(4). No disputed facts or missing applicability facts prevent explaining the governing rule.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "f5945fa2ca15d805c22cb96632d7b0f559b6b35556888b956b0fa2883b54376e",
+  "input_tokens": 1717,
+  "output_tokens": 774,
+  "estimated_cost_usd": 0.011174,
+  "stop_reason": "end_turn"
+}

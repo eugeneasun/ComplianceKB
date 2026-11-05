@@ -1,0 +1,44 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.39(a)(2)",
+        "requirement_text": "If an employee suffers a work-related in-patient hospitalization, the employer must report it to OSHA within 24 hours. Audit check: verify the hospitalization classification, the report date/time and method, and any OSHA report confirmation.",
+        "matched_scenario_fact": "\"admitted to a hospital\""
+      },
+      {
+        "source_clause": "29 CFR 1904.39(b)(6)",
+        "requirement_text": "An in-patient hospitalization is reportable only when it occurs within 24 hours of a work-related incident. Audit check: establish the alleged work-related incident date/time and the admission date/time before applying the 24-hour reporting duty.",
+        "matched_scenario_fact": "\"becoming ill during the weekend\""
+      },
+      {
+        "source_clause": "29 CFR 1904.39(b)(9)",
+        "requirement_text": "An in-patient hospitalization involving only observation or diagnostic testing is not required to be reported. Audit check: obtain medical/admission information sufficient to distinguish treatment from observation or diagnostic testing only.",
+        "matched_scenario_fact": "\"admitted to a hospital\""
+      },
+      {
+        "source_clause": "29 CFR 1904.39(b)(10)",
+        "requirement_text": "If reporting is required, the employer must provide OSHA the specified report information, including employer and employee identification, incident date/time and location, contact information, and a brief description of what occurred. Audit check: retain or reconstruct the information provided and the OSHA-report confirmation.",
+        "matched_scenario_fact": "\"whether OSHA must be notified within 24 hours\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "manifest_or_form"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "Federal OSHA’s 24-hour reporting rule can apply to a qualifying work-related in-patient hospitalization, but hospital admission alone does not establish either work-relatedness or qualifying in-patient treatment. The weekend timing alone also does not establish the timing of a work-related incident.",
+    "missing_information_or_escalation_reason": "Determine whether the illness resulted from a work-related incident and whether the admission was in-patient treatment rather than observation or diagnostic testing only. These facts control applicability of 29 CFR 1904.39(a)(2), (b)(6), and (b)(9)."
+  },
+  "prompt_sha256": "addf3b0b13382bbe944e972ccf31a956b2aec0e308c51c04594652083c3ac398",
+  "input_tokens": 726,
+  "output_tokens": 1359,
+  "estimated_cost_usd": 0.017759999999999998,
+  "stop_reason": "completed"
+}

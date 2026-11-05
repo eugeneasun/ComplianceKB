@@ -1,0 +1,41 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.147(e)(3)(ii)",
+        "requirement_text": "Ordinarily, the employee who applied a lockout device must remove it. The employer may use an employer-specific procedure and training to allow removal when that employee is unavailable. That procedure must verify the employee is not at the facility, make all reasonable efforts to contact the employee, and ensure the employee knows of the removal before resuming work. Audit-check the applicable removal procedure, evidence of alternate-remover training, and a contemporaneous record of the absence/contact/notification steps.",
+        "matched_scenario_fact": "\"the employee who applied it has left the site and cannot be reached\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(4)(i)",
+        "requirement_text": "Energy-control procedures must be developed, documented, and used for hazardous-energy control activities. Audit-check whether the documented energy-control program includes the employer-specific unavailable-employee lock-removal procedure required for this event and whether personnel used that procedure.",
+        "matched_scenario_fact": "\"management wants another employee to remove the device\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(7)(iv)",
+        "requirement_text": "The employer must certify that required lockout/tagout training has been accomplished and kept current; the certification must identify each trained employee, training dates, and the trainer. Audit-check the proposed alternate remover's current training certification for the duties assigned under the removal procedure.",
+        "matched_scenario_fact": "\"another employee to remove the device\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "process_assignment",
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "procedure",
+      "training_record",
+      "certification"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The stated unavailability of the employee who applied the lock directly invokes OSHA's limited unavailable-employee removal exception. The rule can be explained without deciding whether the employer has followed it. The proposed audit should test the specific procedure, alternate employee training certification, and event-specific absence, contact, and notification steps.",
+    "missing_information_or_escalation_reason": "Execution records are not supplied, so this response cannot determine whether the required procedure, training, contact efforts, verification of absence, or pre-return notification occurred."
+  },
+  "prompt_sha256": "1bc4c63051e5279af4680aad7288409365c56558ec309107ef1123929bf14901",
+  "input_tokens": 709,
+  "output_tokens": 1672,
+  "estimated_cost_usd": 0.021482,
+  "stop_reason": "completed"
+}

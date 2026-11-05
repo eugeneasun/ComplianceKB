@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.41(a)(1)",
+        "requirement_text": "An establishment that had 20 or more but fewer than 250 employees at any time during the previous calendar year must electronically submit OSHA Form 300A information if it is classified in an industry listed in Appendix A to Subpart E. Establishments with 250 or more employees that are required to keep Part 1904 records also submit Form 300A information.",
+        "matched_scenario_fact": "with 75 employees"
+      },
+      {
+        "source_clause": "29 CFR 1904.41(c)(1)",
+        "requirement_text": "An establishment subject to the electronic-submission requirement must submit the required injury-and-illness information by March 2 of the year following the calendar year covered by the form.",
+        "matched_scenario_fact": "this year"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "annual_review"
+    ],
+    "predicted_evidence_labels": [
+      "manifest_or_form"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "A 75-employee establishment falls within the 20-to-249 employee category if that was its employee count at any time in the prior calendar year. Its Form 300A electronic-submission duty then turns on whether its industry is listed in Appendix A to Subpart E. Keeping Part 1904 records alone does not establish Appendix A status.",
+    "missing_information_or_escalation_reason": "The establishment’s industry classification is needed to determine whether 29 CFR 1904.41(a)(1) applies to a 20-to-249-employee establishment. Confirm also the highest employee count at any time during the previous calendar year, because 250 or more employees invokes a separate branch of that paragraph."
+  },
+  "prompt_sha256": "8cfa37b5868225773ef36f379e4c4dd2bba2b3dfa74caa590e868ba171ea84c8",
+  "input_tokens": 709,
+  "output_tokens": 1908,
+  "estimated_cost_usd": 0.024314,
+  "stop_reason": "completed"
+}

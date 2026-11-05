@@ -1,0 +1,40 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.35(b)(2)(i)",
+        "requirement_text": "Employers must provide employees, former employees, and their representatives access to the OSHA 300 Log.",
+        "matched_scenario_fact": "former employee asks for the OSHA 301 Incident Report"
+      },
+      {
+        "source_clause": "29 CFR 1904.35(b)(2)(iv)",
+        "requirement_text": "Upon request, the employer must provide a copy of the OSHA 301 Incident Report (or equivalent) to the injured/ill employee, former employee, or their representative by the end of the next business day; the copy may be limited to the portion of the form concerning that employee.",
+        "matched_scenario_fact": "OSHA 301 Incident Report describing their own injury"
+      },
+      {
+        "source_clause": "29 CFR 1904.35(b)(2)(v)",
+        "requirement_text": "The employer may remove information on the 301 form that reveals the identity of other employees with similar injuries or illnesses before providing the copy.",
+        "matched_scenario_fact": "describing their own injury"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence",
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "retention_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Under 29 CFR 1904.35(b)(2), a former employee who was the subject of a recorded injury has a right to obtain their own OSHA 301 Incident Report, limited to information about them, within one business day of request; employer may redact identifying data about others.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "4545cfd1a985c5afac26831f954ad3d3cae07ce2fc6d87b694c8a3ec98082160",
+  "input_tokens": 1702,
+  "output_tokens": 709,
+  "estimated_cost_usd": 0.010494,
+  "stop_reason": "end_turn"
+}

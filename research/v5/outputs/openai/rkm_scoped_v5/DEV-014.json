@@ -1,0 +1,238 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "returned_model": "gpt-5.6-terra",
+  "system": "rkm_scoped_v5",
+  "scenario_id": "DEV-014",
+  "candidate_ids": [
+    "OSHA-PSM-037",
+    "OSHA-PSM-021",
+    "OSHA-PSM-036",
+    "OSHA-PSM-022",
+    "OSHA-PSM-052",
+    "OSHA-PSM-035",
+    "OSHA-PSM-013",
+    "OSHA-PSM-002",
+    "OSHA-PSM-041",
+    "OSHA-PSM-038",
+    "OSHA-PSM-028",
+    "OSHA-PSM-026",
+    "OSHA-PSM-006",
+    "OSHA-PSM-018",
+    "OSHA-PSM-017",
+    "OSHA-PSM-044",
+    "OSHA-PSM-004",
+    "OSHA-PSM-020",
+    "OSHA-PSM-054",
+    "OSHA-PSM-009"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_PSM"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "A PSM facility is conducting its three-year compliance audit and has identified deficiencies that require corrective action.\nThe process is covered by federal OSHA PSM.\n",
+    "candidate_pool_size": 55,
+    "results": [
+      {
+        "id": "OSHA-PSM-037",
+        "score": 14.121503893334197,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-PSM-021",
+        "score": 13.135432601443759,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-PSM-036",
+        "score": 11.51833590126175,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-PSM-022",
+        "score": 10.157041746988924,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-PSM-052",
+        "score": 10.128933388110962,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-PSM-035",
+        "score": 9.531414533857426,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-PSM-013",
+        "score": 9.35353252640545,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-PSM-002",
+        "score": 9.310923879441251,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-PSM-041",
+        "score": 9.300324428472326,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-PSM-038",
+        "score": 9.152485742900023,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-PSM-028",
+        "score": 8.584794880654316,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-PSM-026",
+        "score": 8.297871001025191,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-PSM-006",
+        "score": 8.145022973557964,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-PSM-018",
+        "score": 8.132776974522036,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-PSM-017",
+        "score": 7.730399037048888,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-PSM-044",
+        "score": 7.538076390645678,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-PSM-004",
+        "score": 7.408090634606658,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-PSM-020",
+        "score": 7.22789497546567,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-PSM-054",
+        "score": 7.20774432194357,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-PSM-009",
+        "score": 6.751169192648641,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "audit_preparation"
+    ],
+    "predicted_evidence_labels": [
+      "certification",
+      "qualification_record",
+      "written_program"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "For this federal OSHA PSM compliance audit, the employer must certify the at-least-three-year evaluation, ensure the audit includes a process-knowledgeable person, and promptly document an appropriate response to each audit finding and correction of deficiencies. The scenario establishes the audit and findings; it does not establish whether corrections have already occurred.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-035",
+      "OSHA-PSM-036",
+      "OSHA-PSM-037"
+    ],
+    "predicted_citations": [
+      "§1910.119(o)(1)",
+      "§1910.119(o)(2)",
+      "§1910.119(o)(4)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-PSM-035",
+        "supporting_quote": "Employers shall certify that they have evaluated compliance with the provisions of this section at least every three years",
+        "matched_scenario_fact": "conducting its three-year compliance audit"
+      },
+      {
+        "id": "OSHA-PSM-036",
+        "supporting_quote": "The compliance audit shall be conducted by at least one person knowledgeable in the process.",
+        "matched_scenario_fact": "conducting its three-year compliance audit"
+      },
+      {
+        "id": "OSHA-PSM-037",
+        "supporting_quote": "The employer shall promptly determine and document an appropriate response to each of the findings of the compliance audit, and document that deficiencies have been corrected.",
+        "matched_scenario_fact": "has identified deficiencies that require corrective action"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "audit_preparation"
+    ],
+    "predicted_evidence_labels": [
+      "certification",
+      "qualification_record",
+      "written_program"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "For this federal OSHA PSM compliance audit, the employer must certify the at-least-three-year evaluation, ensure the audit includes a process-knowledgeable person, and promptly document an appropriate response to each audit finding and correction of deficiencies. The scenario establishes the audit and findings; it does not establish whether corrections have already occurred.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-PSM-035",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-036",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    },
+    {
+      "id": "OSHA-PSM-037",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "audit_preparation"
+    ],
+    "predicted_evidence_labels": [
+      "certification",
+      "qualification_record",
+      "written_program"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "For this federal OSHA PSM compliance audit, the employer must certify the at-least-three-year evaluation, ensure the audit includes a process-knowledgeable person, and promptly document an appropriate response to each audit finding and correction of deficiencies. The scenario establishes the audit and findings; it does not establish whether corrections have already occurred.",
+    "missing_information_or_escalation_reason": "",
+    "predicted_requirement_ids": [
+      "OSHA-PSM-035",
+      "OSHA-PSM-036",
+      "OSHA-PSM-037"
+    ],
+    "predicted_citations": [
+      "§1910.119(o)(1)",
+      "§1910.119(o)(2)",
+      "§1910.119(o)(4)"
+    ]
+  },
+  "prompt_sha256": "154a21742a6021598b9b211ace148364ad936998a14e4e29df0797fd2755ec9e",
+  "input_tokens": 4728,
+  "output_tokens": 462,
+  "estimated_cost_usd": 0.015000000000000001,
+  "stop_reason": "completed"
+}

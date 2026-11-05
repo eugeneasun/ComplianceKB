@@ -1,0 +1,60 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.119(l)(1)",
+        "requirement_text": "Employer must establish and implement written procedures to manage changes to process chemicals, technology, equipment, and procedures that affect a covered process, including changes to process safety information.",
+        "matched_scenario_fact": "significant equipment and technology modification"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(l)(2)",
+        "requirement_text": "MOC procedures must address technical basis for the change, impact on safety and health, modifications to operating procedures, necessary time period for the change, and authorization requirements.",
+        "matched_scenario_fact": "changes process safety information and is not a replacement in kind"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(l)(3)",
+        "requirement_text": "Employees whose jobs are affected by the change must be informed of and trained in the change prior to start-up.",
+        "matched_scenario_fact": "Management wants to introduce highly hazardous chemicals and restart production"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(d)",
+        "requirement_text": "Process safety information (PSI) must be updated to reflect the modified equipment, technology, and chemical hazards before operations resume.",
+        "matched_scenario_fact": "The modification changes process safety information"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(i)(1)",
+        "requirement_text": "Employer must perform a pre-startup safety review (PSSR) for new facilities and for modified facilities when the modification is significant enough to require a change in process safety information.",
+        "matched_scenario_fact": "significant equipment and technology modification"
+      },
+      {
+        "source_clause": "29 CFR 1910.119(i)(2)",
+        "requirement_text": "PSSR must confirm construction and equipment are in accordance with design specifications, safety/operating/maintenance/emergency procedures are in place and adequate, a PHA has been performed for new facilities or MOC requirements met for modified facilities, and training of affected employees has been completed.",
+        "matched_scenario_fact": "Management wants to introduce highly hazardous chemicals and restart production"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "equipment_change",
+      "process_assignment",
+      "new_process_startup",
+      "chemical_procurement"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure",
+      "training_record",
+      "inspection_record",
+      "safety_data_sheet"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "The facts establish a PSM-covered process undergoing a non-replacement-in-kind modification affecting PSI, triggering MOC (1910.119(l)), PSI updates (1910.119(d)), and a mandatory pre-startup safety review (1910.119(i)) before introducing new highly hazardous chemicals and restarting.",
+    "missing_information_or_escalation_reason": "No material applicability fact is missing; execution/documentation details (e.g., whether PSSR was completed) are proof-of-performance gaps, not barriers to identifying the governing rules."
+  },
+  "prompt_sha256": "2b6e3668472fa1227cb056de946b7c89e38ade2d228f426cd7ced79de06851e8",
+  "input_tokens": 1727,
+  "output_tokens": 1202,
+  "estimated_cost_usd": 0.015474,
+  "stop_reason": "end_turn"
+}

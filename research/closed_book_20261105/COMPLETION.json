@@ -1,0 +1,8 @@
+{
+  "required_per_provider": 24,
+  "successful": {
+    "openai": 24,
+    "anthropic": 24
+  },
+  "errors": []
+}

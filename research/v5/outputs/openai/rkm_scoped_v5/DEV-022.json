@@ -1,0 +1,202 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "returned_model": "gpt-5.6-terra",
+  "system": "rkm_scoped_v5",
+  "scenario_id": "DEV-022",
+  "candidate_ids": [
+    "OSHA-HAZCOM-007",
+    "OSHA-HAZCOM-002",
+    "OSHA-REC-011",
+    "OSHA-PSM-022",
+    "OSHA-REC-013",
+    "OSHA-HAZCOM-004",
+    "OSHA-LOTO-007",
+    "OSHA-HAZCOM-003",
+    "OSHA-REC-005",
+    "OSHA-PSM-041",
+    "OSHA-REC-009",
+    "OSHA-REC-001",
+    "OSHA-PSM-028",
+    "OSHA-HAZCOM-016",
+    "OSHA-HAZCOM-014",
+    "OSHA-PSM-031",
+    "OSHA-HAZCOM-011",
+    "OSHA-HAZCOM-010",
+    "OSHA-HAZCOM-005",
+    "OSHA-HAZCOM-013"
+  ],
+  "retrieval": {
+    "frameworks": [],
+    "scope_reason": "unrestricted_fallback",
+    "expanded_query": "A purchasing team orders a new cleaning product and asks whether employees must receive new hazard training before using it.\nThe workplace is under federal OSHA, but the available facts do not establish whether the product is hazardous or presents a hazard on which employees have not already been trained.\n",
+    "candidate_pool_size": 108,
+    "results": [
+      {
+        "id": "OSHA-HAZCOM-007",
+        "score": 49.686278903776966,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-HAZCOM-002",
+        "score": 32.535349254095294,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-REC-011",
+        "score": 32.21515735133044,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-PSM-022",
+        "score": 30.676841539997483,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-REC-013",
+        "score": 30.307872699884104,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-HAZCOM-004",
+        "score": 26.796108463441797,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-LOTO-007",
+        "score": 26.058886315556315,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-HAZCOM-003",
+        "score": 23.03043373592739,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-REC-005",
+        "score": 22.33726571735912,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-PSM-041",
+        "score": 20.707783294962052,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-REC-009",
+        "score": 20.206903534838823,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-REC-001",
+        "score": 19.18334964699185,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-PSM-028",
+        "score": 19.172833830162723,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-HAZCOM-016",
+        "score": 18.506908407846122,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-HAZCOM-014",
+        "score": 18.28809127308527,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-PSM-031",
+        "score": 18.235448411063867,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-HAZCOM-011",
+        "score": 18.214576164487028,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-HAZCOM-010",
+        "score": 17.992072629341997,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-HAZCOM-005",
+        "score": 17.98569258878259,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-HAZCOM-013",
+        "score": 17.806021408431036,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "onboarding_new_employee"
+    ],
+    "predicted_evidence_labels": [
+      "training_record"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "Hazard Communication training is required before use only if the cleaning product introduces a hazardous chemical hazard in employees’ work area that they have not previously been trained about. The purchasing order alone does not establish either condition.",
+    "missing_information_or_escalation_reason": "Determine from the product’s hazard information whether it is hazardous and whether it introduces a hazard employees have not previously been trained about.",
+    "predicted_requirement_ids": [
+      "OSHA-HAZCOM-007"
+    ],
+    "predicted_citations": [
+      "§1910.1200(h)(1)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-HAZCOM-007",
+        "supporting_quote": "Employers shall provide employees with effective information and training on hazardous chemicals in their work area at the time of their initial assignment, and whenever a new chemical hazard the employees have not previously been trained about is introduced into their work area.",
+        "matched_scenario_fact": "the available facts do not establish whether the product is hazardous or presents a hazard on which employees have not already been trained."
+      }
+    ],
+    "predicted_trigger_labels": [
+      "onboarding_new_employee"
+    ],
+    "predicted_evidence_labels": [
+      "training_record"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "Hazard Communication training is required before use only if the cleaning product introduces a hazardous chemical hazard in employees’ work area that they have not previously been trained about. The purchasing order alone does not establish either condition.",
+    "missing_information_or_escalation_reason": "Determine from the product’s hazard information whether it is hazardous and whether it introduces a hazard employees have not previously been trained about."
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-HAZCOM-007",
+      "source_quote_exact": true,
+      "scenario_fact_exact": true
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "onboarding_new_employee"
+    ],
+    "predicted_evidence_labels": [
+      "training_record"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "Hazard Communication training is required before use only if the cleaning product introduces a hazardous chemical hazard in employees’ work area that they have not previously been trained about. The purchasing order alone does not establish either condition.",
+    "missing_information_or_escalation_reason": "Determine from the product’s hazard information whether it is hazardous and whether it introduces a hazard employees have not previously been trained about.",
+    "predicted_requirement_ids": [
+      "OSHA-HAZCOM-007"
+    ],
+    "predicted_citations": [
+      "§1910.1200(h)(1)"
+    ]
+  },
+  "prompt_sha256": "882483fb3ad2d71e9faab0d6941c722f52b07436635cca71f96a42c9496b5513",
+  "input_tokens": 5242,
+  "output_tokens": 309,
+  "estimated_cost_usd": 0.014192,
+  "stop_reason": "completed"
+}

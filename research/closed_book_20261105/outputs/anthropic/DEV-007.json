@@ -1,0 +1,47 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.147(c)(4)(i)",
+        "requirement_text": "Procedures shall be developed, documented and utilized for the control of potentially hazardous energy, including pneumatic (stored) energy, when employees engage in servicing/maintenance activities such as clearing jams.",
+        "matched_scenario_fact": "Maintenance employees will enter a machine to clear a jam"
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(5)(i)",
+        "requirement_text": "Lockout/tagout devices shall be provided and used to isolate the machine from energy sources, including release of stored pneumatic energy, before servicing begins.",
+        "matched_scenario_fact": "unexpected startup or release of stored pneumatic energy could injure them"
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(6)(i)",
+        "requirement_text": "The employer shall conduct a periodic inspection of the energy control procedure at least annually to ensure it is being followed and is effective.",
+        "matched_scenario_fact": "covered servicing under federal OSHA's hazardous-energy-control standard"
+      },
+      {
+        "source_clause": "29 CFR 1910.147(c)(7)(i)",
+        "requirement_text": "Employees who perform servicing under lockout/tagout procedures must receive training on the recognition of hazardous energy sources, including stored pneumatic energy, and the methods for isolation and control.",
+        "matched_scenario_fact": "Maintenance employees will enter a machine to clear a jam"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "process_assignment",
+      "always_on"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "procedure",
+      "training_record",
+      "inspection_record"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Clearing a jam inside a machine with risk of unexpected startup or stored pneumatic energy release is classic covered servicing under 1910.147, requiring documented energy-control procedures, lockout devices, periodic inspection, and employee training—no disputed facts or missing applicability determinants present.",
+    "missing_information_or_escalation_reason": "None; the scenario clearly falls under 1910.147 servicing activities, though execution records (actual procedure documents, training logs, inspection reports) are not provided."
+  },
+  "prompt_sha256": "577d4661009918b39410b1233329c1980d33335b2d47f197937af73130ff1537",
+  "input_tokens": 1722,
+  "output_tokens": 750,
+  "estimated_cost_usd": 0.010943999999999999,
+  "stop_reason": "end_turn"
+}

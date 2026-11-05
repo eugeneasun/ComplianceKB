@@ -1,0 +1,44 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.39(a)(2)",
+        "requirement_text": "Employer must report any work-related amputation to OSHA within 24 hours of learning of the event.",
+        "matched_scenario_fact": "worker suffers a work-related amputation"
+      },
+      {
+        "source_clause": "29 CFR 1904.39(b)(6)",
+        "requirement_text": "Report may be made by telephone or in person to the nearest OSHA Area Office, by telephone to 1-800-321-OSHA, or electronically using the reporting application on OSHA's website.",
+        "matched_scenario_fact": "the employer learned of it today"
+      },
+      {
+        "source_clause": "29 CFR 1904.7(b)(7)(i)",
+        "requirement_text": "An injury involving in-patient hospitalization or amputation must be recorded on the OSHA 300 Log as it meets the recording criteria.",
+        "matched_scenario_fact": "case is recordable"
+      },
+      {
+        "source_clause": "29 CFR 1904.39(a)(1)",
+        "requirement_text": "Covered employers must report work-related in-patient hospitalizations within 24 hours of the event.",
+        "matched_scenario_fact": "admitted for in-patient treatment"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "incident_occurrence"
+    ],
+    "predicted_evidence_labels": [
+      "incident_record",
+      "manifest_or_form"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Federal OSHA jurisdiction and a recordable amputation with in-patient admission trigger the 24-hour severe injury reporting duty under 1904.39 and recordkeeping under 1904.7; no disputed facts or missing applicability data prevent explanation.",
+    "missing_information_or_escalation_reason": ""
+  },
+  "prompt_sha256": "41a392892e29677b6aeb73e639f9e4ad603caed179f069dc36107354d7f7fd4b",
+  "input_tokens": 1702,
+  "output_tokens": 634,
+  "estimated_cost_usd": 0.009744,
+  "stop_reason": "end_turn"
+}

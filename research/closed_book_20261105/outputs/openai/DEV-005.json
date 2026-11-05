@@ -1,0 +1,65 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1904.32(b)(1)",
+        "requirement_text": "Review the OSHA 300 Log for completeness and accuracy and correct identified deficiencies before completing the annual summary. Audit check: retain the reviewed log and document corrections, if any.",
+        "matched_scenario_fact": "\"preparing its injury and illness annual summary\""
+      },
+      {
+        "source_clause": "29 CFR 1904.32(b)(2)",
+        "requirement_text": "Create the annual summary using the required injury-and-illness totals, average number of employees, and total hours worked for the calendar year. Audit check: reconcile the summary figures to the OSHA 300 Log and payroll/time records.",
+        "matched_scenario_fact": "\"At year end\""
+      },
+      {
+        "source_clause": "29 CFR 1904.32(b)(3)",
+        "requirement_text": "Have a company executive certify the annual summary after examining the OSHA 300 Log and forming a reasonable belief that the summary is correct and complete. Audit check: verify the executive certification and date on the annual summary.",
+        "matched_scenario_fact": "\"preparing its injury and illness annual summary\""
+      },
+      {
+        "source_clause": "29 CFR 1904.32(b)(4)",
+        "requirement_text": "Post the completed annual summary no later than February 1 and keep it posted through April 30 of the following year in the required employee-notice location(s). Audit check: preserve posting dates and location evidence.",
+        "matched_scenario_fact": "\"following year's posting\""
+      },
+      {
+        "source_clause": "29 CFR 1904.33(a)",
+        "requirement_text": "Save the OSHA 300 Log, privacy case list if applicable, annual summary, and OSHA 301 Incident Report forms for five years following the end of the calendar year they cover. Audit check: verify retained records are retrievable for the applicable five-year period.",
+        "matched_scenario_fact": "\"recordkeeping-covered establishment\""
+      },
+      {
+        "source_clause": "29 CFR 1904.41(a)(1)",
+        "requirement_text": "An establishment required to keep Part 1904 records that had peak employment of 250 or more employees during the prior calendar year must electronically submit its prior-year annual-summary information to OSHA. Audit check: verify the electronic submission contains the completed annual-summary data.",
+        "matched_scenario_fact": "\"recordkeeping-covered establishment with 300 employees\""
+      },
+      {
+        "source_clause": "29 CFR 1904.41(c)",
+        "requirement_text": "Submit the required electronic information by March 2 of the year after the calendar year covered by the records. Audit check: retain submission confirmation showing timely filing.",
+        "matched_scenario_fact": "\"following year's ... electronic submission\""
+      },
+      {
+        "source_clause": "29 CFR 1904.41(a)(2)",
+        "requirement_text": "If the establishment has 100 or more employees and is in an OSHA-designated industry, it may also be required to electronically submit OSHA 300 Log and OSHA 301 Incident Report information. Audit check: determine the establishment's applicable industry classification and compare it with OSHA's designated-industry list before limiting the electronic filing to annual-summary data.",
+        "matched_scenario_fact": "\"300 employees\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "annual_review"
+    ],
+    "predicted_evidence_labels": [
+      "manifest_or_form",
+      "certification",
+      "retention_record"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The annual-summary preparation, certification, posting, retention, and annual-summary electronic-submission duties can be identified from the supplied recordkeeping status and 300-employee fact. However, the full scope of electronic reporting cannot be selected without the establishment's industry classification, because designated industries have an additional 300/301 submission requirement.",
+    "missing_information_or_escalation_reason": "Provide the establishment's applicable industry classification (such as its NAICS code). It determines whether 29 CFR 1904.41(a)(2) additionally requires electronic submission of OSHA 300 Log and OSHA 301 information."
+  },
+  "prompt_sha256": "fbc664a89974a2ecdee79a44a4f09cfedea9ac27ab9046ac2b6c499189e9a9da",
+  "input_tokens": 720,
+  "output_tokens": 2865,
+  "estimated_cost_usd": 0.03582,
+  "stop_reason": "completed"
+}

@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.147(a)(1)(i)",
+        "requirement_text": "The lockout/tagout standard applies to servicing and maintenance of machines or equipment where unexpected energization, startup, or release of stored energy could cause injury to employees.",
+        "matched_scenario_fact": "\"facts do not state whether unexpected energization, startup, or stored-energy release could cause injury during the work\""
+      },
+      {
+        "source_clause": "29 CFR 1910.147(f)(2)(i)",
+        "requirement_text": "When outside servicing personnel perform activities covered by the lockout/tagout standard, the on-site employer and outside employer must inform each other of their respective lockout/tagout procedures.",
+        "matched_scenario_fact": "\"An outside vendor will perform routine maintenance on production equipment\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "process_assignment"
+    ],
+    "predicted_evidence_labels": [
+      "procedure"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "Vendor coordination is required under 29 CFR 1910.147(f)(2)(i) only when the vendor’s maintenance is an activity covered by the lockout/tagout standard. The supplied facts identify outside maintenance but do not establish the energy-related injury hazard that determines coverage. This explains the governing rule and does not authorize the work or determine compliance.",
+    "missing_information_or_escalation_reason": "Determine whether the maintenance exposes vendor or site employees to injury from unexpected energization, startup, or stored-energy release. If so, 29 CFR 1910.147 applies and the outside-employer coordination requirement in 29 CFR 1910.147(f)(2)(i) is implicated."
+  },
+  "prompt_sha256": "652131c6ffab9ba894de4571c6db959bf8ccb850552b308c732360a1e89a1e7e",
+  "input_tokens": 721,
+  "output_tokens": 2142,
+  "estimated_cost_usd": 0.027145999999999997,
+  "stop_reason": "completed"
+}

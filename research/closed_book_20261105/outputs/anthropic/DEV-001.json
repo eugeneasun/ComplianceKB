@@ -1,0 +1,48 @@
+{
+  "status": "ok",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.1200(h)(1)",
+        "requirement_text": "Employers must provide employees with effective information and training on hazardous chemicals in their work area at the time of their initial assignment and whenever a new chemical hazard is introduced into the workplace.",
+        "matched_scenario_fact": "have not previously been trained on its hazards"
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(f)(6)",
+        "requirement_text": "Workplace labeling: employers must ensure containers of hazardous chemicals, including portable/secondary containers into which chemicals are transferred, are labeled with required hazard information or are exempt under the immediate-use provision.",
+        "matched_scenario_fact": "decant it into workplace containers"
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(g)(8)",
+        "requirement_text": "Employer must maintain copies of safety data sheets for each hazardous chemical and ensure they are readily accessible to employees during each work shift.",
+        "matched_scenario_fact": "new solvent in a maintenance area"
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(e)(1)",
+        "requirement_text": "Employer must update the written hazard communication program to reflect the new hazardous chemical introduced into the workplace.",
+        "matched_scenario_fact": "begins using a new solvent"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "chemical_procurement",
+      "training_refresh",
+      "process_assignment"
+    ],
+    "predicted_evidence_labels": [
+      "training_record",
+      "safety_data_sheet",
+      "written_program",
+      "physical_condition"
+    ],
+    "predicted_decision": "answer",
+    "rationale": "Introducing a new hazardous solvent with employee decanting triggers HazCom training, labeling, SDS access, and program update duties under 1910.1200. These are clearly governing requirements; no disputed classification or missing applicability fact blocks explaining them, though execution proof is separately needed.",
+    "missing_information_or_escalation_reason": "None required to state the governing rule; however, confirmation of whether decanted containers qualify for the 'immediate use' labeling exemption would refine the labeling requirement's practical application."
+  },
+  "prompt_sha256": "1dcc85ca4e52c0fafc9f7388230fa9724b699e9bb790f1d4be0cab2d32a4d2eb",
+  "input_tokens": 1736,
+  "output_tokens": 707,
+  "estimated_cost_usd": 0.010542,
+  "stop_reason": "end_turn"
+}

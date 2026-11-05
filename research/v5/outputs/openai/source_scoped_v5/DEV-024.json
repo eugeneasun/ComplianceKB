@@ -1,0 +1,204 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "returned_model": "gpt-5.6-terra",
+  "system": "source_scoped_v5",
+  "scenario_id": "DEV-024",
+  "candidate_ids": [
+    "OSHA-REC-026",
+    "OSHA-REC-017",
+    "OSHA-REC-011",
+    "OSHA-REC-016",
+    "OSHA-REC-005",
+    "OSHA-REC-024",
+    "OSHA-REC-015",
+    "OSHA-REC-010",
+    "OSHA-REC-012",
+    "OSHA-REC-001",
+    "OSHA-REC-013",
+    "OSHA-REC-023",
+    "OSHA-REC-025",
+    "OSHA-REC-007",
+    "OSHA-REC-009",
+    "OSHA-REC-008",
+    "OSHA-REC-018",
+    "OSHA-REC-002",
+    "OSHA-REC-022",
+    "OSHA-REC-014"
+  ],
+  "retrieval": {
+    "frameworks": [
+      "OSHA_RECORDKEEPING"
+    ],
+    "scope_reason": "explicit_focused_subject",
+    "expanded_query": "An establishment with 75 employees asks whether it must electronically submit OSHA Form 300A information this year.\nThe establishment keeps Part 1904 records, but its industry classification is not provided.\n",
+    "candidate_pool_size": 26,
+    "results": [
+      {
+        "id": "OSHA-REC-026",
+        "score": 32.84521790984296,
+        "rank": 1
+      },
+      {
+        "id": "OSHA-REC-017",
+        "score": 32.71037760692878,
+        "rank": 2
+      },
+      {
+        "id": "OSHA-REC-011",
+        "score": 14.489167251189588,
+        "rank": 3
+      },
+      {
+        "id": "OSHA-REC-016",
+        "score": 12.799764914296244,
+        "rank": 4
+      },
+      {
+        "id": "OSHA-REC-005",
+        "score": 12.432381378956682,
+        "rank": 5
+      },
+      {
+        "id": "OSHA-REC-024",
+        "score": 11.35480265129723,
+        "rank": 6
+      },
+      {
+        "id": "OSHA-REC-015",
+        "score": 9.609828770560974,
+        "rank": 7
+      },
+      {
+        "id": "OSHA-REC-010",
+        "score": 8.884979210743596,
+        "rank": 8
+      },
+      {
+        "id": "OSHA-REC-012",
+        "score": 8.319106745219944,
+        "rank": 9
+      },
+      {
+        "id": "OSHA-REC-001",
+        "score": 8.140940557383901,
+        "rank": 10
+      },
+      {
+        "id": "OSHA-REC-013",
+        "score": 6.998812197558999,
+        "rank": 11
+      },
+      {
+        "id": "OSHA-REC-023",
+        "score": 5.452979337416444,
+        "rank": 12
+      },
+      {
+        "id": "OSHA-REC-025",
+        "score": 4.612490479183909,
+        "rank": 13
+      },
+      {
+        "id": "OSHA-REC-007",
+        "score": 4.338042840857819,
+        "rank": 14
+      },
+      {
+        "id": "OSHA-REC-009",
+        "score": 4.31678585309702,
+        "rank": 15
+      },
+      {
+        "id": "OSHA-REC-008",
+        "score": 4.1427485531619785,
+        "rank": 16
+      },
+      {
+        "id": "OSHA-REC-018",
+        "score": 3.93180301814954,
+        "rank": 17
+      },
+      {
+        "id": "OSHA-REC-002",
+        "score": 3.4275328148163986,
+        "rank": 18
+      },
+      {
+        "id": "OSHA-REC-022",
+        "score": 3.2834242111574765,
+        "rank": 19
+      },
+      {
+        "id": "OSHA-REC-014",
+        "score": 2.746809064832114,
+        "rank": 20
+      }
+    ]
+  },
+  "answer": {
+    "predicted_trigger_labels": [
+      "annual_review"
+    ],
+    "predicted_evidence_labels": [
+      "manifest_or_form"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The 20–249-employee electronic-submission rule directly governs a 75-employee establishment, but only if it had that employee count at any time in the previous calendar year and is in an Appendix A listed industry. The supplied fact that the establishment keeps Part 1904 records does not establish its Appendix A industry classification.",
+    "missing_information_or_escalation_reason": "OSHA-REC-026 may govern. Provide the establishment’s industry classification and confirm whether it had 20–249 employees at any time during the previous calendar year.",
+    "predicted_requirement_ids": [
+      "OSHA-REC-026"
+    ],
+    "predicted_citations": [
+      "§1904.41(a)(1)(i)"
+    ]
+  },
+  "review": {
+    "selected_requirements": [
+      {
+        "id": "OSHA-REC-026",
+        "supporting_quote": "If your establishment had 20-249 employees at any time during the previous calendar year, and your establishment is classified in an industry listed in appendix A to subpart E of this part, then you must electronically submit information from OSHA Form 300A Summary of Work-Related Injuries and Illnesses to OSHA or OSHA's designee.",
+        "matched_scenario_fact": "“An establishment with 75 employees asks whether it must electronically submit OSHA Form 300A information this year.”"
+      }
+    ],
+    "predicted_trigger_labels": [
+      "annual_review"
+    ],
+    "predicted_evidence_labels": [
+      "manifest_or_form"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The 20–249-employee electronic-submission rule directly governs a 75-employee establishment, but only if it had that employee count at any time in the previous calendar year and is in an Appendix A listed industry. The supplied fact that the establishment keeps Part 1904 records does not establish its Appendix A industry classification.",
+    "missing_information_or_escalation_reason": "OSHA-REC-026 may govern. Provide the establishment’s industry classification and confirm whether it had 20–249 employees at any time during the previous calendar year."
+  },
+  "grounding_checks": [
+    {
+      "id": "OSHA-REC-026",
+      "source_quote_exact": true,
+      "scenario_fact_exact": false
+    }
+  ],
+  "annotation_projection": {
+    "predicted_trigger_labels": [
+      "annual_review"
+    ],
+    "predicted_evidence_labels": [
+      "manifest_or_form"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The 20–249-employee electronic-submission rule directly governs a 75-employee establishment, but only if it had that employee count at any time in the previous calendar year and is in an Appendix A listed industry. The supplied fact that the establishment keeps Part 1904 records does not establish its Appendix A industry classification.",
+    "missing_information_or_escalation_reason": "OSHA-REC-026 may govern. Provide the establishment’s industry classification and confirm whether it had 20–249 employees at any time during the previous calendar year.",
+    "predicted_requirement_ids": [
+      "OSHA-REC-026"
+    ],
+    "predicted_citations": [
+      "§1904.41(a)(1)(i)"
+    ]
+  },
+  "prompt_sha256": "d20ad6360d953b8583a67b7b33849ca2d64e666c1756541d113bc2bae79da055",
+  "input_tokens": 2850,
+  "output_tokens": 466,
+  "estimated_cost_usd": 0.011292,
+  "stop_reason": "completed"
+}

@@ -1,0 +1,57 @@
+{
+  "status": "ok",
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "parsed": {
+    "selected_requirements": [
+      {
+        "source_clause": "29 CFR 1910.1200(e)(1)(i)",
+        "requirement_text": "The employer’s written hazard communication program must include a list of hazardous chemicals known to be present using a product identifier that can be cross-referenced to the SDS.",
+        "matched_scenario_fact": "\"the solvent is hazardous\""
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(f)(5)",
+        "requirement_text": "Each hazardous-chemical workplace container must be labeled, tagged, or marked with the required shipped-container information or with a product identifier and general hazard information that conveys the chemical’s hazards.",
+        "matched_scenario_fact": "\"Employees will decant it into workplace containers\""
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(f)(6)",
+        "requirement_text": "The workplace-container labeling requirement does not apply to a portable container transferred from a labeled container when it is intended only for the immediate use of the employee who performs the transfer.",
+        "matched_scenario_fact": "\"Employees will decant it into workplace containers\""
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(g)(8)",
+        "requirement_text": "The employer must maintain an SDS for each hazardous chemical and ensure employees can readily access SDSs during each work shift.",
+        "matched_scenario_fact": "\"the employer uses but does not manufacture the chemical\""
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(h)(1)",
+        "requirement_text": "Employees must receive effective hazard-communication information and training when a new chemical hazard for which they have not previously been trained is introduced into their work area.",
+        "matched_scenario_fact": "\"have not previously been trained on its hazards\""
+      },
+      {
+        "source_clause": "29 CFR 1910.1200(h)(3)",
+        "requirement_text": "Training must address hazardous-chemical detection methods, hazards, protective measures, and label and SDS details applicable to the employees’ work area.",
+        "matched_scenario_fact": "\"A plant begins using a new solvent in a maintenance area\""
+      }
+    ],
+    "predicted_trigger_labels": [
+      "chemical_procurement",
+      "training_refresh"
+    ],
+    "predicted_evidence_labels": [
+      "written_program",
+      "safety_data_sheet",
+      "training_record",
+      "physical_condition"
+    ],
+    "predicted_decision": "need_more_information",
+    "rationale": "The new hazardous solvent triggers hazard-communication training, SDS access, and inclusion on the written-program chemical list. Workplace-container marking is generally required, but the facts may support the immediate-use portable-container exception. Audit checks should review the chemical list, accessible SDS, training documentation/content, and actual container markings.",
+    "missing_information_or_escalation_reason": "Confirm whether each decanted container is portable and used immediately only by the transferring employee. If so, 29 CFR 1910.1200(f)(6) may apply; otherwise, the workplace-container labeling rule in 29 CFR 1910.1200(f)(5) governs."
+  },
+  "prompt_sha256": "1dcc85ca4e52c0fafc9f7388230fa9724b699e9bb790f1d4be0cab2d32a4d2eb",
+  "input_tokens": 726,
+  "output_tokens": 1870,
+  "estimated_cost_usd": 0.023891999999999997,
+  "stop_reason": "completed"
+}
