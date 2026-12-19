@@ -10,6 +10,12 @@ ComplianceKB (Compliance Knowledge Base) implements the Regulatory Knowledge Mod
 
 Prepared for **AIAS+ 2026 / Chen Institute Symposium for AI Advancing Science and Society, November 6, 2026**. Proceedings publication is not asserted. [Publication status](docs/PUBLICATION_STATUS.md)
 
+## Dataset correction, v1.5.1
+
+Use the 133-record v1.5.1 catalog for corrected excerpts and provenance. The 108-record v1.2.0 benchmark and saved Paper 73 experiments remain available at their original versions. The source audit found 26 discrepancies in the benchmark, including five material discrepancies. Effects on model answers using corrected excerpts have not been measured.
+
+[Verified Hugging Face release](https://huggingface.co/datasets/eugeneasun/ComplianceKB/tree/86ea4ac48bdb5bcc6ff4b20570de345b57304248) · [Audit note](SOURCE_VERIFICATION_v1.5.1.md) · [Verification archive](ComplianceKB_v1.5.1_Source_Verification.zip) · [Development candidate exposure](development_candidate_exposure.csv)
+
 ## How the v5 system works
 
 ![Source, reviewed record, audit proposal and human verification.](docs/figures/how_it_works.png)
