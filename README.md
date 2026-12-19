@@ -16,6 +16,10 @@ Use the 133-record v1.5.1 catalog for corrected excerpts and provenance. The 108
 
 [Verified Hugging Face release](https://huggingface.co/datasets/eugeneasun/ComplianceKB/tree/86ea4ac48bdb5bcc6ff4b20570de345b57304248) · [Audit note](SOURCE_VERIFICATION_v1.5.1.md) · [Verification archive](ComplianceKB_v1.5.1_Source_Verification.zip) · [Development candidate exposure](development_candidate_exposure.csv)
 
+## Paper 73 excerpt-version comparison
+
+A matched development analysis compares the frozen inputs with verified excerpts on the same 108 IDs and 24 questions. Recall@20 is .974 in both versions. With verified excerpts, RKM improves trigger and evidence-label recovery for both models. [Results summary](Excerpt_Version_Results.md) · [Saved runs and analysis](Paper73_Excerpt_Version_Study.zip)
+
 ## How the v5 system works
 
 ![Source, reviewed record, audit proposal and human verification.](docs/figures/how_it_works.png)
